@@ -1,6 +1,6 @@
 {
   "name": "echo-music",
-  "version": "2.3.4-beta.5",
+  "version": "2.3.4-beta.5-fix.1",
   "description": "EchoMusic desktop client.",
   "license": "GPL-3.0-only",
   "author": {
@@ -95,7 +95,7 @@
     "publish": [
       {
         "provider": "github",
-        "owner": "hoowhoami",
+        "owner": "ZHAOSHANHE33",
         "repo": "EchoMusic"
       }
     ],

@@ -2675,8 +2675,17 @@ export const createPlaybackManager = (
       return;
     }
 
+    // 单曲循环自动重播同一首时必须真正从头开始：既不能走续播位置（resolveResumePosition
+    // 在最后落盘的进度落在 [total-3, total-1) 时会回退到结尾前 3 秒，形成最后几秒的死循环），
+    // 也不能走无缝预准备提交（原生直接切换同一首同样不会重置进度）。
+    const isSingleLoopReplay =
+      automatic &&
+      state.playMode === 'single' &&
+      String(decision.targetTrackId) === String(state.currentTrackId);
     const prepared =
-      options?.gaplessTransition === true ? takeGaplessPreparedSource(decision) : null;
+      options?.gaplessTransition === true && !isSingleLoopReplay
+        ? takeGaplessPreparedSource(decision)
+        : null;
     // Manual skips go through playTrack synchronously so every click advances the
     // selection before the next click. Only automatic EOF may await a prepared commit.
     const requestSeq = state.playbackRequestSeq;
@@ -2700,6 +2709,7 @@ export const createPlaybackManager = (
       // 单路预解析结果会让 lanes 会话试图用 switchSource 替换主轨而被拒绝。
       preResolved: prepared?.stemMix ? undefined : prepared?.resolved,
       preserveFailureChain: options?.preserveFailureChain,
+      ...(isSingleLoopReplay ? { startTime: 0 } : {}),
     });
   };
 

@@ -1,0 +1,192 @@
+name: Build Windows x64 (single-loop fix)
+
+# 仅手动触发：构建包含「单曲循环回到 0:00」修复的 Windows x64 NSIS 安装包。
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: win-x64-fix-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build-win-x64:
+    name: Build EchoMusic Windows x64 (fix)
+    runs-on: windows-latest
+    timeout-minutes: 180
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+        with:
+          submodules: recursive
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: 9
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: pnpm
+          cache-dependency-path: pnpm-lock.yaml
+
+      - name: Install root dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Setup Rust toolchain
+        uses: dtolnay/rust-toolchain@stable
+
+      - name: Cache Rust dependencies
+        uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: |
+            native/echo-audio-capture
+            native/echo-media-controls
+            native/echo-platform-adaptor
+            native/echo-audio-player
+            native/echo-audio-player/vendor/ffmpeg-audio
+            native/echo-sqlite-store
+            native/echo-opencc
+            native/echo-upnp
+            native/echo-airplay
+            native/echo-xiaomi-cast
+            native/echo-ech
+
+      - name: Build native addons
+        shell: bash
+        run: |
+          build_addon() {
+            local dir="$1"
+            cd "native/$dir"
+            # 每个 addon 用 RUNNER_TEMP 下的独立 cache 目录隔离，避免并行写同一个
+            # npm cache 条目时出现 EBUSY: resource busy or locked。
+            npm install --cache "$RUNNER_TEMP/npm-cache-$dir"
+            npm run build
+          }
+          pids=()
+          build_addon echo-audio-capture & pids+=("$!")
+          build_addon echo-media-controls & pids+=("$!")
+          build_addon echo-platform-adaptor & pids+=("$!")
+          build_addon echo-audio-player & pids+=("$!")
+          build_addon echo-sqlite-store & pids+=("$!")
+          build_addon echo-opencc & pids+=("$!")
+          build_addon echo-upnp & pids+=("$!")
+          build_addon echo-airplay & pids+=("$!")
+          build_addon echo-xiaomi-cast & pids+=("$!")
+          build_addon echo-ech & pids+=("$!")
+
+          status=0
+          for pid in "${pids[@]}"; do
+            wait "$pid" || status=$?
+          done
+          exit "$status"
+
+      - name: Cache server node_modules
+        uses: actions/cache@v4
+        with:
+          path: server/node_modules
+          key: ${{ runner.os }}-${{ runner.arch }}-node20-server-nm-${{ hashFiles('server/package-lock.json') }}
+
+      - name: Install server runtime dependencies
+        working-directory: server
+        shell: bash
+        run: |
+          rm -rf node_modules
+          npm install --omit=dev --no-audit --no-fund --legacy-peer-deps
+
+      - name: Remove server test files
+        working-directory: server
+        shell: bash
+        run: find module -name '*.test.js' -delete
+
+      - name: Configure Windows Defender exclusion
+        shell: pwsh
+        run: 'Add-MpPreference -ExclusionPath "$env:RUNNER_WORKSPACE"'
+
+      - name: Cache electron-builder binaries
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cache/electron-builder
+          key: ${{ runner.os }}-electron-builder-${{ hashFiles('package.json') }}
+
+      - name: Build desktop app
+        shell: bash
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          CSC_IDENTITY_AUTO_DISCOVERY: 'false'
+          ELECTRON_BUILDER_BINARIES_MIRROR: https://github.com/electron-userland/electron-builder-binaries/releases/download/
+        run: |
+          pnpm exec vue-tsc --noEmit && pnpm exec vite build
+          pnpm exec electron-builder --win --x64 --publish never
+
+      - name: Verify packaged native addons
+        shell: bash
+        run: |
+          set -e
+          addons=(echo-audio-capture echo-media-controls echo-audio-player echo-sqlite-store echo-opencc echo-upnp echo-airplay echo-xiaomi-cast echo-ech echo-platform-adaptor)
+          for addon in "${addons[@]}"; do
+            matches=$(find release -path "*/resources/native/${addon}.node" -type f -print)
+            if [ -z "$matches" ]; then
+              echo "ERROR: packaged native addon not found: ${addon}.node"
+              find release -maxdepth 4 -type f -name '*.node' -print
+              exit 1
+            fi
+            printf 'Packaged native addon found: %s\n' "$matches"
+          done
+
+      - name: Verify bundled Windows executable
+        shell: bash
+        run: |
+          set -e
+          app_exe="release/win-unpacked/EchoMusic.exe"
+          if [ ! -f "$app_exe" ]; then
+            echo "ERROR: bundled app executable not found: $app_exe"
+            find release -maxdepth 3 -type f -name '*.exe' -print
+            exit 1
+          fi
+          echo "bundled app executable found: $app_exe"
+
+      - name: Read version
+        id: version
+        shell: bash
+        run: |
+          VERSION=$(node -p "require('./package.json').version")
+          echo "version=$VERSION" >> "$GITHUB_OUTPUT"
+          echo "tag=v$VERSION" >> "$GITHUB_OUTPUT"
+          ls -la release/*.exe release/latest.yml
+
+      - name: Upload build artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: EchoMusic-Windows-x64-fix
+          path: |
+            release/EchoMusic-*-Windows-Setup-x64.exe
+            release/latest.yml
+          if-no-files-found: error
+          retention-days: 30
+
+      - name: Publish prerelease
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ steps.version.outputs.tag }}
+          name: EchoMusic ${{ steps.version.outputs.version }} (单曲循环修复测试版)
+          prerelease: true
+          draft: false
+          fail_on_unmatched_files: true
+          overwrite_files: true
+          body: |
+            Windows x64 测试构建，仅包含单曲循环播完后回到 0:00 的修复（不再停在最后几秒反复重播）。
+
+            - 基于上游 `v2.3.4-beta.5`（main）源码，改动见本仓库 `fix/single-loop` 提交
+            - 未签名，SmartScreen 可能提示；可直接覆盖安装旧版，用户数据保留
+            - 不需要这个修复时请装回上游正式版
+          files: |
+            release/EchoMusic-*-Windows-Setup-x64.exe
+            release/latest.yml
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
