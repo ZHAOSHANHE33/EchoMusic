@@ -1,0 +1,49 @@
+name: Verify single-loop fix branch
+
+# 仅手动触发：在 fork 上预检 PR 分支（lint / typecheck / 全量单测），
+# 避免上游 PR 因首次贡献需人工批准 workflow 而迟迟看不到检查结果。
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: verify-fix-branch
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    name: Lint, Typecheck & Tests (fix branch)
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - name: Checkout fix branch
+        uses: actions/checkout@v4
+        with:
+          ref: fix/single-loop-616
+          submodules: recursive
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: 9
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: pnpm
+          cache-dependency-path: pnpm-lock.yaml
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Lint
+        run: pnpm lint:check
+
+      - name: Typecheck
+        run: npx vue-tsc --noEmit
+
+      - name: Test
+        run: pnpm test
