@@ -1,0 +1,1242 @@
+[2026-12-28 22:14:45.073] [info]  [DoH] Resolver configured {
+  hosts: [
+    'https://223.5.5.5/dns-query',
+    'https://dns.alidns.com/dns-query',
+    'https://223.6.6.6/dns-query'
+  ]
+}
+[2026-12-28 22:14:45.124] [info]  [Network] Safe DNS policy applied {
+  mode: 'secure',
+  doh: 'https://223.5.5.5/dns-query -> https://dns.alidns.com/dns-query -> https://223.6.6.6/dns-query'
+}
+[2026-12-28 22:14:45.192] [info]  [Network] Applied Kugou API network settings {
+  proxyMode: 'direct',
+  timeoutSecs: 0,
+  kugouUserAgent: '(default)',
+  transport: 'chromium'
+}
+[2026-12-28 22:14:45.193] [info]  [IPC-Server] Loaded persisted device identity from deviceStore
+[2026-12-28 22:14:45.264] [info]  [IPC-Server] Overriding upstream module: /user/cloud/upload
+[2026-12-28 22:14:45.264] [info]  [IPC-Server] Overriding upstream module: /user/cloud/match
+[2026-12-28 22:14:45.264] [info]  [IPC-Server] Overriding upstream module: /top/song
+[2026-12-28 22:14:45.264] [info]  [IPC-Server] Overriding upstream module: /discovery/card/single
+[2026-12-28 22:14:45.264] [info]  [IPC-Server] Initialized, 276 modules registered (lazy-load)
+[2026-12-28 22:14:45.264] [info]  [TaskbarProgress] initialized { enabled: true }
+[2026-12-28 22:14:46.025] [info]  [PlayerController] native audio cache configured {
+  audioBufferSecs: 0.2,
+  audioSamplerate: 'auto',
+  audioChannels: 'auto-safe',
+  audioFormat: 'auto',
+  gaplessAudio: 'no',
+  demuxerReadaheadSecs: 1,
+  cache: 'auto',
+  cacheSecs: 3600000,
+  cachePause: true,
+  cachePauseWaitSecs: 1,
+  demuxerMaxBytes: 157286400,
+  demuxerMaxBackBytes: 52428800,
+  playbackStallTimeoutSecs: 0
+}
+[2026-12-28 22:14:46.025] [info]  [Main] player engine started successfully
+[2026-12-28 22:14:47.573] [info]  [Output] 发送会话已初始化，当前中转地址 192.168.31.135
+[2026-12-28 22:14:47.573] [info]  [Main] Pre-window initialization complete { playerAvailable: true, platform: 'win32', arch: 'x64' }
+[2026-12-28 22:14:47.573] [info]  [MediaControls] Loading native addon: C:\Asus\EchoMusic\resources\native\echo-media-controls.node
+[2026-12-28 22:14:48.945] [info]  [MediaControls] Native addon initialized
+[2026-12-28 22:14:48.945] [info]  [PowerMonitor] Registered suspend/resume handlers
+[2026-12-28 22:14:48.970] [info]  [AppIcons] Refreshed plugin app icons {
+  trayPluginId: 'custom-icon',
+  taskbarPluginId: 'custom-icon',
+  desktopPluginId: 'custom-icon',
+  hasTrayIcon: true,
+  hasTaskbarIcon: true,
+  hasDesktopIcon: true
+}
+[2026-12-28 22:14:49.070] [info]  [TitlebarPointer] {
+  windowId: 1,
+  source: 'install',
+  decision: 'ready',
+  messages: [ 'NC-button', 'client-button', 'parent-notify', 'system-command' ],
+  emulatedMaximize: false
+}
+[2026-12-28 22:14:49.114] [error] (node:21688) MaxListenersExceededWarning: Possible EventEmitter memory leak detected. 11 before-quit listeners added to [EventEmitter]. MaxListeners is 10. Use emitter.setMaxListeners() to increase limit
+(Use `EchoMusic --trace-warnings ...` to show where the warning was created)
+[2026-12-28 22:14:49.117] [info]  [AudioPlayerNative] audio player initialized
+[2026-12-28 22:14:49.117] [info]  [MediaControlsNative] Windows SMTC initialized
+[2026-12-28 22:14:49.602] [info]  [Startup] entry-ready {"html-startMs":55.4,"theme-readMs":55.4,"entry-readyMs":83.1,"documentResponseStartMs":0,"documentResponseEndMs":0}
+[2026-12-28 22:14:49.620] [info]  [Startup] initial-route-ready {"html-startMs":55.4,"theme-readMs":55.4,"entry-readyMs":83.1,"initial-route-readyMs":102.4,"documentResponseStartMs":0,"documentResponseEndMs":0}
+[2026-12-28 22:14:49.642] [info]  [Startup] loading-mounted {"html-startMs":55.4,"theme-readMs":55.4,"entry-readyMs":83.1,"initial-route-readyMs":102.4,"loading-mountedMs":123.7,"documentResponseStartMs":0,"documentResponseEndMs":0}
+[2026-12-28 22:14:49.658] [info]  [Startup] app-mounted {"html-startMs":55.4,"theme-readMs":55.4,"entry-readyMs":83.1,"initial-route-readyMs":102.4,"loading-mountedMs":123.7,"app-mountedMs":140,"documentResponseStartMs":0,"documentResponseEndMs":0}
+[2026-12-28 22:14:49.685] [info]  [Thumbar] Thumbnail toolbar buttons initialized
+[2026-12-28 22:14:49.698] [info]  [Thumbar] setThumbarButtons result: true
+[2026-12-28 22:14:49.713] [info]  [Loading] API status {"state":"ready","updatedAt":1798467289657}
+[2026-12-28 22:14:49.720] [info]  [Loading] Device registered {"guid":"803c...1f4c","mid":"2955...8535","serverDev":"Echo...usic","mac":"04:4...4:E2","dfid":"08Tn...rzAV"}
+[2026-12-28 22:14:49.721] [info]  [Loading] player engine is available
+[2026-12-28 22:14:49.721] [info]  [Startup] status-check-complete {"html-startMs":55.4,"theme-readMs":55.4,"entry-readyMs":83.1,"initial-route-readyMs":102.4,"loading-mountedMs":123.7,"app-mountedMs":140,"status-check-completeMs":203.1,"documentResponseStartMs":0,"documentResponseEndMs":0}
+[2026-12-28 22:14:49.783] [info]  [PlayerEngine] Volume normalization toggled {"enabled":true}
+[2026-12-28 22:14:49.783] [info]  [PlayerEngine] Reference loudness updated {"referenceLufs":-14,"currentGainDb":"0.00 dB"}
+[2026-12-28 22:14:49.802] [info]  [Thumbar] setThumbarButtons result: true
+[2026-12-28 22:14:49.790] [info]  [PlayerEngine] Track transition settings applied {"mode":"none","fadeSecs":15,"matchTempo":false,"prefetchLeadSecs":0}
+[2026-12-28 22:14:49.821] [info]  [AudioPlayerNative] audio effect applied: provider=false, impulse_response=false
+[2026-12-28 22:14:49.926] [info]  [Startup] main-route-ready {"html-startMs":55.4,"theme-readMs":55.4,"entry-readyMs":83.1,"initial-route-readyMs":102.4,"loading-mountedMs":123.7,"app-mountedMs":140,"status-check-completeMs":203.1,"main-route-readyMs":407.7,"documentResponseStartMs":0,"documentResponseEndMs":0}
+[2026-12-28 22:14:50.092] [info]  [MediaControlsNative] Image is already JPEG, using directly
+[2026-12-28 22:14:50.149] [info]  [UserStore] User detail fetched
+[2026-12-28 22:14:50.150] [info]  [UserStore] VIP detail fetched
+[2026-12-28 22:14:50.374] [info]  [FavoritesLoader] load completed {"total":64,"pages":1,"durationMs":219}
+[2026-12-28 22:14:50.509] [info]  [Thumbar] setThumbarButtons result: true
+[2026-12-28 22:14:51.977] [info]  [PlayerController] core state changed { state: 'loading', reason: 'source-change' }
+[2026-12-28 22:14:51.985] [info]  [Thumbar] setThumbarButtons result: true
+[2026-12-28 22:14:52.098] [info]  [MediaControlsNative] Image is already JPEG, using directly
+[2026-12-28 22:14:52.143] [info]  [AudioPlayerNative] playback input=1 sequence=4 stage=input_open elapsed_ms=0
+[2026-12-28 22:14:52.270] [info]  [MediaControlsNative] Image is already JPEG, using directly
+[2026-12-28 22:14:52.484] [info]  [AudioPlayerNative] playback input=1 sequence=4 stage=response_headers elapsed_ms=341 network_wait_ms=340
+[2026-12-28 22:14:52.485] [info]  [AudioPlayerNative] playback input=1 sequence=4 stage=first_byte elapsed_ms=341 network_wait_ms=340
+[2026-12-28 22:14:52.657] [info]  [AudioPlayerNative] playback input=1 sequence=4 stage=decoder_ready elapsed_ms=513
+[2026-12-28 22:14:53.362] [info]  [AudioPlayerNative] audio source sample rate resolved: source_sample_rate=44100, device_sample_rate=48000, engine_mix_sample_rate=48000, exclusive=false
+[2026-12-28 22:14:53.362] [info]  [AudioPlayerNative] audio output backend selected: backend=wasapi, exclusive=false, engine_sample_rate=48000, engine_channels=2, negotiated_format=f32, sample_formats=s16,s32,f32,f64,u8
+[2026-12-28 22:14:53.363] [info]  [AudioPlayerNative] playback input=1 sequence=4 stage=first_pcm elapsed_ms=1219
+[2026-12-28 22:14:53.363] [info]  [AudioPlayerNative] WASAPI shared output thread registered with MMCSS Pro Audio
+[2026-12-28 22:14:53.363] [info]  [PlayerController] playback restart { time: 23, reason: 'seek' }
+[2026-12-28 22:14:53.383] [info]  [AudioPlayerNative] WASAPI shared opening: requested='auto', sample_rate=48000, engine_sample_rate=48000, channels=2, preferred_output_format=S16, format=F32, buffer_frames=1056, buffer_100ns=0
+[2026-12-28 22:14:53.383] [info]  [AudioPlayerNative] WASAPI shared output started: requested='auto', sample_rate=48000, engine_sample_rate=48000
+[2026-12-28 22:14:53.384] [info]  [PlayerController] core state changed { state: 'paused', reason: 'source-applied' }
+[2026-12-28 22:14:53.387] [info]  [PlayerEngine] Track loudness applied {"lufs":-8.4,"referenceLufs":-14,"peakDb":0.1,"upstreamGainDb":0,"gainDb":"-5.60 dB"}
+[2026-12-28 22:14:53.387] [info]  [PlayerController] core state changed { state: 'playing', reason: 'play' }
+[2026-12-28 22:14:53.387] [info]  [PlayerMetadata] Current reader metadata {"seq":4,"title":"爱在西元前(R&B)","artist":"COMMUNITY康米爱","hasAlbum":true,"hasCover":false,"lyricCharacters":0,"duration":232.04}
+[2026-12-28 22:14:53.391] [info]  [PlayerPlayback] Track playback committed {"trackId":"938790975","requestSeq":1,"nativeTrackSeq":4,"autoPlay":true}
+[2026-12-28 22:14:53.417] [info]  [PlayerHistory] Cloud play history uploaded {"track":{"id":"938790975","title":"爱在西元前 (R&B)","artist":"COMMUNITY康米爱","album":"爱在西元前(R&B)","duration":232,"hash":"55AE1D34C2AAEE22C3AD3A0FC79A034E","privilege":8,"payType":0,"source":""},"mxid":938790975,"playedAt":1798467293}
+[2026-12-28 22:14:53.517] [info]  [MediaControlsNative] Image is already JPEG, using directly
+[2026-12-28 22:14:53.808] [info]  [Updater] Fetching latest prerelease tag via GitHub API...
+[2026-12-28 22:14:53.882] [info]  [ListenTime] Playback start accepted {"mixsongid":938790975}
+[2026-12-28 22:14:54.467] [info]  [Updater] Using accelerated feed URL: https://gh.monlor.com/https://github.com/hoowhoami/EchoMusic/releases/download/v2.3.4-beta.5
+[2026-12-28 22:14:54.467] [info]  Checking for update
+[2026-12-28 22:14:54.808] [info]  [PluginUpdates] Startup update check started
+[2026-12-28 22:14:55.366] [info]  [PluginUpdates] index loaded {
+  sourceId: 'github:example-user/echo-music-downloader',
+  durationMs: 557,
+  manifestCount: 1
+}
+[2026-12-28 22:14:55.367] [info]  [PluginUpdates] index loaded {
+  sourceId: 'github:example-user/echo-ningguang-plugins',
+  durationMs: 558,
+  manifestCount: 1
+}
+[2026-12-28 22:14:55.509] [info]  Update for version 2.3.4-beta.5 is not available (latest version: 2.3.4-beta.5, downgrade is disallowed).
+[2026-12-28 22:14:55.588] [info]  [PluginUpdates] manifests loaded {
+  sourceId: 'github:example-user/echo-music-downloader',
+  durationMs: 222
+}
+[2026-12-28 22:14:55.588] [info]  [PluginUpdates] source check finished {
+  sourceId: 'github:example-user/echo-music-downloader',
+  durationMs: 779,
+  error: ''
+}
+[2026-12-28 22:14:55.589] [info]  [PluginUpdates] manifests loaded {
+  sourceId: 'github:example-user/echo-ningguang-plugins',
+  durationMs: 222
+}
+[2026-12-28 22:14:55.589] [info]  [PluginUpdates] source check finished {
+  sourceId: 'github:example-user/echo-ningguang-plugins',
+  durationMs: 780,
+  error: ''
+}
+[2026-12-28 22:14:55.590] [info]  [PluginUpdates] installed plugin check finished { installedCount: 7, durationMs: 781 }
+[2026-12-28 22:14:55.591] [info]  [PluginUpdates] Startup update check finished {"ok":true,"updates":0}
+[2026-12-28 22:14:56.486] [info]  [TitlebarPointer] {
+  windowId: 1,
+  source: 'WM_PARENTNOTIFY',
+  decision: 'notify-renderer',
+  eventId: 1
+}
+[2026-12-28 22:15:29.013] [info]  [TitlebarPointer] {
+  windowId: 1,
+  source: 'WM_SYSCOMMAND',
+  decision: 'notify-renderer',
+  eventId: 2
+}
+[2026-12-28 22:15:33.032] [info]  [TitlebarPointer] {
+  windowId: 1,
+  source: 'WM_LBUTTONDOWN',
+  decision: 'notify-renderer',
+  eventId: 3
+}
+[2026-12-28 22:15:40.939] [info]  [PluginResources] 请求选择目录 {
+  pluginId: 'echo-music-downloader',
+  access: 'read-write',
+  purpose: '保存插件下载的音乐文件（含歌词与封面）'
+}
+[2026-12-28 22:15:47.851] [info]  [PluginResources] 目录选择结束 { pluginId: 'echo-music-downloader', canceled: false }
+[2026-12-28 22:16:42.356] [info]  [TitlebarPointer] {
+  windowId: 1,
+  source: 'WM_LBUTTONDOWN',
+  decision: 'notify-renderer',
+  eventId: 4
+}
+[2026-12-28 22:16:46.204] [info]  [FavoritesLoader] load completed {"total":64,"pages":1,"durationMs":102}
+[2026-12-28 22:16:50.267] [info]  [ListenTime] Grade synced periodically {"baselineDSec":547624,"diffSec":60,"pendingMsLeft":55015.90999999546,"ledgerDSec":547684}
+[2026-12-28 22:17:50.188] [info]  [ListenTime] Grade synced periodically {"baselineDSec":547684,"diffSec":60,"pendingMsLeft":54697.05199999611,"ledgerDSec":547744}
+[2026-12-28 22:18:21.924] [warn]  [AudioPlayerNative] treating trailing decode error as EOF: FFmpeg error -1094995529: Invalid data found when processing input
+[2026-12-28 22:18:22.424] [info]  [PlayerController] core state changed { state: 'draining', reason: 'playback-end' }
+[2026-12-28 22:18:22.434] [info]  [Thumbar] setThumbarButtons result: true
+[2026-12-28 22:18:22.443] [info]  [Thumbar] setThumbarButtons result: true
+[2026-12-28 22:18:22.566] [info]  [MediaControlsNative] Image is already JPEG, using directly
+[2026-12-28 22:18:22.606] [info]  [ListenTime] Listening report completed {"mixsongid":938790975,"durationMs":206598,"state":"完整播放"}
+[2026-12-28 22:18:22.692] [info]  [AudioPlayerNative] playback input=2 sequence=7 stage=input_open elapsed_ms=0
+[2026-12-28 22:18:22.816] [info]  [MediaControlsNative] Image is already JPEG, using directly
+[2026-12-28 22:18:22.961] [info]  [AudioPlayerNative] playback input=2 sequence=7 stage=response_headers elapsed_ms=268 network_wait_ms=268
+[2026-12-28 22:18:22.962] [info]  [AudioPlayerNative] playback input=2 sequence=7 stage=first_byte elapsed_ms=268 network_wait_ms=268
+[2026-12-28 22:18:23.114] [info]  [AudioPlayerNative] playback input=2 sequence=7 stage=decoder_ready elapsed_ms=421
+[2026-12-28 22:18:23.854] [info]  [AudioPlayerNative] audio source sample rate resolved: source_sample_rate=44100, device_sample_rate=48000, engine_mix_sample_rate=48000, exclusive=false
+[2026-12-28 22:18:23.854] [info]  [AudioPlayerNative] audio output backend selected: backend=wasapi, exclusive=false, engine_sample_rate=48000, engine_channels=2, negotiated_format=f32, sample_formats=s16,s32,f32,f64,u8
+[2026-12-28 22:18:23.855] [info]  [AudioPlayerNative] playback input=2 sequence=7 stage=first_pcm elapsed_ms=1162
+[2026-12-28 22:18:23.855] [info]  [AudioPlayerNative] WASAPI shared output thread registered with MMCSS Pro Audio
+[2026-12-28 22:18:23.855] [info]  [PlayerController] playback restart { time: 227, reason: 'seek' }
+[2026-12-28 22:18:23.873] [info]  [AudioPlayerNative] WASAPI shared opening: requested='auto', sample_rate=48000, engine_sample_rate=48000, channels=2, preferred_output_format=S16, format=F32, buffer_frames=1056, buffer_100ns=0
+[2026-12-28 22:18:23.874] [info]  [AudioPlayerNative] WASAPI shared output started: requested='auto', sample_rate=48000, engine_sample_rate=48000
+[2026-12-28 22:18:23.874] [info]  [PlayerController] core state changed { state: 'paused', reason: 'source-applied' }
+[2026-12-28 22:18:23.877] [info]  [PlayerController] core state changed { state: 'playing', reason: 'play' }
+[2026-12-28 22:18:23.878] [info]  [PlayerMetadata] Current reader metadata {"seq":7,"title":"爱在西元前(R&B)","artist":"COMMUNITY康米爱","hasAlbum":true,"hasCover":false,"lyricCharacters":0,"duration":232.04}
+[2026-12-28 22:18:23.881] [info]  [PlayerPlayback] Track playback committed {"trackId":"938790975","requestSeq":2,"nativeTrackSeq":7,"autoPlay":true}
+[2026-12-28 22:18:23.903] [info]  [PlayerHistory] Cloud play history uploaded {"track":{"id":"938790975","title":"爱在西元前 (R&B)","artist":"COMMUNITY康米爱","album":"爱在西元前(R&B)","duration":232,"hash":"55AE1D34C2AAEE22C3AD3A0FC79A034E","privilege":8,"payType":0,"source":""},"mxid":938790975,"playedAt":1798467503}
+[2026-12-28 22:18:24.008] [info]  [MediaControlsNative] Image is already JPEG, using directly
+[2026-12-28 22:18:25.493] [info]  [ListenTime] Playback start accepted {"mixsongid":938790975}
+[2026-12-28 22:18:28.414] [warn]  [AudioPlayerNative] treating trailing decode error as EOF: FFmpeg error -1094995529: Invalid data found when processing input
+[2026-12-28 22:18:28.914] [info]  [PlayerController] core state changed { state: 'draining', reason: 'playback-end' }
+[2026-12-28 22:18:28.922] [info]  [Thumbar] setThumbarButtons result: true
+[2026-12-28 22:18:28.931] [info]  [Thumbar] setThumbarButtons result: true
+[2026-12-28 22:18:28.976] [info]  [ListenTime] Listening report completed {"mixsongid":938790975,"durationMs":4551,"state":"完整播放"}
+[2026-12-28 22:18:29.059] [info]  [MediaControlsNative] Image is already JPEG, using directly
+[2026-12-28 22:18:29.063] [info]  [AudioPlayerNative] playback input=3 sequence=10 stage=input_open elapsed_ms=0
+[2026-12-28 22:18:29.101] [info]  [AudioPlayerNative] playback input=3 sequence=10 stage=response_headers elapsed_ms=38 network_wait_ms=37
+[2026-12-28 22:18:29.104] [info]  [AudioPlayerNative] playback input=3 sequence=10 stage=first_byte elapsed_ms=41 network_wait_ms=40
+[2026-12-28 22:18:29.184] [info]  [MediaControlsNative] Image is already JPEG, using directly
+[2026-12-28 22:18:29.257] [info]  [AudioPlayerNative] playback input=3 sequence=10 stage=decoder_ready elapsed_ms=194
+[2026-12-28 22:18:30.072] [info]  [AudioPlayerNative] audio source sample rate resolved: source_sample_rate=44100, device_sample_rate=48000, engine_mix_sample_rate=48000, exclusive=false
+[2026-12-28 22:18:30.072] [info]  [AudioPlayerNative] audio output backend selected: backend=wasapi, exclusive=false, engine_sample_rate=48000, engine_channels=2, negotiated_format=f32, sample_formats=s16,s32,f32,f64,u8
+[2026-12-28 22:18:30.072] [info]  [AudioPlayerNative] playback input=3 sequence=10 stage=first_pcm elapsed_ms=1009
+[2026-12-28 22:18:30.072] [info]  [AudioPlayerNative] WASAPI shared output thread registered with MMCSS Pro Audio
+[2026-12-28 22:18:30.072] [info]  [PlayerController] playback restart { time: 227, reason: 'seek' }
+[2026-12-28 22:18:30.091] [info]  [AudioPlayerNative] WASAPI shared opening: requested='auto', sample_rate=48000, engine_sample_rate=48000, channels=2, preferred_output_format=S16, format=F32, buffer_frames=1056, buffer_100ns=0
+[2026-12-28 22:18:30.091] [info]  [AudioPlayerNative] WASAPI shared output started: requested='auto', sample_rate=48000, engine_sample_rate=48000
+[2026-12-28 22:18:30.091] [info]  [PlayerController] core state changed { state: 'paused', reason: 'source-applied' }
+[2026-12-28 22:18:30.093] [info]  [PlayerController] core state changed { state: 'playing', reason: 'play' }
+[2026-12-28 22:18:30.094] [info]  [PlayerMetadata] Current reader metadata {"seq":10,"title":"爱在西元前(R&B)","artist":"COMMUNITY康米爱","hasAlbum":true,"hasCover":false,"lyricCharacters":0,"duration":232.04}
+[2026-12-28 22:18:30.097] [info]  [PlayerPlayback] Track playback committed {"trackId":"938790975","requestSeq":3,"nativeTrackSeq":10,"autoPlay":true}
+[2026-12-28 22:18:30.119] [info]  [PlayerHistory] Cloud play history uploaded {"track":{"id":"938790975","title":"爱在西元前 (R&B)","artist":"COMMUNITY康米爱","album":"爱在西元前(R&B)","duration":232,"hash":"55AE1D34C2AAEE22C3AD3A0FC79A034E","privilege":8,"payType":0,"source":""},"mxid":938790975,"playedAt":1798467510}
+[2026-12-28 22:18:30.229] [info]  [MediaControlsNative] Image is already JPEG, using directly
+[2026-12-28 22:18:31.979] [info]  [ListenTime] Playback start accepted {"mixsongid":938790975}
+[2026-12-28 22:18:34.624] [warn]  [AudioPlayerNative] treating trailing decode error as EOF: FFmpeg error -1094995529: Invalid data found when processing input
+[2026-12-28 22:18:35.125] [info]  [PlayerController] core state changed { state: 'draining', reason: 'playback-end' }
+[2026-12-28 22:18:35.133] [info]  [Thumbar] setThumbarButtons result: true
+[2026-12-28 22:18:35.142] [info]  [Thumbar] setThumbarButtons result: true
+[2026-12-28 22:18:35.187] [info]  [ListenTime] Listening report completed {"mixsongid":938790975,"durationMs":4630,"state":"完整播放"}
+[2026-12-28 22:18:35.258] [info]  [MediaControlsNative] Image is already JPEG, using directly
+[2026-12-28 22:18:35.261] [info]  [AudioPlayerNative] playback input=4 sequence=13 stage=input_open elapsed_ms=0
+[2026-12-28 22:18:35.303] [info]  [AudioPlayerNative] playback input=4 sequence=13 stage=response_headers elapsed_ms=41 network_wait_ms=41
+[2026-12-28 22:18:35.303] [info]  [AudioPlayerNative] playback input=4 sequence=13 stage=first_byte elapsed_ms=41 network_wait_ms=41
+[2026-12-28 22:18:35.393] [info]  [MediaControlsNative] Image is already JPEG, using directly
+[2026-12-28 22:18:35.509] [info]  [AudioPlayerNative] playback input=4 sequence=13 stage=decoder_ready elapsed_ms=248
+[2026-12-28 22:18:36.358] [info]  [AudioPlayerNative] audio source sample rate resolved: source_sample_rate=44100, device_sample_rate=48000, engine_mix_sample_rate=48000, exclusive=false
+[2026-12-28 22:18:36.358] [info]  [AudioPlayerNative] audio output backend selected: backend=wasapi, exclusive=false, engine_sample_rate=48000, engine_channels=2, negotiated_format=f32, sample_formats=s16,s32,f32,f64,u8
+[2026-12-28 22:18:36.358] [info]  [AudioPlayerNative] playback input=4 sequence=13 stage=first_pcm elapsed_ms=1097
+[2026-12-28 22:18:36.358] [info]  [AudioPlayerNative] WASAPI shared output thread registered with MMCSS Pro Audio
+[2026-12-28 22:18:36.358] [info]  [PlayerController] playback restart { time: 227, reason: 'seek' }
+[2026-12-28 22:18:36.377] [info]  [AudioPlayerNative] WASAPI shared opening: requested='auto', sample_rate=48000, engine_sample_rate=48000, channels=2, preferred_output_format=S16, format=F32, buffer_frames=1056, buffer_100ns=0
+[2026-12-28 22:18:36.377] [info]  [AudioPlayerNative] WASAPI shared output started: requested='auto', sample_rate=48000, engine_sample_rate=48000
+[2026-12-28 22:18:36.377] [info]  [PlayerController] core state changed { state: 'paused', reason: 'source-applied' }
+[2026-12-28 22:18:36.380] [info]  [PlayerController] core state changed { state: 'playing', reason: 'play' }
+[2026-12-28 22:18:36.380] [info]  [PlayerMetadata] Current reader metadata {"seq":13,"title":"爱在西元前(R&B)","artist":"COMMUNITY康米爱","hasAlbum":true,"hasCover":false,"lyricCharacters":0,"duration":232.04}
+[2026-12-28 22:18:36.383] [info]  [PlayerPlayback] Track playback committed {"trackId":"938790975","requestSeq":4,"nativeTrackSeq":13,"autoPlay":true}
+[2026-12-28 22:18:36.406] [info]  [PlayerHistory] Cloud play history uploaded {"track":{"id":"938790975","title":"爱在西元前 (R&B)","artist":"COMMUNITY康米爱","album":"爱在西元前(R&B)","duration":232,"hash":"55AE1D34C2AAEE22C3AD3A0FC79A034E","privilege":8,"payType":0,"source":""},"mxid":938790975,"playedAt":1798467516}
+[2026-12-28 22:18:36.505] [info]  [MediaControlsNative] Image is already JPEG, using directly
+[2026-12-28 22:18:38.187] [info]  [ListenTime] Playback start accepted {"mixsongid":938790975}
+[2026-12-28 22:18:40.914] [warn]  [AudioPlayerNative] treating trailing decode error as EOF: FFmpeg error -1094995529: Invalid data found when processing input
+[2026-12-28 22:18:41.415] [info]  [PlayerController] core state changed { state: 'draining', reason: 'playback-end' }
+[2026-12-28 22:18:41.424] [info]  [Thumbar] setThumbarButtons result: true
+[2026-12-28 22:18:41.432] [info]  [Thumbar] setThumbarButtons result: true
+[2026-12-28 22:18:41.478] [info]  [ListenTime] Listening report completed {"mixsongid":938790975,"durationMs":4586,"state":"完整播放"}
+[2026-12-28 22:18:41.545] [info]  [MediaControlsNative] Image is already JPEG, using directly
+[2026-12-28 22:18:41.560] [info]  [AudioPlayerNative] playback input=5 sequence=16 stage=input_open elapsed_ms=0
+[2026-12-28 22:18:41.600] [info]  [AudioPlayerNative] playback input=5 sequence=16 stage=response_headers elapsed_ms=39 network_wait_ms=39
+[2026-12-28 22:18:41.600] [info]  [AudioPlayerNative] playback input=5 sequence=16 stage=first_byte elapsed_ms=40 network_wait_ms=39
+[2026-12-28 22:18:41.685] [info]  [MediaControlsNative] Image is already JPEG, using directly
+[2026-12-28 22:18:41.761] [info]  [AudioPlayerNative] playback input=5 sequence=16 stage=decoder_ready elapsed_ms=200
+[2026-12-28 22:18:42.580] [info]  [AudioPlayerNative] audio source sample rate resolved: source_sample_rate=44100, device_sample_rate=48000, engine_mix_sample_rate=48000, exclusive=false
+[2026-12-28 22:18:42.581] [info]  [AudioPlayerNative] audio output backend selected: backend=wasapi, exclusive=false, engine_sample_rate=48000, engine_channels=2, negotiated_format=f32, sample_formats=s16,s32,f32,f64,u8
+[2026-12-28 22:18:42.581] [info]  [AudioPlayerNative] playback input=5 sequence=16 stage=first_pcm elapsed_ms=1020
+[2026-12-28 22:18:42.581] [info]  [AudioPlayerNative] WASAPI shared output thread registered with MMCSS Pro Audio
+[2026-12-28 22:18:42.581] [info]  [PlayerController] playback restart { time: 227, reason: 'seek' }
+[2026-12-28 22:18:42.599] [info]  [AudioPlayerNative] WASAPI shared opening: requested='auto', sample_rate=48000, engine_sample_rate=48000, channels=2, preferred_output_format=S16, format=F32, buffer_frames=1056, buffer_100ns=0
+[2026-12-28 22:18:42.599] [info]  [AudioPlayerNative] WASAPI shared output started: requested='auto', sample_rate=48000, engine_sample_rate=48000
+[2026-12-28 22:18:42.599] [info]  [PlayerController] core state changed { state: 'paused', reason: 'source-applied' }
+[2026-12-28 22:18:42.601] [info]  [PlayerController] core state changed { state: 'playing', reason: 'play' }
+[2026-12-28 22:18:42.602] [info]  [PlayerMetadata] Current reader metadata {"seq":16,"title":"爱在西元前(R&B)","artist":"COMMUNITY康米爱","hasAlbum":true,"hasCover":false,"lyricCharacters":0,"duration":232.04}
+[2026-12-28 22:18:42.607] [info]  [PlayerPlayback] Track playback committed {"trackId":"938790975","requestSeq":5,"nativeTrackSeq":16,"autoPlay":true}
+[2026-12-28 22:18:42.630] [info]  [PlayerHistory] Cloud play history uploaded {"track":{"id":"938790975","title":"爱在西元前 (R&B)","artist":"COMMUNITY康米爱","album":"爱在西元前(R&B)","duration":232,"hash":"55AE1D34C2AAEE22C3AD3A0FC79A034E","privilege":8,"payType":0,"source":""},"mxid":938790975,"playedAt":1798467522}
+[2026-12-28 22:18:42.733] [info]  [MediaControlsNative] Image is already JPEG, using directly
+[2026-12-28 22:18:44.477] [info]  [ListenTime] Playback start accepted {"mixsongid":938790975}
+[2026-12-28 22:18:47.134] [warn]  [AudioPlayerNative] treating trailing decode error as EOF: FFmpeg error -1094995529: Invalid data found when processing input
+[2026-12-28 22:18:47.634] [info]  [PlayerController] core state changed { state: 'draining', reason: 'playback-end' }
+[2026-12-28 22:18:47.642] [info]  [Thumbar] setThumbarButtons result: true
+[2026-12-28 22:18:47.651] [info]  [Thumbar] setThumbarButtons result: true
+[2026-12-28 22:18:47.696] [info]  [ListenTime] Listening report completed {"mixsongid":938790975,"durationMs":4625,"state":"完整播放"}
+[2026-12-28 22:18:47.767] [info]  [MediaControlsNative] Image is already JPEG, using directly
+[2026-12-28 22:18:47.769] [info]  [AudioPlayerNative] playback input=6 sequence=19 stage=input_open elapsed_ms=0
+[2026-12-28 22:18:47.809] [info]  [AudioPlayerNative] playback input=6 sequence=19 stage=response_headers elapsed_ms=40 network_wait_ms=40
+[2026-12-28 22:18:47.810] [info]  [AudioPlayerNative] playback input=6 sequence=19 stage=first_byte elapsed_ms=40 network_wait_ms=40
+[2026-12-28 22:18:47.899] [info]  [MediaControlsNative] Image is already JPEG, using directly
+[2026-12-28 22:18:47.970] [info]  [AudioPlayerNative] playback input=6 sequence=19 stage=decoder_ready elapsed_ms=200
+[2026-12-28 22:18:48.867] [info]  [AudioPlayerNative] audio source sample rate resolved: source_sample_rate=44100, device_sample_rate=48000, engine_mix_sample_rate=48000, exclusive=false
+[2026-12-28 22:18:48.867] [info]  [AudioPlayerNative] audio output backend selected: backend=wasapi, exclusive=false, engine_sample_rate=48000, engine_channels=2, negotiated_format=f32, sample_formats=s16,s32,f32,f64,u8
+[2026-12-28 22:18:48.867] [info]  [AudioPlayerNative] playback input=6 sequence=19 stage=first_pcm elapsed_ms=1098
+[2026-12-28 22:18:48.867] [info]  [AudioPlayerNative] WASAPI shared output thread registered with MMCSS Pro Audio
+[2026-12-28 22:18:48.868] [info]  [PlayerController] playback restart { time: 227, reason: 'seek' }
+[2026-12-28 22:18:48.885] [info]  [AudioPlayerNative] WASAPI shared opening: requested='auto', sample_rate=48000, engine_sample_rate=48000, channels=2, preferred_output_format=S16, format=F32, buffer_frames=1056, buffer_100ns=0
+[2026-12-28 22:18:48.886] [info]  [AudioPlayerNative] WASAPI shared output started: requested='auto', sample_rate=48000, engine_sample_rate=48000
+[2026-12-28 22:18:48.886] [info]  [PlayerController] core state changed { state: 'paused', reason: 'source-applied' }
+[2026-12-28 22:18:48.888] [info]  [PlayerController] core state changed { state: 'playing', reason: 'play' }
+[2026-12-28 22:18:48.888] [info]  [PlayerMetadata] Current reader metadata {"seq":19,"title":"爱在西元前(R&B)","artist":"COMMUNITY康米爱","hasAlbum":true,"hasCover":false,"lyricCharacters":0,"duration":232.04}
+[2026-12-28 22:18:48.891] [info]  [PlayerPlayback] Track playback committed {"trackId":"938790975","requestSeq":6,"nativeTrackSeq":19,"autoPlay":true}
+[2026-12-28 22:18:48.928] [info]  [PlayerHistory] Cloud play history uploaded {"track":{"id":"938790975","title":"爱在西元前 (R&B)","artist":"COMMUNITY康米爱","album":"爱在西元前(R&B)","duration":232,"hash":"55AE1D34C2AAEE22C3AD3A0FC79A034E","privilege":8,"payType":0,"source":""},"mxid":938790975,"playedAt":1798467528}
+[2026-12-28 22:18:49.023] [info]  [MediaControlsNative] Image is already JPEG, using directly
+[2026-12-28 22:18:50.303] [info]  [ListenTime] Grade synced periodically {"baselineDSec":547744,"diffSec":60,"pendingMsLeft":46016.99699999692,"ledgerDSec":547804}
+[2026-12-28 22:18:50.697] [info]  [ListenTime] Playback start accepted {"mixsongid":938790975}
+[2026-12-28 22:18:53.424] [warn]  [AudioPlayerNative] treating trailing decode error as EOF: FFmpeg error -1094995529: Invalid data found when processing input
+[2026-12-28 22:18:53.924] [info]  [PlayerController] core state changed { state: 'draining', reason: 'playback-end' }
+[2026-12-28 22:18:53.933] [info]  [Thumbar] setThumbarButtons result: true
+[2026-12-28 22:18:53.943] [info]  [Thumbar] setThumbarButtons result: true
+[2026-12-28 22:18:53.989] [info]  [ListenTime] Listening report completed {"mixsongid":938790975,"durationMs":4592,"state":"完整播放"}
+[2026-12-28 22:18:54.065] [info]  [MediaControlsNative] Image is already JPEG, using directly
+[2026-12-28 22:18:54.087] [info]  [AudioPlayerNative] playback input=7 sequence=22 stage=input_open elapsed_ms=0
+[2026-12-28 22:18:54.221] [info]  [MediaControlsNative] Image is already JPEG, using directly
+[2026-12-28 22:18:54.245] [info]  [AudioPlayerNative] playback input=7 sequence=22 stage=response_headers elapsed_ms=157 network_wait_ms=156
+[2026-12-28 22:18:54.245] [info]  [AudioPlayerNative] playback input=7 sequence=22 stage=first_byte elapsed_ms=157 network_wait_ms=157
+[2026-12-28 22:18:54.369] [info]  [AudioPlayerNative] playback input=7 sequence=22 stage=decoder_ready elapsed_ms=282
+[2026-12-28 22:18:55.095] [info]  [AudioPlayerNative] audio source sample rate resolved: source_sample_rate=44100, device_sample_rate=48000, engine_mix_sample_rate=48000, exclusive=false
+[2026-12-28 22:18:55.095] [info]  [AudioPlayerNative] audio output backend selected: backend=wasapi, exclusive=false, engine_sample_rate=48000, engine_channels=2, negotiated_format=f32, sample_formats=s16,s32,f32,f64,u8
+[2026-12-28 22:18:55.095] [info]  [AudioPlayerNative] playback input=7 sequence=22 stage=first_pcm elapsed_ms=1007
+[2026-12-28 22:18:55.095] [info]  [AudioPlayerNative] WASAPI shared output thread registered with MMCSS Pro Audio
+[2026-12-28 22:18:55.095] [info]  [PlayerController] playback restart { time: 227, reason: 'seek' }
+[2026-12-28 22:18:55.114] [info]  [AudioPlayerNative] WASAPI shared opening: requested='auto', sample_rate=48000, engine_sample_rate=48000, channels=2, preferred_output_format=S16, format=F32, buffer_frames=1056, buffer_100ns=0
+[2026-12-28 22:18:55.114] [info]  [AudioPlayerNative] WASAPI shared output started: requested='auto', sample_rate=48000, engine_sample_rate=48000
+[2026-12-28 22:18:55.114] [info]  [PlayerController] core state changed { state: 'paused', reason: 'source-applied' }
+[2026-12-28 22:18:55.117] [info]  [PlayerController] core state changed { state: 'playing', reason: 'play' }
+[2026-12-28 22:18:55.117] [info]  [PlayerMetadata] Current reader metadata {"seq":22,"title":"爱在西元前(R&B)","artist":"COMMUNITY康米爱","hasAlbum":true,"hasCover":false,"lyricCharacters":0,"duration":232.04}
+[2026-12-28 22:18:55.121] [info]  [PlayerPlayback] Track playback committed {"trackId":"938790975","requestSeq":7,"nativeTrackSeq":22,"autoPlay":true}
+[2026-12-28 22:18:55.143] [info]  [PlayerHistory] Cloud play history uploaded {"track":{"id":"938790975","title":"爱在西元前 (R&B)","artist":"COMMUNITY康米爱","album":"爱在西元前(R&B)","duration":232,"hash":"55AE1D34C2AAEE22C3AD3A0FC79A034E","privilege":8,"payType":0,"source":""},"mxid":938790975,"playedAt":1798467535}
+[2026-12-28 22:18:55.250] [info]  [MediaControlsNative] Image is already JPEG, using directly
+[2026-12-28 22:18:56.988] [info]  [ListenTime] Playback start accepted {"mixsongid":938790975}
+[2026-12-28 22:18:59.654] [warn]  [AudioPlayerNative] treating trailing decode error as EOF: FFmpeg error -1094995529: Invalid data found when processing input
+[2026-12-28 22:19:00.154] [info]  [PlayerController] core state changed { state: 'draining', reason: 'playback-end' }
+[2026-12-28 22:19:00.161] [info]  [Thumbar] setThumbarButtons result: true
+[2026-12-28 22:19:00.170] [info]  [Thumbar] setThumbarButtons result: true
+[2026-12-28 22:19:00.215] [info]  [ListenTime] Listening report completed {"mixsongid":938790975,"durationMs":4605,"state":"完整播放"}
+[2026-12-28 22:19:00.292] [info]  [MediaControlsNative] Image is already JPEG, using directly
+[2026-12-28 22:19:00.294] [info]  [AudioPlayerNative] playback input=8 sequence=25 stage=input_open elapsed_ms=0
+[2026-12-28 22:19:00.313] [info]  [AudioPlayerNative] playback input=8 sequence=25 stage=response_headers elapsed_ms=19 network_wait_ms=19
+[2026-12-28 22:19:00.313] [info]  [AudioPlayerNative] playback input=8 sequence=25 stage=first_byte elapsed_ms=19 network_wait_ms=19
+[2026-12-28 22:19:00.393] [info]  [AudioPlayerNative] playback input=8 sequence=25 stage=decoder_ready elapsed_ms=99
+[2026-12-28 22:19:00.420] [info]  [MediaControlsNative] Image is already JPEG, using directly
+[2026-12-28 22:19:00.989] [info]  [AudioPlayerNative] audio source sample rate resolved: source_sample_rate=44100, device_sample_rate=48000, engine_mix_sample_rate=48000, exclusive=false
+[2026-12-28 22:19:00.989] [info]  [AudioPlayerNative] audio output backend selected: backend=wasapi, exclusive=false, engine_sample_rate=48000, engine_channels=2, negotiated_format=f32, sample_formats=s16,s32,f32,f64,u8
+[2026-12-28 22:19:00.989] [info]  [AudioPlayerNative] playback input=8 sequence=25 stage=first_pcm elapsed_ms=695
+[2026-12-28 22:19:00.989] [info]  [AudioPlayerNative] WASAPI shared output thread registered with MMCSS Pro Audio
+[2026-12-28 22:19:00.989] [info]  [PlayerController] playback restart { time: 227, reason: 'seek' }
+[2026-12-28 22:19:01.007] [info]  [AudioPlayerNative] WASAPI shared opening: requested='auto', sample_rate=48000, engine_sample_rate=48000, channels=2, preferred_output_format=S16, format=F32, buffer_frames=1056, buffer_100ns=0
+[2026-12-28 22:19:01.008] [info]  [AudioPlayerNative] WASAPI shared output started: requested='auto', sample_rate=48000, engine_sample_rate=48000
+[2026-12-28 22:19:01.008] [info]  [PlayerController] core state changed { state: 'paused', reason: 'source-applied' }
+[2026-12-28 22:19:01.010] [info]  [PlayerController] core state changed { state: 'playing', reason: 'play' }
+[2026-12-28 22:19:01.010] [info]  [PlayerMetadata] Current reader metadata {"seq":25,"title":"爱在西元前(R&B)","artist":"COMMUNITY康米爱","hasAlbum":true,"hasCover":false,"lyricCharacters":0,"duration":232.04}
+[2026-12-28 22:19:01.013] [info]  [PlayerPlayback] Track playback committed {"trackId":"938790975","requestSeq":8,"nativeTrackSeq":25,"autoPlay":true}
+[2026-12-28 22:19:01.034] [info]  [PlayerHistory] Cloud play history uploaded {"track":{"id":"938790975","title":"爱在西元前 (R&B)","artist":"COMMUNITY康米爱","album":"爱在西元前(R&B)","duration":232,"hash":"55AE1D34C2AAEE22C3AD3A0FC79A034E","privilege":8,"payType":0,"source":""},"mxid":938790975,"playedAt":1798467541}
+[2026-12-28 22:19:01.139] [info]  [MediaControlsNative] Image is already JPEG, using directly
+[2026-12-28 22:19:03.212] [info]  [ListenTime] Playback start accepted {"mixsongid":938790975}
+[2026-12-28 22:19:05.544] [warn]  [AudioPlayerNative] treating trailing decode error as EOF: FFmpeg error -1094995529: Invalid data found when processing input
+[2026-12-28 22:19:06.044] [info]  [PlayerController] core state changed { state: 'draining', reason: 'playback-end' }
+[2026-12-28 22:19:06.052] [info]  [Thumbar] setThumbarButtons result: true
+[2026-12-28 22:19:06.060] [info]  [Thumbar] setThumbarButtons result: true
+[2026-12-28 22:19:06.184] [info]  [MediaControlsNative] Image is already JPEG, using directly
+[2026-12-28 22:19:06.188] [info]  [AudioPlayerNative] playback input=9 sequence=28 stage=input_open elapsed_ms=0
+[2026-12-28 22:19:06.205] [info]  [AudioPlayerNative] playback input=9 sequence=28 stage=response_headers elapsed_ms=16 network_wait_ms=16
+[2026-12-28 22:19:06.206] [info]  [AudioPlayerNative] playback input=9 sequence=28 stage=first_byte elapsed_ms=17 network_wait_ms=17
+[2026-12-28 22:19:06.226] [info]  [ListenTime] Listening report completed {"mixsongid":938790975,"durationMs":4563,"state":"完整播放"}
+[2026-12-28 22:19:06.281] [info]  [AudioPlayerNative] playback input=9 sequence=28 stage=decoder_ready elapsed_ms=92
+[2026-12-28 22:19:06.308] [info]  [MediaControlsNative] Image is already JPEG, using directly
+[2026-12-28 22:19:06.944] [info]  [AudioPlayerNative] audio source sample rate resolved: source_sample_rate=44100, device_sample_rate=48000, engine_mix_sample_rate=48000, exclusive=false
+[2026-12-28 22:19:06.945] [info]  [AudioPlayerNative] audio output backend selected: backend=wasapi, exclusive=false, engine_sample_rate=48000, engine_channels=2, negotiated_format=f32, sample_formats=s16,s32,f32,f64,u8
+[2026-12-28 22:19:06.945] [info]  [AudioPlayerNative] playback input=9 sequence=28 stage=first_pcm elapsed_ms=756
+[2026-12-28 22:19:06.945] [info]  [AudioPlayerNative] WASAPI shared output thread registered with MMCSS Pro Audio
+[2026-12-28 22:19:06.945] [info]  [PlayerController] playback restart { time: 227, reason: 'seek' }
+[2026-12-28 22:19:06.964] [info]  [AudioPlayerNative] WASAPI shared opening: requested='auto', sample_rate=48000, engine_sample_rate=48000, channels=2, preferred_output_format=S16, format=F32, buffer_frames=1056, buffer_100ns=0
+[2026-12-28 22:19:06.964] [info]  [AudioPlayerNative] WASAPI shared output started: requested='auto', sample_rate=48000, engine_sample_rate=48000
+[2026-12-28 22:19:06.964] [info]  [PlayerController] core state changed { state: 'paused', reason: 'source-applied' }
+[2026-12-28 22:19:06.967] [info]  [PlayerController] core state changed { state: 'playing', reason: 'play' }
+[2026-12-28 22:19:06.967] [info]  [PlayerMetadata] Current reader metadata {"seq":28,"title":"爱在西元前(R&B)","artist":"COMMUNITY康米爱","hasAlbum":true,"hasCover":false,"lyricCharacters":0,"duration":232.04}
+[2026-12-28 22:19:06.970] [info]  [PlayerPlayback] Track playback committed {"trackId":"938790975","requestSeq":9,"nativeTrackSeq":28,"autoPlay":true}
+[2026-12-28 22:19:06.991] [info]  [PlayerHistory] Cloud play history uploaded {"track":{"id":"938790975","title":"爱在西元前 (R&B)","artist":"COMMUNITY康米爱","album":"爱在西元前(R&B)","duration":232,"hash":"55AE1D34C2AAEE22C3AD3A0FC79A034E","privilege":8,"payType":0,"source":""},"mxid":938790975,"playedAt":1798467546}
+[2026-12-28 22:19:07.093] [info]  [MediaControlsNative] Image is already JPEG, using directly
+[2026-12-28 22:19:09.230] [info]  [ListenTime] Playback start accepted {"mixsongid":938790975}
+[2026-12-28 22:19:11.504] [warn]  [AudioPlayerNative] treating trailing decode error as EOF: FFmpeg error -1094995529: Invalid data found when processing input
+[2026-12-28 22:19:12.004] [info]  [PlayerController] core state changed { state: 'draining', reason: 'playback-end' }
+[2026-12-28 22:19:12.012] [info]  [Thumbar] setThumbarButtons result: true
+[2026-12-28 22:19:12.021] [info]  [Thumbar] setThumbarButtons result: true
+[2026-12-28 22:19:12.142] [info]  [MediaControlsNative] Image is already JPEG, using directly
+[2026-12-28 22:19:12.145] [info]  [AudioPlayerNative] playback input=10 sequence=31 stage=input_open elapsed_ms=0
+[2026-12-28 22:19:12.161] [info]  [AudioPlayerNative] playback input=10 sequence=31 stage=response_headers elapsed_ms=16 network_wait_ms=16
+[2026-12-28 22:19:12.162] [info]  [AudioPlayerNative] playback input=10 sequence=31 stage=first_byte elapsed_ms=16 network_wait_ms=16
+[2026-12-28 22:19:12.229] [info]  [ListenTime] Listening report completed {"mixsongid":938790975,"durationMs":4628,"state":"完整播放"}
+[2026-12-28 22:19:12.269] [info]  [MediaControlsNative] Image is already JPEG, using directly
+[2026-12-28 22:19:13.237] [info]  [AudioPlayerNative] playback input=10 sequence=31 stage=decoder_ready elapsed_ms=1091
+[2026-12-28 22:19:13.818] [info]  [AudioPlayerNative] audio source sample rate resolved: source_sample_rate=44100, device_sample_rate=48000, engine_mix_sample_rate=48000, exclusive=false
+[2026-12-28 22:19:13.819] [info]  [AudioPlayerNative] audio output backend selected: backend=wasapi, exclusive=false, engine_sample_rate=48000, engine_channels=2, negotiated_format=f32, sample_formats=s16,s32,f32,f64,u8
+[2026-12-28 22:19:13.819] [info]  [AudioPlayerNative] playback input=10 sequence=31 stage=first_pcm elapsed_ms=1674
+[2026-12-28 22:19:13.819] [info]  [AudioPlayerNative] WASAPI shared output thread registered with MMCSS Pro Audio
+[2026-12-28 22:19:13.819] [info]  [PlayerController] playback restart { time: 227, reason: 'seek' }
+[2026-12-28 22:19:13.837] [info]  [AudioPlayerNative] WASAPI shared opening: requested='auto', sample_rate=48000, engine_sample_rate=48000, channels=2, preferred_output_format=S16, format=F32, buffer_frames=1056, buffer_100ns=0
+[2026-12-28 22:19:13.838] [info]  [AudioPlayerNative] WASAPI shared output started: requested='auto', sample_rate=48000, engine_sample_rate=48000
+[2026-12-28 22:19:13.838] [info]  [PlayerController] core state changed { state: 'paused', reason: 'source-applied' }
+[2026-12-28 22:19:13.840] [info]  [PlayerController] core state changed { state: 'playing', reason: 'play' }
+[2026-12-28 22:19:13.841] [info]  [PlayerMetadata] Current reader metadata {"seq":31,"title":"爱在西元前(R&B)","artist":"COMMUNITY康米爱","hasAlbum":true,"hasCover":false,"lyricCharacters":0,"duration":232.04}
+[2026-12-28 22:19:13.846] [info]  [PlayerPlayback] Track playback committed {"trackId":"938790975","requestSeq":10,"nativeTrackSeq":31,"autoPlay":true}
+[2026-12-28 22:19:13.868] [info]  [PlayerHistory] Cloud play history uploaded {"track":{"id":"938790975","title":"爱在西元前 (R&B)","artist":"COMMUNITY康米爱","album":"爱在西元前(R&B)","duration":232,"hash":"55AE1D34C2AAEE22C3AD3A0FC79A034E","privilege":8,"payType":0,"source":""},"mxid":938790975,"playedAt":1798467553}
+[2026-12-28 22:19:13.963] [info]  [MediaControlsNative] Image is already JPEG, using directly
+[2026-12-28 22:19:15.237] [info]  [ListenTime] Playback start accepted {"mixsongid":938790975}
+[2026-12-28 22:19:18.374] [warn]  [AudioPlayerNative] treating trailing decode error as EOF: FFmpeg error -1094995529: Invalid data found when processing input
+[2026-12-28 22:19:18.874] [info]  [PlayerController] core state changed { state: 'draining', reason: 'playback-end' }
+[2026-12-28 22:19:18.882] [info]  [Thumbar] setThumbarButtons result: true
+[2026-12-28 22:19:18.890] [info]  [Thumbar] setThumbarButtons result: true
+[2026-12-28 22:19:18.936] [info]  [ListenTime] Listening report completed {"mixsongid":938790975,"durationMs":4638,"state":"完整播放"}
+[2026-12-28 22:19:19.008] [info]  [MediaControlsNative] Image is already JPEG, using directly
+[2026-12-28 22:19:19.011] [info]  [AudioPlayerNative] playback input=11 sequence=34 stage=input_open elapsed_ms=0
+[2026-12-28 22:19:19.028] [info]  [AudioPlayerNative] playback input=11 sequence=34 stage=response_headers elapsed_ms=16 network_wait_ms=16
+[2026-12-28 22:19:19.028] [info]  [AudioPlayerNative] playback input=11 sequence=34 stage=first_byte elapsed_ms=16 network_wait_ms=16
+[2026-12-28 22:19:19.094] [info]  [AudioPlayerNative] playback input=11 sequence=34 stage=decoder_ready elapsed_ms=82
+[2026-12-28 22:19:19.134] [info]  [MediaControlsNative] Image is already JPEG, using directly
+[2026-12-28 22:19:19.610] [info]  [AudioPlayerNative] audio source sample rate resolved: source_sample_rate=44100, device_sample_rate=48000, engine_mix_sample_rate=48000, exclusive=false
+[2026-12-28 22:19:19.610] [info]  [AudioPlayerNative] audio output backend selected: backend=wasapi, exclusive=false, engine_sample_rate=48000, engine_channels=2, negotiated_format=f32, sample_formats=s16,s32,f32,f64,u8
+[2026-12-28 22:19:19.611] [info]  [AudioPlayerNative] playback input=11 sequence=34 stage=first_pcm elapsed_ms=599
+[2026-12-28 22:19:19.611] [info]  [AudioPlayerNative] WASAPI shared output thread registered with MMCSS Pro Audio
+[2026-12-28 22:19:19.611] [info]  [PlayerController] playback restart { time: 227, reason: 'seek' }
+[2026-12-28 22:19:19.629] [info]  [AudioPlayerNative] WASAPI shared opening: requested='auto', sample_rate=48000, engine_sample_rate=48000, channels=2, preferred_output_format=S16, format=F32, buffer_frames=1056, buffer_100ns=0
+[2026-12-28 22:19:19.630] [info]  [AudioPlayerNative] WASAPI shared output started: requested='auto', sample_rate=48000, engine_sample_rate=48000
+[2026-12-28 22:19:19.630] [info]  [PlayerController] core state changed { state: 'paused', reason: 'source-applied' }
+[2026-12-28 22:19:19.631] [info]  [PlayerController] core state changed { state: 'playing', reason: 'play' }
+[2026-12-28 22:19:19.632] [info]  [PlayerMetadata] Current reader metadata {"seq":34,"title":"爱在西元前(R&B)","artist":"COMMUNITY康米爱","hasAlbum":true,"hasCover":false,"lyricCharacters":0,"duration":232.04}
+[2026-12-28 22:19:19.634] [info]  [PlayerPlayback] Track playback committed {"trackId":"938790975","requestSeq":11,"nativeTrackSeq":34,"autoPlay":true}
+[2026-12-28 22:19:19.656] [info]  [PlayerHistory] Cloud play history uploaded {"track":{"id":"938790975","title":"爱在西元前 (R&B)","artist":"COMMUNITY康米爱","album":"爱在西元前(R&B)","duration":232,"hash":"55AE1D34C2AAEE22C3AD3A0FC79A034E","privilege":8,"payType":0,"source":""},"mxid":938790975,"playedAt":1798467559}
+[2026-12-28 22:19:19.763] [info]  [MediaControlsNative] Image is already JPEG, using directly
+[2026-12-28 22:19:21.934] [info]  [ListenTime] Playback start accepted {"mixsongid":938790975}
+[2026-12-28 22:19:24.164] [warn]  [AudioPlayerNative] treating trailing decode error as EOF: FFmpeg error -1094995529: Invalid data found when processing input
+[2026-12-28 22:19:24.664] [info]  [PlayerController] core state changed { state: 'draining', reason: 'playback-end' }
+[2026-12-28 22:19:24.673] [info]  [Thumbar] setThumbarButtons result: true
+[2026-12-28 22:19:24.682] [info]  [Thumbar] setThumbarButtons result: true
+[2026-12-28 22:19:24.800] [info]  [MediaControlsNative] Image is already JPEG, using directly
+[2026-12-28 22:19:24.802] [info]  [AudioPlayerNative] playback input=12 sequence=37 stage=input_open elapsed_ms=0
+[2026-12-28 22:19:24.925] [info]  [MediaControlsNative] Image is already JPEG, using directly
+[2026-12-28 22:19:24.932] [info]  [ListenTime] Listening report completed {"mixsongid":938790975,"durationMs":4623,"state":"完整播放"}
+[2026-12-28 22:19:25.046] [info]  [AudioPlayerNative] playback input=12 sequence=37 stage=response_headers elapsed_ms=243 network_wait_ms=243
+[2026-12-28 22:19:25.047] [info]  [AudioPlayerNative] playback input=12 sequence=37 stage=first_byte elapsed_ms=244 network_wait_ms=244
+[2026-12-28 22:19:25.207] [info]  [AudioPlayerNative] playback input=12 sequence=37 stage=decoder_ready elapsed_ms=404
+[2026-12-28 22:19:26.077] [info]  [AudioPlayerNative] audio source sample rate resolved: source_sample_rate=44100, device_sample_rate=48000, engine_mix_sample_rate=48000, exclusive=false
+[2026-12-28 22:19:26.077] [info]  [AudioPlayerNative] audio output backend selected: backend=wasapi, exclusive=false, engine_sample_rate=48000, engine_channels=2, negotiated_format=f32, sample_formats=s16,s32,f32,f64,u8
+[2026-12-28 22:19:26.077] [info]  [AudioPlayerNative] playback input=12 sequence=37 stage=first_pcm elapsed_ms=1274
+[2026-12-28 22:19:26.077] [info]  [AudioPlayerNative] WASAPI shared output thread registered with MMCSS Pro Audio
+[2026-12-28 22:19:26.077] [info]  [PlayerController] playback restart { time: 227, reason: 'seek' }
+[2026-12-28 22:19:26.096] [info]  [AudioPlayerNative] WASAPI shared opening: requested='auto', sample_rate=48000, engine_sample_rate=48000, channels=2, preferred_output_format=S16, format=F32, buffer_frames=1056, buffer_100ns=0
+[2026-12-28 22:19:26.097] [info]  [AudioPlayerNative] WASAPI shared output started: requested='auto', sample_rate=48000, engine_sample_rate=48000
+[2026-12-28 22:19:26.097] [info]  [PlayerController] core state changed { state: 'paused', reason: 'source-applied' }
+[2026-12-28 22:19:26.099] [info]  [PlayerController] core state changed { state: 'playing', reason: 'play' }
+[2026-12-28 22:19:26.100] [info]  [PlayerMetadata] Current reader metadata {"seq":37,"title":"爱在西元前(R&B)","artist":"COMMUNITY康米爱","hasAlbum":true,"hasCover":false,"lyricCharacters":0,"duration":232.04}
+[2026-12-28 22:19:26.103] [info]  [PlayerPlayback] Track playback committed {"trackId":"938790975","requestSeq":12,"nativeTrackSeq":37,"autoPlay":true}
+[2026-12-28 22:19:26.134] [info]  [PlayerHistory] Cloud play history uploaded {"track":{"id":"938790975","title":"爱在西元前 (R&B)","artist":"COMMUNITY康米爱","album":"爱在西元前(R&B)","duration":232,"hash":"55AE1D34C2AAEE22C3AD3A0FC79A034E","privilege":8,"payType":0,"source":""},"mxid":938790975,"playedAt":1798467566}
+[2026-12-28 22:19:26.221] [info]  [MediaControlsNative] Image is already JPEG, using directly
+[2026-12-28 22:19:27.933] [info]  [ListenTime] Playback start accepted {"mixsongid":938790975}
+[2026-12-28 22:19:30.634] [warn]  [AudioPlayerNative] treating trailing decode error as EOF: FFmpeg error -1094995529: Invalid data found when processing input
+[2026-12-28 22:19:31.134] [info]  [PlayerController] core state changed { state: 'draining', reason: 'playback-end' }
+[2026-12-28 22:19:31.143] [info]  [Thumbar] setThumbarButtons result: true
+[2026-12-28 22:19:31.152] [info]  [Thumbar] setThumbarButtons result: true
+[2026-12-28 22:19:31.201] [info]  [ListenTime] Listening report completed {"mixsongid":938790975,"durationMs":4579,"state":"完整播放"}
+[2026-12-28 22:19:31.271] [info]  [MediaControlsNative] Image is already JPEG, using directly
+[2026-12-28 22:19:31.274] [info]  [AudioPlayerNative] playback input=13 sequence=40 stage=input_open elapsed_ms=0
+[2026-12-28 22:19:31.316] [info]  [AudioPlayerNative] playback input=13 sequence=40 stage=response_headers elapsed_ms=42 network_wait_ms=41
+[2026-12-28 22:19:31.316] [info]  [AudioPlayerNative] playback input=13 sequence=40 stage=first_byte elapsed_ms=42 network_wait_ms=41
+[2026-12-28 22:19:31.403] [info]  [MediaControlsNative] Image is already JPEG, using directly
+[2026-12-28 22:19:31.483] [info]  [AudioPlayerNative] playback input=13 sequence=40 stage=decoder_ready elapsed_ms=209
+[2026-12-28 22:19:32.243] [info]  [AudioPlayerNative] audio source sample rate resolved: source_sample_rate=44100, device_sample_rate=48000, engine_mix_sample_rate=48000, exclusive=false
+[2026-12-28 22:19:32.243] [info]  [AudioPlayerNative] audio output backend selected: backend=wasapi, exclusive=false, engine_sample_rate=48000, engine_channels=2, negotiated_format=f32, sample_formats=s16,s32,f32,f64,u8
+[2026-12-28 22:19:32.244] [info]  [AudioPlayerNative] playback input=13 sequence=40 stage=first_pcm elapsed_ms=969
+[2026-12-28 22:19:32.244] [info]  [AudioPlayerNative] WASAPI shared output thread registered with MMCSS Pro Audio
+[2026-12-28 22:19:32.244] [info]  [PlayerController] playback restart { time: 227, reason: 'seek' }
+[2026-12-28 22:19:32.262] [info]  [AudioPlayerNative] WASAPI shared opening: requested='auto', sample_rate=48000, engine_sample_rate=48000, channels=2, preferred_output_format=S16, format=F32, buffer_frames=1056, buffer_100ns=0
+[2026-12-28 22:19:32.263] [info]  [AudioPlayerNative] WASAPI shared output started: requested='auto', sample_rate=48000, engine_sample_rate=48000
+[2026-12-28 22:19:32.263] [info]  [PlayerController] core state changed { state: 'paused', reason: 'source-applied' }
+[2026-12-28 22:19:32.265] [info]  [PlayerController] core state changed { state: 'playing', reason: 'play' }
+[2026-12-28 22:19:32.266] [info]  [PlayerMetadata] Current reader metadata {"seq":40,"title":"爱在西元前(R&B)","artist":"COMMUNITY康米爱","hasAlbum":true,"hasCover":false,"lyricCharacters":0,"duration":232.04}
+[2026-12-28 22:19:32.272] [info]  [PlayerPlayback] Track playback committed {"trackId":"938790975","requestSeq":13,"nativeTrackSeq":40,"autoPlay":true}
+[2026-12-28 22:19:32.342] [info]  [PlayerHistory] Cloud play history uploaded {"track":{"id":"938790975","title":"爱在西元前 (R&B)","artist":"COMMUNITY康米爱","album":"爱在西元前(R&B)","duration":232,"hash":"55AE1D34C2AAEE22C3AD3A0FC79A034E","privilege":8,"payType":0,"source":""},"mxid":938790975,"playedAt":1798467572}
+[2026-12-28 22:19:32.388] [info]  [MediaControlsNative] Image is already JPEG, using directly
+[2026-12-28 22:19:34.199] [info]  [ListenTime] Playback start accepted {"mixsongid":938790975}
+[2026-12-28 22:19:36.804] [warn]  [AudioPlayerNative] treating trailing decode error as EOF: FFmpeg error -1094995529: Invalid data found when processing input
+[2026-12-28 22:19:37.304] [info]  [PlayerController] core state changed { state: 'draining', reason: 'playback-end' }
+[2026-12-28 22:19:37.312] [info]  [Thumbar] setThumbarButtons result: true
+[2026-12-28 22:19:37.320] [info]  [Thumbar] setThumbarButtons result: true
+[2026-12-28 22:19:37.365] [info]  [ListenTime] Listening report completed {"mixsongid":938790975,"durationMs":4649,"state":"完整播放"}
+[2026-12-28 22:19:37.434] [info]  [MediaControlsNative] Image is already JPEG, using directly
+[2026-12-28 22:19:37.453] [info]  [AudioPlayerNative] playback input=14 sequence=43 stage=input_open elapsed_ms=0
+[2026-12-28 22:19:37.493] [info]  [AudioPlayerNative] playback input=14 sequence=43 stage=response_headers elapsed_ms=40 network_wait_ms=39
+[2026-12-28 22:19:37.493] [info]  [AudioPlayerNative] playback input=14 sequence=43 stage=first_byte elapsed_ms=40 network_wait_ms=39
+[2026-12-28 22:19:37.574] [info]  [MediaControlsNative] Image is already JPEG, using directly
+[2026-12-28 22:19:37.659] [info]  [AudioPlayerNative] playback input=14 sequence=43 stage=decoder_ready elapsed_ms=205
+[2026-12-28 22:19:38.428] [info]  [AudioPlayerNative] audio source sample rate resolved: source_sample_rate=44100, device_sample_rate=48000, engine_mix_sample_rate=48000, exclusive=false
+[2026-12-28 22:19:38.428] [info]  [AudioPlayerNative] audio output backend selected: backend=wasapi, exclusive=false, engine_sample_rate=48000, engine_channels=2, negotiated_format=f32, sample_formats=s16,s32,f32,f64,u8
+[2026-12-28 22:19:38.429] [info]  [AudioPlayerNative] playback input=14 sequence=43 stage=first_pcm elapsed_ms=975
+[2026-12-28 22:19:38.429] [info]  [AudioPlayerNative] WASAPI shared output thread registered with MMCSS Pro Audio
+[2026-12-28 22:19:38.429] [info]  [PlayerController] playback restart { time: 227, reason: 'seek' }
+[2026-12-28 22:19:38.448] [info]  [AudioPlayerNative] WASAPI shared opening: requested='auto', sample_rate=48000, engine_sample_rate=48000, channels=2, preferred_output_format=S16, format=F32, buffer_frames=1056, buffer_100ns=0
+[2026-12-28 22:19:38.448] [info]  [AudioPlayerNative] WASAPI shared output started: requested='auto', sample_rate=48000, engine_sample_rate=48000
+[2026-12-28 22:19:38.448] [info]  [PlayerController] core state changed { state: 'paused', reason: 'source-applied' }
+[2026-12-28 22:19:38.453] [info]  [PlayerController] core state changed { state: 'playing', reason: 'play' }
+[2026-12-28 22:19:38.453] [info]  [PlayerMetadata] Current reader metadata {"seq":43,"title":"爱在西元前(R&B)","artist":"COMMUNITY康米爱","hasAlbum":true,"hasCover":false,"lyricCharacters":0,"duration":232.04}
+[2026-12-28 22:19:38.457] [info]  [PlayerPlayback] Track playback committed {"trackId":"938790975","requestSeq":14,"nativeTrackSeq":43,"autoPlay":true}
+[2026-12-28 22:19:38.484] [info]  [PlayerHistory] Cloud play history uploaded {"track":{"id":"938790975","title":"爱在西元前 (R&B)","artist":"COMMUNITY康米爱","album":"爱在西元前(R&B)","duration":232,"hash":"55AE1D34C2AAEE22C3AD3A0FC79A034E","privilege":8,"payType":0,"source":""},"mxid":938790975,"playedAt":1798467578}
+[2026-12-28 22:19:38.588] [info]  [MediaControlsNative] Image is already JPEG, using directly
+[2026-12-28 22:19:39.586] [info]  [Thumbar] setThumbarButtons result: true
+[2026-12-28 22:19:39.586] [info]  [PlayerController] core state changed { state: 'paused', reason: 'pause' }
+[2026-12-28 22:19:40.363] [info]  [ListenTime] Playback start accepted {"mixsongid":938790975}
+[2026-12-28 22:19:58.079] [info]  [AudioCapture] Loading native addon: C:\Asus\EchoMusic\resources\native\echo-audio-capture.node
+[2026-12-28 22:20:09.586] [info]  [AudioPlayerNative] audio output released after 30s pause
+[2026-12-28 22:20:19.250] [info]  Error: Command failed: chcp 65001|powershell -command "chcp 65001|Out-Null;Add-Type -AssemblyName PresentationCore;$families=[Windows.Media.Fonts]::SystemFontFamilies;foreach($family in $families){$name='';if(!$family.FamilyNames.TryGetValue([Windows.Markup.XmlLanguage]::GetLanguage('zh-cn'),[ref]$name)){$name=$family.FamilyNames[[Windows.Markup.XmlLanguage]::GetLanguage('en-us')]}echo $name}"
+'chcp' �����ڲ����ⲿ���Ҳ���ǿ����еĳ���
+���������ļ���
+
+    at genericNodeError (node:internal/errors:986:15)
+    at wrappedFn (node:internal/errors:540:14)
+    at ChildProcess.exithandler (node:child_process:417:12)
+    at ChildProcess.emit (node:events:514:28)
+    at maybeClose (node:internal/child_process:1141:16)
+    at ChildProcess._handle.onexit (node:internal/child_process:306:5)
+[2026-12-28 22:20:19.253] [info]  Error: spawn cscript ENOENT
+    at ChildProcess._handle.onexit (node:internal/child_process:287:19)
+    at onErrorNT (node:internal/child_process:525:16)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+[2026-12-28 22:20:36.310] [info]  [PlayerController] core state changed { state: 'seeking', reason: 'seek' }
+[2026-12-28 22:20:36.916] [warn]  [AudioPlayerNative] decoder seek completed slowly: target=158.380s elapsed=605ms
+[2026-12-28 22:20:36.916] [info]  [PlayerController] core state changed { state: 'paused', reason: 'seek-command' }
+[2026-12-28 22:20:36.916] [info]  [PlayerController] playback restart { time: 158.38, reason: 'seek' }
+[2026-12-28 22:20:37.360] [info]  [Thumbar] setThumbarButtons result: true
+[2026-12-28 22:20:37.361] [info]  [PlayerController] core state changed { state: 'output-reconfig', reason: 'output-restart' }
+[2026-12-28 22:20:37.375] [info]  [AudioPlayerNative] audio output backend selected: backend=wasapi, exclusive=false, engine_sample_rate=48000, engine_channels=2, negotiated_format=f32, sample_formats=s16,s32,f32,f64,u8
+[2026-12-28 22:20:37.375] [info]  [AudioPlayerNative] WASAPI shared output thread registered with MMCSS Pro Audio
+[2026-12-28 22:20:37.393] [info]  [AudioPlayerNative] WASAPI shared opening: requested='auto', sample_rate=48000, engine_sample_rate=48000, channels=2, preferred_output_format=S16, format=F32, buffer_frames=1056, buffer_100ns=0
+[2026-12-28 22:20:37.394] [info]  [AudioPlayerNative] WASAPI shared output started: requested='auto', sample_rate=48000, engine_sample_rate=48000
+[2026-12-28 22:20:37.394] [info]  [PlayerController] core state changed { state: 'buffering', reason: 'output-restart-restored' }
+[2026-12-28 22:20:37.394] [info]  [PlayerController] core state changed { state: 'playing', reason: 'play' }
+[2026-12-28 22:20:37.402] [info]  [Thumbar] setThumbarButtons result: true
+[2026-12-28 22:20:37.409] [info]  [Thumbar] setThumbarButtons result: true
+[2026-12-28 22:20:37.510] [verbose] [API] ✓ [GET] /user/grade/info
+  ├─ Auth: yes
+  ├─ Status: 200 | Time: 63.7ms
+  └─ Response: {"data":{"p_grade_point":6000,"servertime":"2026-12-28 22:21:01","finish_percent":70,"p_current_point":9849,"p_speed":1,"star_status":0,"duration":9127,"auth_info":"","p_grade":4,"d_sec":547624,"p_speed_info":{"p2":"2","p1":"1.5","p0":"1","p3":"2.5"},"userid":0000000000,"p_next_grade_point":12000,"p_next_grade":5,"star_id":0},"status":1,"error_code":0}
+[2026-12-28 22:20:37.567] [verbose] [API] ✓ [POST] /user/grade/info
+  ├─ Auth: yes
+  ├─ Body: {"d_sec":547804,"diff_sec":60}
+  ├─ Status: 200 | Time: 57.6ms
+  └─ Response: {"data":{"p_grade_point":6000,"servertime":"2026-12-28 22:21:01","finish_percent":70,"p_current_point":9849,"p_speed":1,"star_status":0,"duration":9127,"auth_info":"","p_grade":4,"d_sec":547624,"p_speed_info":{"p2":"2","p1":"1.5","p0":"1","p3":"2.5"},"userid":0000000000,"p_next_grade_point":12000,"p_next_grade":5,"star_id":0},"status":1,"error_code":0}
+[2026-12-28 22:20:37.567] [info]  [ListenTime] Grade synced periodically {"baselineDSec":547804,"diffSec":60,"pendingMsLeft":22638.361999996618,"ledgerDSec":547864}
+[2026-12-28 22:20:51.691] [info]  [TitlebarPointer] {
+  windowId: 1,
+  source: 'WM_LBUTTONDOWN',
+  decision: 'notify-renderer',
+  eventId: 5
+}
+[2026-12-28 22:21:37.643] [verbose] [API] ✓ [GET] /user/grade/info
+  ├─ Auth: yes
+  ├─ Status: 200 | Time: 60.6ms
+  └─ Response: {"data":{"p_grade_point":6000,"servertime":"2026-12-28 22:22:01","finish_percent":70,"p_current_point":9849,"p_speed":1,"star_status":0,"duration":9127,"auth_info":"","p_grade":4,"d_sec":547624,"p_speed_info":{"p2":"2","p1":"1.5","p0":"1","p3":"2.5"},"userid":0000000000,"p_next_grade_point":12000,"p_next_grade":5,"star_id":0},"status":1,"error_code":0}
+[2026-12-28 22:21:37.700] [verbose] [API] ✓ [POST] /user/grade/info
+  ├─ Auth: yes
+  ├─ Body: {"d_sec":547864,"diff_sec":60}
+  ├─ Status: 200 | Time: 57.5ms
+  └─ Response: {"data":{"p_grade_point":6000,"servertime":"2026-12-28 22:22:01","finish_percent":70,"p_current_point":9849,"p_speed":1,"star_status":0,"duration":9127,"auth_info":"","p_grade":4,"d_sec":547624,"p_speed_info":{"p2":"2","p1":"1.5","p0":"1","p3":"2.5"},"userid":0000000000,"p_next_grade_point":12000,"p_next_grade":5,"star_id":0},"status":1,"error_code":0}
+[2026-12-28 22:21:37.700] [info]  [ListenTime] Grade synced periodically {"baselineDSec":547864,"diffSec":60,"pendingMsLeft":22383.087999997893,"ledgerDSec":547924}
+[2026-12-28 22:21:50.544] [warn]  [AudioPlayerNative] treating trailing decode error as EOF: FFmpeg error -1094995529: Invalid data found when processing input
+[2026-12-28 22:21:51.045] [info]  [PlayerController] core state changed { state: 'draining', reason: 'playback-end' }
+[2026-12-28 22:21:51.053] [info]  [Thumbar] setThumbarButtons result: true
+[2026-12-28 22:21:51.062] [info]  [Thumbar] setThumbarButtons result: true
+[2026-12-28 22:21:51.156] [verbose] [API] ✓ [POST] /user/listen/report
+  ├─ Auth: yes
+  ├─ Body: {"event":"end","mixsongid":938790975,"duration":73812,"state":"完整播放"}
+  ├─ Status: 200 | Time: 94.5ms
+  └─ Response: {"status":1,"errcode":0}
+[2026-12-28 22:21:51.156] [info]  [ListenTime] Listening report completed {"mixsongid":938790975,"durationMs":73812,"state":"完整播放"}
+[2026-12-28 22:21:51.182] [info]  [MediaControlsNative] Image is already JPEG, using directly
+[2026-12-28 22:21:51.187] [verbose] [API] ✓ [GET] /privilege/lite?hash=55AE1D34C2AAEE22C3AD3A0FC79A034E&album_id=201042646
+  ├─ Auth: yes
+  ├─ Status: 200 | Time: 125.3ms
+  └─ Response: {"status":1,"error_code":0,"message":"","appid_group":32873,"should_cache":0,"data":[{"type":"audio","id":630008641,"album_id":"201042646","recommend_album_id":"201042646","album_audio_id":938790975,"hash":"55AE1D34C2AAEE22C3AD3A0FC79A034E","name":"COMMUNITY康米爱 - 爱在西元前 (R&B)","singername":"COMMUNITY康米爱","albumname":"爱在西元前(R&B)","level":2,"quality":"128","expire":0,"publish":1,"is_publish":1,"old_hide":1,"privilege":8,"status":1,"fail_process":0,"pay_type":0,"price":0,"pkg_price":0,"topic_url":"","topic_remark":"","info":{"duration":232000,"filesize":3713807,"bitrate":128,"extname":"mp3","flag":100,"image":"http://imge.kugou.com/stdmusic/{size}/20260727/20260727113758570110.jpg","imgsize":"[Object]","intro":""},"discount":[],"start_time":"0000-00-00","end_time":"0000-00-00","cd_url":"","cid":647498566,"old_cpy":0,"rebuy_pay_type":0,"is_search_top":0,"pay_block_text":"0","is_separate":0,"buy_count":0,"buy_count_vip":0,"buy_count_kubi":0,"buy_count_audios":0,"trans_param":{"musicpack_advance":0,"pay_block_tpl":1,"display":0,"display_rate":0,"cpy_grade":5,"cpy_level":1,"cid":647498566,"cpy_attr0":41951232,"cpy_map":"2","classmap":"[Object]","hash_multitrack":"772454AA746D610785E545F0E7BD0776","qualitymap":"[Object]","language":"国语","ipmap":"[Object]","songname_suffix":"(R&B)","ogg_128_hash":"F43CD7DA705B3747C71CA958A8F5FDB0","ogg_128_filesize":2692595,"ogg_320_hash":"6AF51C2A737467EE93B6B5745E7BCC5C","ogg_320_filesize":9107181,"union_cover":"http://imge.kugou.com/stdmusic/{size}/20260727/20260727113758570110.jpg","provider":5,"is_original":2,"flags":"[Object]"},"_msg":"Allow: the audio is free(copyright).","_errno":0,"relate_goods":["[Object]","[Object]","[Object]","[Object]","[Object]","[Object]","[Object]"]}],"quality_vip":[{"hash":"55ae1d34c2aaee22c3ad3a0fc79a034e","album_id":"201042646","album_audio_id":"938790975","name":"C... (truncated, 2171 chars)
+[2026-12-28 22:21:51.238] [verbose] [API] ✓ [GET] /youth/union/vip
+  ├─ Auth: yes
+  ├─ Status: 200 | Time: 175.9ms
+  └─ Response: {"data":{"is_vip":0,"roam_type":0,"m_reset_time":"","m_y_endtime":"","vip_clearday":"","vip_type":0,"vip_begin_time":"2021-06-10 11:43:03","roam_begin_time":"","vip_end_time":"2021-09-11 11:43:03","userid":0000000000,"vip_y_endtime":"","m_clearday":"","svip_level":0,"svip_score":0,"su_vip_clearday":"","su_vip_end_time":"","su_vip_y_endtime":"","su_vip_begin_time":"","busi_vip":[{"is_vip":1,"purchased_ios_type":0,"purchased_type":0,"is_paid_vip":0,"vip_clearday":"2026-12-22 12:38:56","latest_product_id":"","product_type":"svip","vip_begin_time":"2026-09-20 12:38:56","y_type":0,"vip_end_time":"2027-06-08 00:38:56","userid":0000000000,"vip_limit_quota":"[Object]","paid_vip_expire_time":"","busi_type":"concept"},{"is_vip":1,"purchased_ios_type":0,"purchased_type":0,"is_paid_vip":0,"vip_clearday":"2026-12-22 12:38:56","latest_product_id":"","product_type":"tvip","vip_begin_time":"2026-09-20 12:38:56","y_type":0,"vip_end_time":"2027-10-04 00:38:56","userid":0000000000,"vip_limit_quota":"[Object]","paid_vip_expire_time":"","busi_type":"concept"}],"m_begin_time":"2021-06-10 11:43:03","user_y_type":0,"user_type":0,"y_type":0,"m_end_time":"2021-09-11 11:43:03","roam_end_time":"","m_is_old":0,"m_type":0},"status":1,"error_code":0}
+[2026-12-28 22:21:51.265] [verbose] [API] ✓ [GET] /user/verify
+  ├─ Auth: yes
+  ├─ Status: 200 | Time: 23.6ms
+  └─ Response: {"data":{"valid":1,"auth":"6bfd5580eaefdd46327a4042b9e1097f:1798554135"},"status":1,"error_code":0}
+[2026-12-28 22:21:51.338] [verbose] [API] ✓ [GET] /song/url/auth/merge?hash=0365A5D3B8B4A55BF109C0BA3E337AB5&quality=flac&auth=6bfd5580eaefdd46327a4042b9e1097f:1798554135&album_id=201042646&album_audio_id=938790975
+  ├─ Auth: yes
+  ├─ Status: 200 | Time: 73.0ms
+  └─ Response: {"hash_token_query":"time...a314","hash":"0365A5D3B8B4A55BF109C0BA3E337AB5","classmap":{"attr0":234881032},"status":1,"volume":-8.4,"std_hash_time":232000,"backupUrl":["http://fs.youthandroid.kugou.com/202612282222/00000000000000000000000000000000/v3/00000000000000000000000000000000/yp/full/ap3116_us0000000000_df00000000000000000000000000_pi411_mo51_mx938790975_quflac_pa967177915_ct440400_s4192313489.flac"],"url":["http://fs.youthandroid2.kugou.com/202612282222/00000000000000000000000000000000/v3/00000000000000000000000000000000/yp/full/ap3116_us0000000000_df00000000000000000000000000_pi411_mo51_mx938790975_quflac_pa967177915_ct440400_s4192313489.flac","http://fs.youthandroid.kugou.com/202612282222/00000000000000000000000000000000/v3/00000000000000000000000000000000/yp/full/ap3116_us0000000000_df00000000000000000000000000_pi411_mo51_mx938790975_quflac_pa967177915_ct440400_s4192313489.flac"],"std_hash":"55ae1d34c2aaee22c3ad3a0fc79a034e","input_hash_token_query":"time...2874","fileSize":27436143,"tracker_through":{"identity_block":0,"cpy_grade":5,"musicpack_advance":0,"all_quality_free":0,"cpy_level":1},"trans_param":{"pay_block_tpl":1,"union_cover":"http://imge.kugou.com/stdmusic/{size}/20260727/20260727113758570110.jpg","provider":5,"cpy_attr0":41951232,"ogg_128_filesize":2692595,"display_rate":0,"cpy_map":"2","display":0,"qualitymap":{"bits":"801fe0db410007eb710e434","attr0":923853876,"attr1":1746927869},"is_original":2,"ogg_128_hash":"F43CD7DA705B3747C71CA958A8F5FDB0","flags":[],"ipmap":{"attr0":137480900608,"bits":"10002002801000"},"songname_suffix":"(R&B)","hash_multitrack":"772454AA746D610785E545F0E7BD0776","ogg_320_hash":"6AF51C2A737467EE93B6B5745E7BCC5C","language":"国语","classmap":{"attr0":234881032},"ogg_320_filesize":9107181},"fileH... (truncated, 2194 chars)
+[2026-12-28 22:21:51.340] [info]  [AudioPlayerNative] playback input=15 sequence=46 stage=input_open elapsed_ms=0
+[2026-12-28 22:21:51.464] [info]  [MediaControlsNative] Image is already JPEG, using directly
+[2026-12-28 22:21:51.610] [info]  [AudioPlayerNative] playback input=15 sequence=46 stage=response_headers elapsed_ms=269 network_wait_ms=269
+[2026-12-28 22:21:51.610] [info]  [AudioPlayerNative] playback input=15 sequence=46 stage=first_byte elapsed_ms=270 network_wait_ms=270
+[2026-12-28 22:21:51.777] [info]  [AudioPlayerNative] playback input=15 sequence=46 stage=decoder_ready elapsed_ms=437
+[2026-12-28 22:21:53.482] [info]  [AudioPlayerNative] audio source sample rate resolved: source_sample_rate=44100, device_sample_rate=48000, engine_mix_sample_rate=48000, exclusive=false
+[2026-12-28 22:21:53.482] [info]  [AudioPlayerNative] audio output backend selected: backend=wasapi, exclusive=false, engine_sample_rate=48000, engine_channels=2, negotiated_format=f32, sample_formats=s16,s32,f32,f64,u8
+[2026-12-28 22:21:53.482] [info]  [AudioPlayerNative] playback input=15 sequence=46 stage=first_pcm elapsed_ms=2142
+[2026-12-28 22:21:53.483] [info]  [AudioPlayerNative] WASAPI shared output thread registered with MMCSS Pro Audio
+[2026-12-28 22:21:53.483] [info]  [PlayerController] playback restart { time: 227, reason: 'seek' }
+[2026-12-28 22:21:53.503] [info]  [AudioPlayerNative] WASAPI shared opening: requested='auto', sample_rate=48000, engine_sample_rate=48000, channels=2, preferred_output_format=S16, format=F32, buffer_frames=1056, buffer_100ns=0
+[2026-12-28 22:21:53.503] [info]  [AudioPlayerNative] WASAPI shared output started: requested='auto', sample_rate=48000, engine_sample_rate=48000
+[2026-12-28 22:21:53.503] [info]  [PlayerController] core state changed { state: 'paused', reason: 'source-applied' }
+[2026-12-28 22:21:53.506] [info]  [PlayerController] core state changed { state: 'playing', reason: 'play' }
+[2026-12-28 22:21:53.506] [info]  [PlayerMetadata] Current reader metadata {"seq":46,"title":"爱在西元前(R&B)","artist":"COMMUNITY康米爱","hasAlbum":true,"hasCover":false,"lyricCharacters":0,"duration":232.04}
+[2026-12-28 22:21:53.509] [info]  [PlayerPlayback] Track playback committed {"trackId":"938790975","requestSeq":15,"nativeTrackSeq":46,"autoPlay":true}
+[2026-12-28 22:21:53.535] [verbose] [API] ✓ [POST] /youth/playhistory/upload
+  ├─ Auth: yes
+  ├─ Body: {"songs":[{"mxid":938790975,"ot":1798467713,"pc":1,"op":1}]}
+  ├─ Status: 200 | Time: 25.4ms
+  └─ Response: {"status":1,"error_code":0,"data":{"userid":0000000000,"pre_bp":"1798467602:1798467578:938790975","bp":"1798467737:1798467713:938790975"}}
+[2026-12-28 22:21:53.535] [info]  [PlayerHistory] Cloud play history uploaded {"track":{"id":"938790975","title":"爱在西元前 (R&B)","artist":"COMMUNITY康米爱","album":"爱在西元前(R&B)","duration":232,"hash":"55AE1D34C2AAEE22C3AD3A0FC79A034E","privilege":8,"payType":0,"source":""},"mxid":938790975,"playedAt":1798467713}
+[2026-12-28 22:21:53.592] [verbose] [API] ✓ [GET] /song/climax?hash=55AE1D34C2AAEE22C3AD3A0FC79A034E
+  ├─ Auth: yes
+  ├─ Status: 200 | Time: 83.2ms
+  └─ Response: {"status":1,"error_code":0,"errcode":0,"errmsg":"","data":[{"start_time":"76200","end_time":"107800","timelength":"31600","author_name":"COMMUNITY康米爱","hash":"55AE1D34C2AAEE22C3AD3A0FC79A034E","audio_id":"630008641","audio_name":"爱在西元前"}]}
+[2026-12-28 22:21:53.639] [info]  [MediaControlsNative] Image is already JPEG, using directly
+[2026-12-28 22:21:54.123] [verbose] [API] ✓ [POST] /user/listen/report
+  ├─ Auth: yes
+  ├─ Body: {"event":"start","mixsongid":938790975}
+  ├─ Status: 200 | Time: 47.4ms
+  └─ Response: {"status":1,"errcode":0}
+[2026-12-28 22:21:54.123] [info]  [ListenTime] Playback start accepted {"mixsongid":938790975}
+[2026-12-28 22:21:58.044] [warn]  [AudioPlayerNative] treating trailing decode error as EOF: FFmpeg error -1094995529: Invalid data found when processing input
+[2026-12-28 22:21:58.544] [info]  [PlayerController] core state changed { state: 'draining', reason: 'playback-end' }
+[2026-12-28 22:21:58.552] [info]  [Thumbar] setThumbarButtons result: true
+[2026-12-28 22:21:58.562] [info]  [Thumbar] setThumbarButtons result: true
+[2026-12-28 22:21:58.591] [verbose] [API] ✓ [GET] /privilege/lite?hash=55AE1D34C2AAEE22C3AD3A0FC79A034E&album_id=201042646
+  ├─ Auth: yes
+  ├─ Status: 200 | Time: 30.2ms
+  └─ Response: {"status":1,"error_code":0,"message":"","appid_group":32873,"should_cache":0,"data":[{"type":"audio","id":630008641,"album_id":"201042646","recommend_album_id":"201042646","album_audio_id":938790975,"hash":"55AE1D34C2AAEE22C3AD3A0FC79A034E","name":"COMMUNITY康米爱 - 爱在西元前 (R&B)","singername":"COMMUNITY康米爱","albumname":"爱在西元前(R&B)","level":2,"quality":"128","expire":0,"publish":1,"is_publish":1,"old_hide":1,"privilege":8,"status":1,"fail_process":0,"pay_type":0,"price":0,"pkg_price":0,"topic_url":"","topic_remark":"","info":{"duration":232000,"filesize":3713807,"bitrate":128,"extname":"mp3","flag":100,"image":"http://imge.kugou.com/stdmusic/{size}/20260727/20260727113758570110.jpg","imgsize":"[Object]","intro":""},"discount":[],"start_time":"0000-00-00","end_time":"0000-00-00","cd_url":"","cid":647498566,"old_cpy":0,"rebuy_pay_type":0,"is_search_top":0,"pay_block_text":"0","is_separate":0,"buy_count":0,"buy_count_vip":0,"buy_count_kubi":0,"buy_count_audios":0,"trans_param":{"musicpack_advance":0,"pay_block_tpl":1,"display":0,"display_rate":0,"cpy_grade":5,"cpy_level":1,"cid":647498566,"cpy_attr0":41951232,"cpy_map":"2","classmap":"[Object]","hash_multitrack":"772454AA746D610785E545F0E7BD0776","qualitymap":"[Object]","language":"国语","ipmap":"[Object]","songname_suffix":"(R&B)","ogg_128_hash":"F43CD7DA705B3747C71CA958A8F5FDB0","ogg_128_filesize":2692595,"ogg_320_hash":"6AF51C2A737467EE93B6B5745E7BCC5C","ogg_320_filesize":9107181,"union_cover":"http://imge.kugou.com/stdmusic/{size}/20260727/20260727113758570110.jpg","provider":5,"is_original":2,"flags":"[Object]"},"_msg":"Allow: the audio is free(copyright).","_errno":0,"relate_goods":["[Object]","[Object]","[Object]","[Object]","[Object]","[Object]","[Object]"]}],"quality_vip":[{"hash":"55ae1d34c2aaee22c3ad3a0fc79a034e","album_id":"201042646","album_audio_id":"938790975","name":"CO... (truncated, 2170 chars)
+[2026-12-28 22:21:58.618] [verbose] [API] ✓ [POST] /user/listen/report
+  ├─ Auth: yes
+  ├─ Body: {"event":"end","mixsongid":938790975,"duration":4602,"state":"完整播放"}
+  ├─ Status: 200 | Time: 57.1ms
+  └─ Response: {"status":1,"errcode":0}
+[2026-12-28 22:21:58.618] [info]  [ListenTime] Listening report completed {"mixsongid":938790975,"durationMs":4602,"state":"完整播放"}
+[2026-12-28 22:21:58.630] [verbose] [API] ✓ [GET] /user/verify
+  ├─ Auth: yes
+  ├─ Status: 200 | Time: 36.1ms
+  └─ Response: {"data":{"valid":1,"auth":"2394d8d5de326dc9f7196db38bc0e648:1798554142"},"status":1,"error_code":0}
+[2026-12-28 22:21:58.675] [info]  [MediaControlsNative] Image is already JPEG, using directly
+[2026-12-28 22:21:58.722] [verbose] [API] ✓ [GET] /song/url/auth/merge?hash=0365A5D3B8B4A55BF109C0BA3E337AB5&quality=flac&auth=2394d8d5de326dc9f7196db38bc0e648:1798554142&album_id=201042646&album_audio_id=938790975
+  ├─ Auth: yes
+  ├─ Status: 200 | Time: 91.7ms
+  └─ Response: {"hash_token_query":"time...a314","hash":"0365A5D3B8B4A55BF109C0BA3E337AB5","classmap":{"attr0":234881032},"status":1,"volume":-8.4,"std_hash_time":232000,"backupUrl":["http://fs.youthandroid.kugou.com/202612282222/00000000000000000000000000000000/v3/00000000000000000000000000000000/yp/full/ap3116_us0000000000_df00000000000000000000000000_pi411_mo51_mx938790975_quflac_pa967177915_ct440400_s4192313489.flac"],"url":["http://fs.youthandroid2.kugou.com/202612282222/00000000000000000000000000000000/v3/00000000000000000000000000000000/yp/full/ap3116_us0000000000_df00000000000000000000000000_pi411_mo51_mx938790975_quflac_pa967177915_ct440400_s4192313489.flac","http://fs.youthandroid.kugou.com/202612282222/00000000000000000000000000000000/v3/00000000000000000000000000000000/yp/full/ap3116_us0000000000_df00000000000000000000000000_pi411_mo51_mx938790975_quflac_pa967177915_ct440400_s4192313489.flac"],"std_hash":"55ae1d34c2aaee22c3ad3a0fc79a034e","input_hash_token_query":"time...2874","fileSize":27436143,"tracker_through":{"identity_block":0,"cpy_grade":5,"musicpack_advance":0,"all_quality_free":0,"cpy_level":1},"trans_param":{"pay_block_tpl":1,"union_cover":"http://imge.kugou.com/stdmusic/{size}/20260727/20260727113758570110.jpg","provider":5,"cpy_attr0":41951232,"ogg_128_filesize":2692595,"display_rate":0,"cpy_map":"2","display":0,"qualitymap":{"bits":"801fe0db410007eb710e434","attr0":923853876,"attr1":1746927869},"is_original":2,"ogg_128_hash":"F43CD7DA705B3747C71CA958A8F5FDB0","flags":[],"ipmap":{"attr0":137480900608,"bits":"10002002801000"},"songname_suffix":"(R&B)","hash_multitrack":"772454AA746D610785E545F0E7BD0776","ogg_320_hash":"6AF51C2A737467EE93B6B5745E7BCC5C","language":"国语","classmap":{"attr0":234881032},"ogg_320_filesize":9107181},"fileH... (truncated, 2194 chars)
+[2026-12-28 22:21:58.724] [info]  [AudioPlayerNative] playback input=16 sequence=49 stage=input_open elapsed_ms=0
+[2026-12-28 22:21:58.764] [info]  [AudioPlayerNative] playback input=16 sequence=49 stage=response_headers elapsed_ms=39 network_wait_ms=39
+[2026-12-28 22:21:58.764] [info]  [AudioPlayerNative] playback input=16 sequence=49 stage=first_byte elapsed_ms=39 network_wait_ms=39
+[2026-12-28 22:21:58.847] [info]  [MediaControlsNative] Image is already JPEG, using directly
+[2026-12-28 22:21:58.914] [info]  [AudioPlayerNative] playback input=16 sequence=49 stage=decoder_ready elapsed_ms=189
+[2026-12-28 22:21:59.641] [info]  [AudioPlayerNative] audio source sample rate resolved: source_sample_rate=44100, device_sample_rate=48000, engine_mix_sample_rate=48000, exclusive=false
+[2026-12-28 22:21:59.642] [info]  [AudioPlayerNative] audio output backend selected: backend=wasapi, exclusive=false, engine_sample_rate=48000, engine_channels=2, negotiated_format=f32, sample_formats=s16,s32,f32,f64,u8
+[2026-12-28 22:21:59.642] [info]  [AudioPlayerNative] playback input=16 sequence=49 stage=first_pcm elapsed_ms=917
+[2026-12-28 22:21:59.642] [info]  [AudioPlayerNative] WASAPI shared output thread registered with MMCSS Pro Audio
+[2026-12-28 22:21:59.642] [info]  [PlayerController] playback restart { time: 227, reason: 'seek' }
+[2026-12-28 22:21:59.661] [info]  [AudioPlayerNative] WASAPI shared opening: requested='auto', sample_rate=48000, engine_sample_rate=48000, channels=2, preferred_output_format=S16, format=F32, buffer_frames=1056, buffer_100ns=0
+[2026-12-28 22:21:59.662] [info]  [AudioPlayerNative] WASAPI shared output started: requested='auto', sample_rate=48000, engine_sample_rate=48000
+[2026-12-28 22:21:59.662] [info]  [PlayerController] core state changed { state: 'paused', reason: 'source-applied' }
+[2026-12-28 22:21:59.665] [info]  [PlayerController] core state changed { state: 'playing', reason: 'play' }
+[2026-12-28 22:21:59.666] [info]  [PlayerMetadata] Current reader metadata {"seq":49,"title":"爱在西元前(R&B)","artist":"COMMUNITY康米爱","hasAlbum":true,"hasCover":false,"lyricCharacters":0,"duration":232.04}
+[2026-12-28 22:21:59.669] [info]  [PlayerPlayback] Track playback committed {"trackId":"938790975","requestSeq":16,"nativeTrackSeq":49,"autoPlay":true}
+[2026-12-28 22:21:59.695] [verbose] [API] ✓ [POST] /youth/playhistory/upload
+  ├─ Auth: yes
+  ├─ Body: {"songs":[{"mxid":938790975,"ot":1798467719,"pc":1,"op":1}]}
+  ├─ Status: 200 | Time: 26.6ms
+  └─ Response: {"status":1,"error_code":0,"data":{"userid":0000000000,"pre_bp":"1798467737:1798467713:938790975","bp":"1798467743:1798467719:938790975"}}
+[2026-12-28 22:21:59.695] [info]  [PlayerHistory] Cloud play history uploaded {"track":{"id":"938790975","title":"爱在西元前 (R&B)","artist":"COMMUNITY康米爱","album":"爱在西元前(R&B)","duration":232,"hash":"55AE1D34C2AAEE22C3AD3A0FC79A034E","privilege":8,"payType":0,"source":""},"mxid":938790975,"playedAt":1798467719}
+[2026-12-28 22:21:59.725] [verbose] [API] ✓ [GET] /song/climax?hash=55AE1D34C2AAEE22C3AD3A0FC79A034E
+  ├─ Auth: yes
+  ├─ Status: 200 | Time: 55.6ms
+  └─ Response: {"status":1,"error_code":0,"errcode":0,"errmsg":"","data":[{"start_time":"76200","end_time":"107800","timelength":"31600","author_name":"COMMUNITY康米爱","hash":"55AE1D34C2AAEE22C3AD3A0FC79A034E","audio_id":"630008641","audio_name":"爱在西元前"}]}
+[2026-12-28 22:21:59.788] [info]  [MediaControlsNative] Image is already JPEG, using directly
+[2026-12-28 22:22:01.617] [verbose] [API] ✓ [POST] /user/listen/report
+  ├─ Auth: yes
+  ├─ Body: {"event":"start","mixsongid":938790975}
+  ├─ Status: 200 | Time: 46.6ms
+  └─ Response: {"status":1,"errcode":0}
+[2026-12-28 22:22:01.617] [info]  [ListenTime] Playback start accepted {"mixsongid":938790975}
+[2026-12-28 22:22:04.204] [warn]  [AudioPlayerNative] treating trailing decode error as EOF: FFmpeg error -1094995529: Invalid data found when processing input
+[2026-12-28 22:22:04.705] [info]  [PlayerController] core state changed { state: 'draining', reason: 'playback-end' }
+[2026-12-28 22:22:04.713] [info]  [Thumbar] setThumbarButtons result: true
+[2026-12-28 22:22:04.720] [info]  [Thumbar] setThumbarButtons result: true
+[2026-12-28 22:22:04.748] [verbose] [API] ✓ [GET] /privilege/lite?hash=55AE1D34C2AAEE22C3AD3A0FC79A034E&album_id=201042646
+  ├─ Auth: yes
+  ├─ Status: 200 | Time: 28.5ms
+  └─ Response: {"status":1,"error_code":0,"message":"","appid_group":32873,"should_cache":0,"data":[{"type":"audio","id":630008641,"album_id":"201042646","recommend_album_id":"201042646","album_audio_id":938790975,"hash":"55AE1D34C2AAEE22C3AD3A0FC79A034E","name":"COMMUNITY康米爱 - 爱在西元前 (R&B)","singername":"COMMUNITY康米爱","albumname":"爱在西元前(R&B)","level":2,"quality":"128","expire":0,"publish":1,"is_publish":1,"old_hide":1,"privilege":8,"status":1,"fail_process":0,"pay_type":0,"price":0,"pkg_price":0,"topic_url":"","topic_remark":"","info":{"duration":232000,"filesize":3713807,"bitrate":128,"extname":"mp3","flag":100,"image":"http://imge.kugou.com/stdmusic/{size}/20260727/20260727113758570110.jpg","imgsize":"[Object]","intro":""},"discount":[],"start_time":"0000-00-00","end_time":"0000-00-00","cd_url":"","cid":647498566,"old_cpy":0,"rebuy_pay_type":0,"is_search_top":0,"pay_block_text":"0","is_separate":0,"buy_count":0,"buy_count_vip":0,"buy_count_kubi":0,"buy_count_audios":0,"trans_param":{"musicpack_advance":0,"pay_block_tpl":1,"display":0,"display_rate":0,"cpy_grade":5,"cpy_level":1,"cid":647498566,"cpy_attr0":41951232,"cpy_map":"2","classmap":"[Object]","hash_multitrack":"772454AA746D610785E545F0E7BD0776","qualitymap":"[Object]","language":"国语","ipmap":"[Object]","songname_suffix":"(R&B)","ogg_128_hash":"F43CD7DA705B3747C71CA958A8F5FDB0","ogg_128_filesize":2692595,"ogg_320_hash":"6AF51C2A737467EE93B6B5745E7BCC5C","ogg_320_filesize":9107181,"union_cover":"http://imge.kugou.com/stdmusic/{size}/20260727/20260727113758570110.jpg","provider":5,"is_original":2,"flags":"[Object]"},"_msg":"Allow: the audio is free(copyright).","_errno":0,"relate_goods":["[Object]","[Object]","[Object]","[Object]","[Object]","[Object]","[Object]"]}],"quality_vip":[{"hash":"55ae1d34c2aaee22c3ad3a0fc79a034e","album_id":"201042646","album_audio_id":"938790975","name":"CO... (truncated, 2170 chars)
+[2026-12-28 22:22:04.770] [verbose] [API] ✓ [POST] /user/listen/report
+  ├─ Auth: yes
+  ├─ Body: {"event":"end","mixsongid":938790975,"duration":4562,"state":"完整播放"}
+  ├─ Status: 200 | Time: 50.5ms
+  └─ Response: {"status":1,"errcode":0}
+[2026-12-28 22:22:04.770] [info]  [ListenTime] Listening report completed {"mixsongid":938790975,"durationMs":4562,"state":"完整播放"}
+[2026-12-28 22:22:04.779] [verbose] [API] ✓ [GET] /user/verify
+  ├─ Auth: yes
+  ├─ Status: 200 | Time: 28.6ms
+  └─ Response: {"data":{"valid":1,"auth":"d4dcb715d6c8bcce94c6d7a1f44791c7:1798554148"},"status":1,"error_code":0}
+[2026-12-28 22:22:04.835] [info]  [MediaControlsNative] Image is already JPEG, using directly
+[2026-12-28 22:22:04.852] [verbose] [API] ✓ [GET] /song/url/auth/merge?hash=0365A5D3B8B4A55BF109C0BA3E337AB5&quality=flac&auth=d4dcb715d6c8bcce94c6d7a1f44791c7:1798554148&album_id=201042646&album_audio_id=938790975
+  ├─ Auth: yes
+  ├─ Status: 200 | Time: 73.1ms
+  └─ Response: {"hash_token_query":"time...a314","hash":"0365A5D3B8B4A55BF109C0BA3E337AB5","classmap":{"attr0":234881032},"status":1,"volume":-8.4,"std_hash_time":232000,"backupUrl":["http://fs.youthandroid.kugou.com/202612282222/00000000000000000000000000000000/v3/00000000000000000000000000000000/yp/full/ap3116_us0000000000_df00000000000000000000000000_pi411_mo51_mx938790975_quflac_pa967177915_ct440400_s4192313489.flac"],"url":["http://fs.youthandroid2.kugou.com/202612282222/00000000000000000000000000000000/v3/00000000000000000000000000000000/yp/full/ap3116_us0000000000_df00000000000000000000000000_pi411_mo51_mx938790975_quflac_pa967177915_ct440400_s4192313489.flac","http://fs.youthandroid.kugou.com/202612282222/00000000000000000000000000000000/v3/00000000000000000000000000000000/yp/full/ap3116_us0000000000_df00000000000000000000000000_pi411_mo51_mx938790975_quflac_pa967177915_ct440400_s4192313489.flac"],"std_hash":"55ae1d34c2aaee22c3ad3a0fc79a034e","input_hash_token_query":"time...2874","fileSize":27436143,"tracker_through":{"identity_block":0,"cpy_grade":5,"musicpack_advance":0,"all_quality_free":0,"cpy_level":1},"trans_param":{"pay_block_tpl":1,"union_cover":"http://imge.kugou.com/stdmusic/{size}/20260727/20260727113758570110.jpg","provider":5,"cpy_attr0":41951232,"ogg_128_filesize":2692595,"display_rate":0,"cpy_map":"2","display":0,"qualitymap":{"bits":"801fe0db410007eb710e434","attr0":923853876,"attr1":1746927869},"is_original":2,"ogg_128_hash":"F43CD7DA705B3747C71CA958A8F5FDB0","flags":[],"ipmap":{"attr0":137480900608,"bits":"10002002801000"},"songname_suffix":"(R&B)","hash_multitrack":"772454AA746D610785E545F0E7BD0776","ogg_320_hash":"6AF51C2A737467EE93B6B5745E7BCC5C","language":"国语","classmap":{"attr0":234881032},"ogg_320_filesize":9107181},"fileH... (truncated, 2194 chars)
+[2026-12-28 22:22:04.855] [info]  [AudioPlayerNative] playback input=17 sequence=52 stage=input_open elapsed_ms=0
+[2026-12-28 22:22:04.894] [info]  [AudioPlayerNative] playback input=17 sequence=52 stage=response_headers elapsed_ms=38 network_wait_ms=38
+[2026-12-28 22:22:04.894] [info]  [AudioPlayerNative] playback input=17 sequence=52 stage=first_byte elapsed_ms=38 network_wait_ms=38
+[2026-12-28 22:22:04.976] [info]  [MediaControlsNative] Image is already JPEG, using directly
+[2026-12-28 22:22:05.054] [info]  [AudioPlayerNative] playback input=17 sequence=52 stage=decoder_ready elapsed_ms=199
+[2026-12-28 22:22:05.839] [info]  [AudioPlayerNative] audio source sample rate resolved: source_sample_rate=44100, device_sample_rate=48000, engine_mix_sample_rate=48000, exclusive=false
+[2026-12-28 22:22:05.840] [info]  [AudioPlayerNative] audio output backend selected: backend=wasapi, exclusive=false, engine_sample_rate=48000, engine_channels=2, negotiated_format=f32, sample_formats=s16,s32,f32,f64,u8
+[2026-12-28 22:22:05.840] [info]  [AudioPlayerNative] playback input=17 sequence=52 stage=first_pcm elapsed_ms=985
+[2026-12-28 22:22:05.840] [info]  [AudioPlayerNative] WASAPI shared output thread registered with MMCSS Pro Audio
+[2026-12-28 22:22:05.840] [info]  [PlayerController] playback restart { time: 227, reason: 'seek' }
+[2026-12-28 22:22:05.858] [info]  [AudioPlayerNative] WASAPI shared opening: requested='auto', sample_rate=48000, engine_sample_rate=48000, channels=2, preferred_output_format=S16, format=F32, buffer_frames=1056, buffer_100ns=0
+[2026-12-28 22:22:05.858] [info]  [AudioPlayerNative] WASAPI shared output started: requested='auto', sample_rate=48000, engine_sample_rate=48000
+[2026-12-28 22:22:05.858] [info]  [PlayerController] core state changed { state: 'paused', reason: 'source-applied' }
+[2026-12-28 22:22:05.860] [info]  [PlayerController] core state changed { state: 'playing', reason: 'play' }
+[2026-12-28 22:22:05.861] [info]  [PlayerMetadata] Current reader metadata {"seq":52,"title":"爱在西元前(R&B)","artist":"COMMUNITY康米爱","hasAlbum":true,"hasCover":false,"lyricCharacters":0,"duration":232.04}
+[2026-12-28 22:22:05.863] [info]  [PlayerPlayback] Track playback committed {"trackId":"938790975","requestSeq":17,"nativeTrackSeq":52,"autoPlay":true}
+[2026-12-28 22:22:05.885] [verbose] [API] ✓ [POST] /youth/playhistory/upload
+  ├─ Auth: yes
+  ├─ Body: {"songs":[{"mxid":938790975,"ot":1798467725,"pc":1,"op":1}]}
+  ├─ Status: 200 | Time: 21.9ms
+  └─ Response: {"status":1,"error_code":0,"data":{"userid":0000000000,"pre_bp":"1798467743:1798467719:938790975","bp":"1798467749:1798467725:938790975"}}
+[2026-12-28 22:22:05.885] [info]  [PlayerHistory] Cloud play history uploaded {"track":{"id":"938790975","title":"爱在西元前 (R&B)","artist":"COMMUNITY康米爱","album":"爱在西元前(R&B)","duration":232,"hash":"55AE1D34C2AAEE22C3AD3A0FC79A034E","privilege":8,"payType":0,"source":""},"mxid":938790975,"playedAt":1798467725}
+[2026-12-28 22:22:05.887] [verbose] [API] ✓ [GET] /song/climax?hash=55AE1D34C2AAEE22C3AD3A0FC79A034E
+  ├─ Auth: yes
+  ├─ Status: 200 | Time: 23.0ms
+  └─ Response: {"status":1,"error_code":0,"errcode":0,"errmsg":"","data":[{"start_time":"76200","end_time":"107800","timelength":"31600","author_name":"COMMUNITY康米爱","hash":"55AE1D34C2AAEE22C3AD3A0FC79A034E","audio_id":"630008641","audio_name":"爱在西元前"}]}
+[2026-12-28 22:22:05.982] [info]  [MediaControlsNative] Image is already JPEG, using directly
+[2026-12-28 22:22:07.772] [verbose] [API] ✓ [POST] /user/listen/report
+  ├─ Auth: yes
+  ├─ Body: {"event":"start","mixsongid":938790975}
+  ├─ Status: 200 | Time: 50.6ms
+  └─ Response: {"status":1,"errcode":0}
+[2026-12-28 22:22:07.772] [info]  [ListenTime] Playback start accepted {"mixsongid":938790975}
+[2026-12-28 22:22:10.394] [warn]  [AudioPlayerNative] treating trailing decode error as EOF: FFmpeg error -1094995529: Invalid data found when processing input
+[2026-12-28 22:22:10.894] [info]  [PlayerController] core state changed { state: 'draining', reason: 'playback-end' }
+[2026-12-28 22:22:10.903] [info]  [Thumbar] setThumbarButtons result: true
+[2026-12-28 22:22:10.912] [info]  [Thumbar] setThumbarButtons result: true
+[2026-12-28 22:22:10.936] [verbose] [API] ✓ [GET] /privilege/lite?hash=55AE1D34C2AAEE22C3AD3A0FC79A034E&album_id=201042646
+  ├─ Auth: yes
+  ├─ Status: 200 | Time: 25.6ms
+  └─ Response: {"status":1,"error_code":0,"message":"","appid_group":32873,"should_cache":0,"data":[{"type":"audio","id":630008641,"album_id":"201042646","recommend_album_id":"201042646","album_audio_id":938790975,"hash":"55AE1D34C2AAEE22C3AD3A0FC79A034E","name":"COMMUNITY康米爱 - 爱在西元前 (R&B)","singername":"COMMUNITY康米爱","albumname":"爱在西元前(R&B)","level":2,"quality":"128","expire":0,"publish":1,"is_publish":1,"old_hide":1,"privilege":8,"status":1,"fail_process":0,"pay_type":0,"price":0,"pkg_price":0,"topic_url":"","topic_remark":"","info":{"duration":232000,"filesize":3713807,"bitrate":128,"extname":"mp3","flag":100,"image":"http://imge.kugou.com/stdmusic/{size}/20260727/20260727113758570110.jpg","imgsize":"[Object]","intro":""},"discount":[],"start_time":"0000-00-00","end_time":"0000-00-00","cd_url":"","cid":647498566,"old_cpy":0,"rebuy_pay_type":0,"is_search_top":0,"pay_block_text":"0","is_separate":0,"buy_count":0,"buy_count_vip":0,"buy_count_kubi":0,"buy_count_audios":0,"trans_param":{"musicpack_advance":0,"pay_block_tpl":1,"display":0,"display_rate":0,"cpy_grade":5,"cpy_level":1,"cid":647498566,"cpy_attr0":41951232,"cpy_map":"2","classmap":"[Object]","hash_multitrack":"772454AA746D610785E545F0E7BD0776","qualitymap":"[Object]","language":"国语","ipmap":"[Object]","songname_suffix":"(R&B)","ogg_128_hash":"F43CD7DA705B3747C71CA958A8F5FDB0","ogg_128_filesize":2692595,"ogg_320_hash":"6AF51C2A737467EE93B6B5745E7BCC5C","ogg_320_filesize":9107181,"union_cover":"http://imge.kugou.com/stdmusic/{size}/20260727/20260727113758570110.jpg","provider":5,"is_original":2,"flags":"[Object]"},"_msg":"Allow: the audio is free(copyright).","_errno":0,"relate_goods":["[Object]","[Object]","[Object]","[Object]","[Object]","[Object]","[Object]"]}],"quality_vip":[{"hash":"55ae1d34c2aaee22c3ad3a0fc79a034e","album_id":"201042646","album_audio_id":"938790975","name":"CO... (truncated, 2170 chars)
+[2026-12-28 22:22:10.962] [verbose] [API] ✓ [GET] /user/verify
+  ├─ Auth: yes
+  ├─ Status: 200 | Time: 23.5ms
+  └─ Response: {"data":{"valid":1,"auth":"8d5677966a2313a54b0d6b516f622e22:1798554154"},"status":1,"error_code":0}
+[2026-12-28 22:22:10.964] [verbose] [API] ✓ [POST] /user/listen/report
+  ├─ Auth: yes
+  ├─ Body: {"event":"end","mixsongid":938790975,"duration":4592,"state":"完整播放"}
+  ├─ Status: 200 | Time: 53.6ms
+  └─ Response: {"status":1,"errcode":0}
+[2026-12-28 22:22:10.964] [info]  [ListenTime] Listening report completed {"mixsongid":938790975,"durationMs":4592,"state":"完整播放"}
+[2026-12-28 22:22:11.030] [info]  [MediaControlsNative] Image is already JPEG, using directly
+[2026-12-28 22:22:11.040] [verbose] [API] ✓ [GET] /song/url/auth/merge?hash=0365A5D3B8B4A55BF109C0BA3E337AB5&quality=flac&auth=8d5677966a2313a54b0d6b516f622e22:1798554154&album_id=201042646&album_audio_id=938790975
+  ├─ Auth: yes
+  ├─ Status: 200 | Time: 77.9ms
+  └─ Response: {"hash_token_query":"time...a314","hash":"0365A5D3B8B4A55BF109C0BA3E337AB5","classmap":{"attr0":234881032},"status":1,"volume":-8.4,"std_hash_time":232000,"backupUrl":["http://fs.youthandroid.kugou.com/202612282222/00000000000000000000000000000000/v3/00000000000000000000000000000000/yp/full/ap3116_us0000000000_df00000000000000000000000000_pi411_mo51_mx938790975_quflac_pa967177915_ct440400_s4192313489.flac"],"url":["http://fs.youthandroid2.kugou.com/202612282222/00000000000000000000000000000000/v3/00000000000000000000000000000000/yp/full/ap3116_us0000000000_df00000000000000000000000000_pi411_mo51_mx938790975_quflac_pa967177915_ct440400_s4192313489.flac","http://fs.youthandroid.kugou.com/202612282222/00000000000000000000000000000000/v3/00000000000000000000000000000000/yp/full/ap3116_us0000000000_df00000000000000000000000000_pi411_mo51_mx938790975_quflac_pa967177915_ct440400_s4192313489.flac"],"std_hash":"55ae1d34c2aaee22c3ad3a0fc79a034e","input_hash_token_query":"time...2874","fileSize":27436143,"tracker_through":{"identity_block":0,"cpy_grade":5,"musicpack_advance":0,"all_quality_free":0,"cpy_level":1},"trans_param":{"pay_block_tpl":1,"union_cover":"http://imge.kugou.com/stdmusic/{size}/20260727/20260727113758570110.jpg","provider":5,"cpy_attr0":41951232,"ogg_128_filesize":2692595,"display_rate":0,"cpy_map":"2","display":0,"qualitymap":{"bits":"801fe0db410007eb710e434","attr0":923853876,"attr1":1746927869},"is_original":2,"ogg_128_hash":"F43CD7DA705B3747C71CA958A8F5FDB0","flags":[],"ipmap":{"attr0":137480900608,"bits":"10002002801000"},"songname_suffix":"(R&B)","hash_multitrack":"772454AA746D610785E545F0E7BD0776","ogg_320_hash":"6AF51C2A737467EE93B6B5745E7BCC5C","language":"国语","classmap":{"attr0":234881032},"ogg_320_filesize":9107181},"fileH... (truncated, 2194 chars)
+[2026-12-28 22:22:11.042] [info]  [AudioPlayerNative] playback input=18 sequence=55 stage=input_open elapsed_ms=0
+[2026-12-28 22:22:11.083] [info]  [AudioPlayerNative] playback input=18 sequence=55 stage=response_headers elapsed_ms=40 network_wait_ms=40
+[2026-12-28 22:22:11.083] [info]  [AudioPlayerNative] playback input=18 sequence=55 stage=first_byte elapsed_ms=40 network_wait_ms=40
+[2026-12-28 22:22:11.171] [info]  [MediaControlsNative] Image is already JPEG, using directly
+[2026-12-28 22:22:11.273] [info]  [AudioPlayerNative] playback input=18 sequence=55 stage=decoder_ready elapsed_ms=230
+[2026-12-28 22:22:12.088] [info]  [AudioPlayerNative] audio source sample rate resolved: source_sample_rate=44100, device_sample_rate=48000, engine_mix_sample_rate=48000, exclusive=false
+[2026-12-28 22:22:12.088] [info]  [AudioPlayerNative] audio output backend selected: backend=wasapi, exclusive=false, engine_sample_rate=48000, engine_channels=2, negotiated_format=f32, sample_formats=s16,s32,f32,f64,u8
+[2026-12-28 22:22:12.089] [info]  [AudioPlayerNative] playback input=18 sequence=55 stage=first_pcm elapsed_ms=1046
+[2026-12-28 22:22:12.089] [info]  [AudioPlayerNative] WASAPI shared output thread registered with MMCSS Pro Audio
+[2026-12-28 22:22:12.089] [info]  [PlayerController] playback restart { time: 227, reason: 'seek' }
+[2026-12-28 22:22:12.107] [info]  [AudioPlayerNative] WASAPI shared opening: requested='auto', sample_rate=48000, engine_sample_rate=48000, channels=2, preferred_output_format=S16, format=F32, buffer_frames=1056, buffer_100ns=0
+[2026-12-28 22:22:12.107] [info]  [AudioPlayerNative] WASAPI shared output started: requested='auto', sample_rate=48000, engine_sample_rate=48000
+[2026-12-28 22:22:12.107] [info]  [PlayerController] core state changed { state: 'paused', reason: 'source-applied' }
+[2026-12-28 22:22:12.109] [info]  [PlayerController] core state changed { state: 'playing', reason: 'play' }
+[2026-12-28 22:22:12.110] [info]  [PlayerMetadata] Current reader metadata {"seq":55,"title":"爱在西元前(R&B)","artist":"COMMUNITY康米爱","hasAlbum":true,"hasCover":false,"lyricCharacters":0,"duration":232.04}
+[2026-12-28 22:22:12.112] [info]  [PlayerPlayback] Track playback committed {"trackId":"938790975","requestSeq":18,"nativeTrackSeq":55,"autoPlay":true}
+[2026-12-28 22:22:12.135] [verbose] [API] ✓ [POST] /youth/playhistory/upload
+  ├─ Auth: yes
+  ├─ Body: {"songs":[{"mxid":938790975,"ot":1798467732,"pc":1,"op":1}]}
+  ├─ Status: 200 | Time: 22.5ms
+  └─ Response: {"status":1,"error_code":0,"data":{"userid":0000000000,"pre_bp":"1798467749:1798467725:938790975","bp":"1798467755:1798467732:938790975"}}
+[2026-12-28 22:22:12.135] [info]  [PlayerHistory] Cloud play history uploaded {"track":{"id":"938790975","title":"爱在西元前 (R&B)","artist":"COMMUNITY康米爱","album":"爱在西元前(R&B)","duration":232,"hash":"55AE1D34C2AAEE22C3AD3A0FC79A034E","privilege":8,"payType":0,"source":""},"mxid":938790975,"playedAt":1798467732}
+[2026-12-28 22:22:12.140] [verbose] [API] ✓ [GET] /song/climax?hash=55AE1D34C2AAEE22C3AD3A0FC79A034E
+  ├─ Auth: yes
+  ├─ Status: 200 | Time: 28.0ms
+  └─ Response: {"status":1,"error_code":0,"errcode":0,"errmsg":"","data":[{"start_time":"76200","end_time":"107800","timelength":"31600","author_name":"COMMUNITY康米爱","hash":"55AE1D34C2AAEE22C3AD3A0FC79A034E","audio_id":"630008641","audio_name":"爱在西元前"}]}
+[2026-12-28 22:22:12.240] [info]  [MediaControlsNative] Image is already JPEG, using directly
+[2026-12-28 22:22:13.969] [verbose] [API] ✓ [POST] /user/listen/report
+  ├─ Auth: yes
+  ├─ Body: {"event":"start","mixsongid":938790975}
+  ├─ Status: 200 | Time: 48.6ms
+  └─ Response: {"status":1,"errcode":0}
+[2026-12-28 22:22:13.969] [info]  [ListenTime] Playback start accepted {"mixsongid":938790975}
+[2026-12-28 22:22:16.645] [warn]  [AudioPlayerNative] treating trailing decode error as EOF: FFmpeg error -1094995529: Invalid data found when processing input
+[2026-12-28 22:22:17.144] [info]  [PlayerController] core state changed { state: 'draining', reason: 'playback-end' }
+[2026-12-28 22:22:17.154] [info]  [Thumbar] setThumbarButtons result: true
+[2026-12-28 22:22:17.163] [info]  [Thumbar] setThumbarButtons result: true
+[2026-12-28 22:22:17.188] [verbose] [API] ✓ [GET] /privilege/lite?hash=55AE1D34C2AAEE22C3AD3A0FC79A034E&album_id=201042646
+  ├─ Auth: yes
+  ├─ Status: 200 | Time: 26.9ms
+  └─ Response: {"status":1,"error_code":0,"message":"","appid_group":32873,"should_cache":0,"data":[{"type":"audio","id":630008641,"album_id":"201042646","recommend_album_id":"201042646","album_audio_id":938790975,"hash":"55AE1D34C2AAEE22C3AD3A0FC79A034E","name":"COMMUNITY康米爱 - 爱在西元前 (R&B)","singername":"COMMUNITY康米爱","albumname":"爱在西元前(R&B)","level":2,"quality":"128","expire":0,"publish":1,"is_publish":1,"old_hide":1,"privilege":8,"status":1,"fail_process":0,"pay_type":0,"price":0,"pkg_price":0,"topic_url":"","topic_remark":"","info":{"duration":232000,"filesize":3713807,"bitrate":128,"extname":"mp3","flag":100,"image":"http://imge.kugou.com/stdmusic/{size}/20260727/20260727113758570110.jpg","imgsize":"[Object]","intro":""},"discount":[],"start_time":"0000-00-00","end_time":"0000-00-00","cd_url":"","cid":647498566,"old_cpy":0,"rebuy_pay_type":0,"is_search_top":0,"pay_block_text":"0","is_separate":0,"buy_count":0,"buy_count_vip":0,"buy_count_kubi":0,"buy_count_audios":0,"trans_param":{"musicpack_advance":0,"pay_block_tpl":1,"display":0,"display_rate":0,"cpy_grade":5,"cpy_level":1,"cid":647498566,"cpy_attr0":41951232,"cpy_map":"2","classmap":"[Object]","hash_multitrack":"772454AA746D610785E545F0E7BD0776","qualitymap":"[Object]","language":"国语","ipmap":"[Object]","songname_suffix":"(R&B)","ogg_128_hash":"F43CD7DA705B3747C71CA958A8F5FDB0","ogg_128_filesize":2692595,"ogg_320_hash":"6AF51C2A737467EE93B6B5745E7BCC5C","ogg_320_filesize":9107181,"union_cover":"http://imge.kugou.com/stdmusic/{size}/20260727/20260727113758570110.jpg","provider":5,"is_original":2,"flags":"[Object]"},"_msg":"Allow: the audio is free(copyright).","_errno":0,"relate_goods":["[Object]","[Object]","[Object]","[Object]","[Object]","[Object]","[Object]"]}],"quality_vip":[{"hash":"55ae1d34c2aaee22c3ad3a0fc79a034e","album_id":"201042646","album_audio_id":"938790975","name":"CO... (truncated, 2170 chars)
+[2026-12-28 22:22:17.211] [verbose] [API] ✓ [POST] /user/listen/report
+  ├─ Auth: yes
+  ├─ Body: {"event":"end","mixsongid":938790975,"duration":4598,"state":"完整播放"}
+  ├─ Status: 200 | Time: 50.4ms
+  └─ Response: {"status":1,"errcode":0}
+[2026-12-28 22:22:17.211] [info]  [ListenTime] Listening report completed {"mixsongid":938790975,"durationMs":4598,"state":"完整播放"}
+[2026-12-28 22:22:17.217] [verbose] [API] ✓ [GET] /user/verify
+  ├─ Auth: yes
+  ├─ Status: 200 | Time: 26.8ms
+  └─ Response: {"data":{"valid":1,"auth":"dfeff42513f4d45c078e11f4e3415b0f:1798554160"},"status":1,"error_code":0}
+[2026-12-28 22:22:17.279] [info]  [MediaControlsNative] Image is already JPEG, using directly
+[2026-12-28 22:22:17.287] [verbose] [API] ✓ [GET] /song/url/auth/merge?hash=0365A5D3B8B4A55BF109C0BA3E337AB5&quality=flac&auth=dfeff42513f4d45c078e11f4e3415b0f:1798554160&album_id=201042646&album_audio_id=938790975
+  ├─ Auth: yes
+  ├─ Status: 200 | Time: 69.7ms
+  └─ Response: {"hash_token_query":"time...a314","hash":"0365A5D3B8B4A55BF109C0BA3E337AB5","classmap":{"attr0":234881032},"status":1,"volume":-8.4,"std_hash_time":232000,"backupUrl":["http://fs.youthandroid.kugou.com/202612282222/00000000000000000000000000000000/v3/00000000000000000000000000000000/yp/full/ap3116_us0000000000_df00000000000000000000000000_pi411_mo51_mx938790975_quflac_pa967177915_ct440400_s4192313489.flac"],"url":["http://fs.youthandroid2.kugou.com/202612282222/00000000000000000000000000000000/v3/00000000000000000000000000000000/yp/full/ap3116_us0000000000_df00000000000000000000000000_pi411_mo51_mx938790975_quflac_pa967177915_ct440400_s4192313489.flac","http://fs.youthandroid.kugou.com/202612282222/00000000000000000000000000000000/v3/00000000000000000000000000000000/yp/full/ap3116_us0000000000_df00000000000000000000000000_pi411_mo51_mx938790975_quflac_pa967177915_ct440400_s4192313489.flac"],"std_hash":"55ae1d34c2aaee22c3ad3a0fc79a034e","input_hash_token_query":"time...2874","fileSize":27436143,"tracker_through":{"identity_block":0,"cpy_grade":5,"musicpack_advance":0,"all_quality_free":0,"cpy_level":1},"trans_param":{"pay_block_tpl":1,"union_cover":"http://imge.kugou.com/stdmusic/{size}/20260727/20260727113758570110.jpg","provider":5,"cpy_attr0":41951232,"ogg_128_filesize":2692595,"display_rate":0,"cpy_map":"2","display":0,"qualitymap":{"bits":"801fe0db410007eb710e434","attr0":923853876,"attr1":1746927869},"is_original":2,"ogg_128_hash":"F43CD7DA705B3747C71CA958A8F5FDB0","flags":[],"ipmap":{"attr0":137480900608,"bits":"10002002801000"},"songname_suffix":"(R&B)","hash_multitrack":"772454AA746D610785E545F0E7BD0776","ogg_320_hash":"6AF51C2A737467EE93B6B5745E7BCC5C","language":"国语","classmap":{"attr0":234881032},"ogg_320_filesize":9107181},"fileH... (truncated, 2194 chars)
+[2026-12-28 22:22:17.289] [info]  [AudioPlayerNative] playback input=19 sequence=58 stage=input_open elapsed_ms=0
+[2026-12-28 22:22:17.330] [info]  [AudioPlayerNative] playback input=19 sequence=58 stage=response_headers elapsed_ms=40 network_wait_ms=40
+[2026-12-28 22:22:17.330] [info]  [AudioPlayerNative] playback input=19 sequence=58 stage=first_byte elapsed_ms=40 network_wait_ms=40
+[2026-12-28 22:22:17.417] [info]  [MediaControlsNative] Image is already JPEG, using directly
+[2026-12-28 22:22:17.503] [info]  [AudioPlayerNative] playback input=19 sequence=58 stage=decoder_ready elapsed_ms=213
+[2026-12-28 22:22:18.270] [info]  [AudioPlayerNative] audio source sample rate resolved: source_sample_rate=44100, device_sample_rate=48000, engine_mix_sample_rate=48000, exclusive=false
+[2026-12-28 22:22:18.270] [info]  [AudioPlayerNative] audio output backend selected: backend=wasapi, exclusive=false, engine_sample_rate=48000, engine_channels=2, negotiated_format=f32, sample_formats=s16,s32,f32,f64,u8
+[2026-12-28 22:22:18.270] [info]  [AudioPlayerNative] playback input=19 sequence=58 stage=first_pcm elapsed_ms=980
+[2026-12-28 22:22:18.270] [info]  [AudioPlayerNative] WASAPI shared output thread registered with MMCSS Pro Audio
+[2026-12-28 22:22:18.270] [info]  [PlayerController] playback restart { time: 227, reason: 'seek' }
+[2026-12-28 22:22:18.291] [info]  [AudioPlayerNative] WASAPI shared opening: requested='auto', sample_rate=48000, engine_sample_rate=48000, channels=2, preferred_output_format=S16, format=F32, buffer_frames=1056, buffer_100ns=0
+[2026-12-28 22:22:18.291] [info]  [AudioPlayerNative] WASAPI shared output started: requested='auto', sample_rate=48000, engine_sample_rate=48000
+[2026-12-28 22:22:18.291] [info]  [PlayerController] core state changed { state: 'paused', reason: 'source-applied' }
+[2026-12-28 22:22:18.294] [info]  [PlayerController] core state changed { state: 'playing', reason: 'play' }
+[2026-12-28 22:22:18.294] [info]  [PlayerMetadata] Current reader metadata {"seq":58,"title":"爱在西元前(R&B)","artist":"COMMUNITY康米爱","hasAlbum":true,"hasCover":false,"lyricCharacters":0,"duration":232.04}
+[2026-12-28 22:22:18.297] [info]  [PlayerPlayback] Track playback committed {"trackId":"938790975","requestSeq":19,"nativeTrackSeq":58,"autoPlay":true}
+[2026-12-28 22:22:18.323] [verbose] [API] ✓ [POST] /youth/playhistory/upload
+  ├─ Auth: yes
+  ├─ Body: {"songs":[{"mxid":938790975,"ot":1798467738,"pc":1,"op":1}]}
+  ├─ Status: 200 | Time: 26.2ms
+  └─ Response: {"status":1,"error_code":0,"data":{"userid":0000000000,"pre_bp":"1798467755:1798467732:938790975","bp":"1798467762:1798467738:938790975"}}
+[2026-12-28 22:22:18.323] [info]  [PlayerHistory] Cloud play history uploaded {"track":{"id":"938790975","title":"爱在西元前 (R&B)","artist":"COMMUNITY康米爱","album":"爱在西元前(R&B)","duration":232,"hash":"55AE1D34C2AAEE22C3AD3A0FC79A034E","privilege":8,"payType":0,"source":""},"mxid":938790975,"playedAt":1798467738}
+[2026-12-28 22:22:18.324] [verbose] [API] ✓ [GET] /song/climax?hash=55AE1D34C2AAEE22C3AD3A0FC79A034E
+  ├─ Auth: yes
+  ├─ Status: 200 | Time: 26.7ms
+  └─ Response: {"status":1,"error_code":0,"errcode":0,"errmsg":"","data":[{"start_time":"76200","end_time":"107800","timelength":"31600","author_name":"COMMUNITY康米爱","hash":"55AE1D34C2AAEE22C3AD3A0FC79A034E","audio_id":"630008641","audio_name":"爱在西元前"}]}
+[2026-12-28 22:22:18.419] [info]  [MediaControlsNative] Image is already JPEG, using directly
+[2026-12-28 22:22:20.255] [verbose] [API] ✓ [POST] /user/listen/report
+  ├─ Auth: yes
+  ├─ Body: {"event":"start","mixsongid":938790975}
+  ├─ Status: 200 | Time: 82.6ms
+  └─ Response: {"status":1,"errcode":0}
+[2026-12-28 22:22:20.255] [info]  [ListenTime] Playback start accepted {"mixsongid":938790975}
+[2026-12-28 22:22:22.824] [warn]  [AudioPlayerNative] treating trailing decode error as EOF: FFmpeg error -1094995529: Invalid data found when processing input
+[2026-12-28 22:22:23.324] [info]  [PlayerController] core state changed { state: 'draining', reason: 'playback-end' }
+[2026-12-28 22:22:23.333] [info]  [Thumbar] setThumbarButtons result: true
+[2026-12-28 22:22:23.342] [info]  [Thumbar] setThumbarButtons result: true
+[2026-12-28 22:22:23.372] [verbose] [API] ✓ [GET] /youth/union/vip
+  ├─ Auth: yes
+  ├─ Status: 200 | Time: 31.1ms
+  └─ Response: {"data":{"is_vip":0,"roam_type":0,"m_reset_time":"","m_y_endtime":"","vip_clearday":"","vip_type":0,"vip_begin_time":"2021-06-10 11:43:03","roam_begin_time":"","vip_end_time":"2021-09-11 11:43:03","userid":0000000000,"vip_y_endtime":"","m_clearday":"","svip_level":0,"svip_score":0,"su_vip_clearday":"","su_vip_end_time":"","su_vip_y_endtime":"","su_vip_begin_time":"","busi_vip":[{"is_vip":1,"purchased_ios_type":0,"purchased_type":0,"is_paid_vip":0,"vip_clearday":"2026-12-22 12:38:56","latest_product_id":"","product_type":"svip","vip_begin_time":"2026-09-20 12:38:56","y_type":0,"vip_end_time":"2027-06-08 00:38:56","userid":0000000000,"vip_limit_quota":"[Object]","paid_vip_expire_time":"","busi_type":"concept"},{"is_vip":1,"purchased_ios_type":0,"purchased_type":0,"is_paid_vip":0,"vip_clearday":"2026-12-22 12:38:56","latest_product_id":"","product_type":"tvip","vip_begin_time":"2026-09-20 12:38:56","y_type":0,"vip_end_time":"2027-10-04 00:38:56","userid":0000000000,"vip_limit_quota":"[Object]","paid_vip_expire_time":"","busi_type":"concept"}],"m_begin_time":"2021-06-10 11:43:03","user_y_type":0,"user_type":0,"y_type":0,"m_end_time":"2021-09-11 11:43:03","roam_end_time":"","m_is_old":0,"m_type":0},"status":1,"error_code":0}
+[2026-12-28 22:22:23.377] [verbose] [API] ✓ [GET] /privilege/lite?hash=55AE1D34C2AAEE22C3AD3A0FC79A034E&album_id=201042646
+  ├─ Auth: yes
+  ├─ Status: 200 | Time: 35.9ms
+  └─ Response: {"status":1,"error_code":0,"message":"","appid_group":32873,"should_cache":0,"data":[{"type":"audio","id":630008641,"album_id":"201042646","recommend_album_id":"201042646","album_audio_id":938790975,"hash":"55AE1D34C2AAEE22C3AD3A0FC79A034E","name":"COMMUNITY康米爱 - 爱在西元前 (R&B)","singername":"COMMUNITY康米爱","albumname":"爱在西元前(R&B)","level":2,"quality":"128","expire":0,"publish":1,"is_publish":1,"old_hide":1,"privilege":8,"status":1,"fail_process":0,"pay_type":0,"price":0,"pkg_price":0,"topic_url":"","topic_remark":"","info":{"duration":232000,"filesize":3713807,"bitrate":128,"extname":"mp3","flag":100,"image":"http://imge.kugou.com/stdmusic/{size}/20260727/20260727113758570110.jpg","imgsize":"[Object]","intro":""},"discount":[],"start_time":"0000-00-00","end_time":"0000-00-00","cd_url":"","cid":647498566,"old_cpy":0,"rebuy_pay_type":0,"is_search_top":0,"pay_block_text":"0","is_separate":0,"buy_count":0,"buy_count_vip":0,"buy_count_kubi":0,"buy_count_audios":0,"trans_param":{"musicpack_advance":0,"pay_block_tpl":1,"display":0,"display_rate":0,"cpy_grade":5,"cpy_level":1,"cid":647498566,"cpy_attr0":41951232,"cpy_map":"2","classmap":"[Object]","hash_multitrack":"772454AA746D610785E545F0E7BD0776","qualitymap":"[Object]","language":"国语","ipmap":"[Object]","songname_suffix":"(R&B)","ogg_128_hash":"F43CD7DA705B3747C71CA958A8F5FDB0","ogg_128_filesize":2692595,"ogg_320_hash":"6AF51C2A737467EE93B6B5745E7BCC5C","ogg_320_filesize":9107181,"union_cover":"http://imge.kugou.com/stdmusic/{size}/20260727/20260727113758570110.jpg","provider":5,"is_original":2,"flags":"[Object]"},"_msg":"Allow: the audio is free(copyright).","_errno":0,"relate_goods":["[Object]","[Object]","[Object]","[Object]","[Object]","[Object]","[Object]"]}],"quality_vip":[{"hash":"55ae1d34c2aaee22c3ad3a0fc79a034e","album_id":"201042646","album_audio_id":"938790975","name":"CO... (truncated, 2170 chars)
+[2026-12-28 22:22:23.395] [verbose] [API] ✓ [POST] /user/listen/report
+  ├─ Auth: yes
+  ├─ Body: {"event":"end","mixsongid":938790975,"duration":4315,"state":"完整播放"}
+  ├─ Status: 200 | Time: 54.0ms
+  └─ Response: {"status":1,"errcode":0}
+[2026-12-28 22:22:23.395] [info]  [ListenTime] Listening report completed {"mixsongid":938790975,"durationMs":4315,"state":"完整播放"}
+[2026-12-28 22:22:23.402] [verbose] [API] ✓ [GET] /user/verify
+  ├─ Auth: yes
+  ├─ Status: 200 | Time: 23.2ms
+  └─ Response: {"data":{"valid":1,"auth":"00be0aea18288d54751ca4da2a04fa01:1798554167"},"status":1,"error_code":0}
+[2026-12-28 22:22:23.462] [info]  [MediaControlsNative] Image is already JPEG, using directly
+[2026-12-28 22:22:23.469] [verbose] [API] ✓ [GET] /song/url/auth/merge?hash=0365A5D3B8B4A55BF109C0BA3E337AB5&quality=flac&auth=00be0aea18288d54751ca4da2a04fa01:1798554167&album_id=201042646&album_audio_id=938790975
+  ├─ Auth: yes
+  ├─ Status: 200 | Time: 66.5ms
+  └─ Response: {"hash_token_query":"time...a314","hash":"0365A5D3B8B4A55BF109C0BA3E337AB5","classmap":{"attr0":234881032},"status":1,"volume":-8.4,"std_hash_time":232000,"backupUrl":["http://fs.youthandroid.kugou.com/202612282222/00000000000000000000000000000000/v3/00000000000000000000000000000000/yp/full/ap3116_us0000000000_df00000000000000000000000000_pi411_mo51_mx938790975_quflac_pa967177915_ct440400_s4192313489.flac"],"url":["http://fs.youthandroid2.kugou.com/202612282222/00000000000000000000000000000000/v3/00000000000000000000000000000000/yp/full/ap3116_us0000000000_df00000000000000000000000000_pi411_mo51_mx938790975_quflac_pa967177915_ct440400_s4192313489.flac","http://fs.youthandroid.kugou.com/202612282222/00000000000000000000000000000000/v3/00000000000000000000000000000000/yp/full/ap3116_us0000000000_df00000000000000000000000000_pi411_mo51_mx938790975_quflac_pa967177915_ct440400_s4192313489.flac"],"std_hash":"55ae1d34c2aaee22c3ad3a0fc79a034e","input_hash_token_query":"time...2874","fileSize":27436143,"tracker_through":{"identity_block":0,"cpy_grade":5,"musicpack_advance":0,"all_quality_free":0,"cpy_level":1},"trans_param":{"pay_block_tpl":1,"union_cover":"http://imge.kugou.com/stdmusic/{size}/20260727/20260727113758570110.jpg","provider":5,"cpy_attr0":41951232,"ogg_128_filesize":2692595,"display_rate":0,"cpy_map":"2","display":0,"qualitymap":{"bits":"801fe0db410007eb710e434","attr0":923853876,"attr1":1746927869},"is_original":2,"ogg_128_hash":"F43CD7DA705B3747C71CA958A8F5FDB0","flags":[],"ipmap":{"attr0":137480900608,"bits":"10002002801000"},"songname_suffix":"(R&B)","hash_multitrack":"772454AA746D610785E545F0E7BD0776","ogg_320_hash":"6AF51C2A737467EE93B6B5745E7BCC5C","language":"国语","classmap":{"attr0":234881032},"ogg_320_filesize":9107181},"fileH... (truncated, 2194 chars)
+[2026-12-28 22:22:23.471] [info]  [AudioPlayerNative] playback input=20 sequence=61 stage=input_open elapsed_ms=0
+[2026-12-28 22:22:23.603] [info]  [MediaControlsNative] Image is already JPEG, using directly
+[2026-12-28 22:22:23.694] [info]  [AudioPlayerNative] playback input=20 sequence=61 stage=response_headers elapsed_ms=222 network_wait_ms=222
+[2026-12-28 22:22:23.694] [info]  [AudioPlayerNative] playback input=20 sequence=61 stage=first_byte elapsed_ms=222 network_wait_ms=222
+[2026-12-28 22:22:23.857] [info]  [AudioPlayerNative] playback input=20 sequence=61 stage=decoder_ready elapsed_ms=385
+[2026-12-28 22:22:24.797] [info]  [AudioPlayerNative] audio source sample rate resolved: source_sample_rate=44100, device_sample_rate=48000, engine_mix_sample_rate=48000, exclusive=false
+[2026-12-28 22:22:24.797] [info]  [AudioPlayerNative] audio output backend selected: backend=wasapi, exclusive=false, engine_sample_rate=48000, engine_channels=2, negotiated_format=f32, sample_formats=s16,s32,f32,f64,u8
+[2026-12-28 22:22:24.798] [info]  [AudioPlayerNative] playback input=20 sequence=61 stage=first_pcm elapsed_ms=1326
+[2026-12-28 22:22:24.798] [info]  [AudioPlayerNative] WASAPI shared output thread registered with MMCSS Pro Audio
+[2026-12-28 22:22:24.798] [info]  [PlayerController] playback restart { time: 227, reason: 'seek' }
+[2026-12-28 22:22:24.816] [info]  [AudioPlayerNative] WASAPI shared opening: requested='auto', sample_rate=48000, engine_sample_rate=48000, channels=2, preferred_output_format=S16, format=F32, buffer_frames=1056, buffer_100ns=0
+[2026-12-28 22:22:24.817] [info]  [AudioPlayerNative] WASAPI shared output started: requested='auto', sample_rate=48000, engine_sample_rate=48000
+[2026-12-28 22:22:24.817] [info]  [PlayerController] core state changed { state: 'paused', reason: 'source-applied' }
+[2026-12-28 22:22:24.819] [info]  [PlayerController] core state changed { state: 'playing', reason: 'play' }
+[2026-12-28 22:22:24.819] [info]  [PlayerMetadata] Current reader metadata {"seq":61,"title":"爱在西元前(R&B)","artist":"COMMUNITY康米爱","hasAlbum":true,"hasCover":false,"lyricCharacters":0,"duration":232.04}
+[2026-12-28 22:22:24.822] [info]  [PlayerPlayback] Track playback committed {"trackId":"938790975","requestSeq":20,"nativeTrackSeq":61,"autoPlay":true}
+[2026-12-28 22:22:24.844] [verbose] [API] ✓ [POST] /youth/playhistory/upload
+  ├─ Auth: yes
+  ├─ Body: {"songs":[{"mxid":938790975,"ot":1798467744,"pc":1,"op":1}]}
+  ├─ Status: 200 | Time: 21.4ms
+  └─ Response: {"status":1,"error_code":0,"data":{"userid":0000000000,"pre_bp":"1798467762:1798467738:938790975","bp":"1798467768:1798467744:938790975"}}
+[2026-12-28 22:22:24.844] [info]  [PlayerHistory] Cloud play history uploaded {"track":{"id":"938790975","title":"爱在西元前 (R&B)","artist":"COMMUNITY康米爱","album":"爱在西元前(R&B)","duration":232,"hash":"55AE1D34C2AAEE22C3AD3A0FC79A034E","privilege":8,"payType":0,"source":""},"mxid":938790975,"playedAt":1798467744}
+[2026-12-28 22:22:24.879] [verbose] [API] ✓ [GET] /song/climax?hash=55AE1D34C2AAEE22C3AD3A0FC79A034E
+  ├─ Auth: yes
+  ├─ Status: 200 | Time: 56.9ms
+  └─ Response: {"status":1,"error_code":0,"errcode":0,"errmsg":"","data":[{"start_time":"76200","end_time":"107800","timelength":"31600","author_name":"COMMUNITY康米爱","hash":"55AE1D34C2AAEE22C3AD3A0FC79A034E","audio_id":"630008641","audio_name":"爱在西元前"}]}
+[2026-12-28 22:22:24.946] [info]  [MediaControlsNative] Image is already JPEG, using directly
+[2026-12-28 22:22:26.403] [verbose] [API] ✓ [POST] /user/listen/report
+  ├─ Auth: yes
+  ├─ Body: {"event":"start","mixsongid":938790975}
+  ├─ Status: 200 | Time: 47.2ms
+  └─ Response: {"status":1,"errcode":0}
+[2026-12-28 22:22:26.403] [info]  [ListenTime] Playback start accepted {"mixsongid":938790975}
+[2026-12-28 22:22:29.354] [warn]  [AudioPlayerNative] treating trailing decode error as EOF: FFmpeg error -1094995529: Invalid data found when processing input
+[2026-12-28 22:22:29.855] [info]  [PlayerController] core state changed { state: 'draining', reason: 'playback-end' }
+[2026-12-28 22:22:29.863] [info]  [Thumbar] setThumbarButtons result: true
+[2026-12-28 22:22:29.872] [info]  [Thumbar] setThumbarButtons result: true
+[2026-12-28 22:22:29.900] [verbose] [API] ✓ [GET] /privilege/lite?hash=55AE1D34C2AAEE22C3AD3A0FC79A034E&album_id=201042646
+  ├─ Auth: yes
+  ├─ Status: 200 | Time: 29.7ms
+  └─ Response: {"status":1,"error_code":0,"message":"","appid_group":32873,"should_cache":0,"data":[{"type":"audio","id":630008641,"album_id":"201042646","recommend_album_id":"201042646","album_audio_id":938790975,"hash":"55AE1D34C2AAEE22C3AD3A0FC79A034E","name":"COMMUNITY康米爱 - 爱在西元前 (R&B)","singername":"COMMUNITY康米爱","albumname":"爱在西元前(R&B)","level":2,"quality":"128","expire":0,"publish":1,"is_publish":1,"old_hide":1,"privilege":8,"status":1,"fail_process":0,"pay_type":0,"price":0,"pkg_price":0,"topic_url":"","topic_remark":"","info":{"duration":232000,"filesize":3713807,"bitrate":128,"extname":"mp3","flag":100,"image":"http://imge.kugou.com/stdmusic/{size}/20260727/20260727113758570110.jpg","imgsize":"[Object]","intro":""},"discount":[],"start_time":"0000-00-00","end_time":"0000-00-00","cd_url":"","cid":647498566,"old_cpy":0,"rebuy_pay_type":0,"is_search_top":0,"pay_block_text":"0","is_separate":0,"buy_count":0,"buy_count_vip":0,"buy_count_kubi":0,"buy_count_audios":0,"trans_param":{"musicpack_advance":0,"pay_block_tpl":1,"display":0,"display_rate":0,"cpy_grade":5,"cpy_level":1,"cid":647498566,"cpy_attr0":41951232,"cpy_map":"2","classmap":"[Object]","hash_multitrack":"772454AA746D610785E545F0E7BD0776","qualitymap":"[Object]","language":"国语","ipmap":"[Object]","songname_suffix":"(R&B)","ogg_128_hash":"F43CD7DA705B3747C71CA958A8F5FDB0","ogg_128_filesize":2692595,"ogg_320_hash":"6AF51C2A737467EE93B6B5745E7BCC5C","ogg_320_filesize":9107181,"union_cover":"http://imge.kugou.com/stdmusic/{size}/20260727/20260727113758570110.jpg","provider":5,"is_original":2,"flags":"[Object]"},"_msg":"Allow: the audio is free(copyright).","_errno":0,"relate_goods":["[Object]","[Object]","[Object]","[Object]","[Object]","[Object]","[Object]"]}],"quality_vip":[{"hash":"55ae1d34c2aaee22c3ad3a0fc79a034e","album_id":"201042646","album_audio_id":"938790975","name":"CO... (truncated, 2170 chars)
+[2026-12-28 22:22:29.922] [verbose] [API] ✓ [POST] /user/listen/report
+  ├─ Auth: yes
+  ├─ Body: {"event":"end","mixsongid":938790975,"duration":4562,"state":"完整播放"}
+  ├─ Status: 200 | Time: 52.1ms
+  └─ Response: {"status":1,"errcode":0}
+[2026-12-28 22:22:29.922] [info]  [ListenTime] Listening report completed {"mixsongid":938790975,"durationMs":4562,"state":"完整播放"}
+[2026-12-28 22:22:29.930] [verbose] [API] ✓ [GET] /user/verify
+  ├─ Auth: yes
+  ├─ Status: 200 | Time: 27.5ms
+  └─ Response: {"data":{"valid":1,"auth":"a9fcadc928ec804cddb01a5a7291e11a:1798554173"},"status":1,"error_code":0}
+[2026-12-28 22:22:29.992] [info]  [MediaControlsNative] Image is already JPEG, using directly
+[2026-12-28 22:22:29.992] [verbose] [API] ✓ [GET] /song/url/auth/merge?hash=0365A5D3B8B4A55BF109C0BA3E337AB5&quality=flac&auth=a9fcadc928ec804cddb01a5a7291e11a:1798554173&album_id=201042646&album_audio_id=938790975
+  ├─ Auth: yes
+  ├─ Status: 200 | Time: 62.3ms
+  └─ Response: {"hash_token_query":"time...a314","hash":"0365A5D3B8B4A55BF109C0BA3E337AB5","classmap":{"attr0":234881032},"status":1,"volume":-8.4,"std_hash_time":232000,"backupUrl":["http://fs.youthandroid.kugou.com/202612282222/00000000000000000000000000000000/v3/00000000000000000000000000000000/yp/full/ap3116_us0000000000_df00000000000000000000000000_pi411_mo51_mx938790975_quflac_pa967177915_ct440400_s4192313489.flac"],"url":["http://fs.youthandroid2.kugou.com/202612282222/00000000000000000000000000000000/v3/00000000000000000000000000000000/yp/full/ap3116_us0000000000_df00000000000000000000000000_pi411_mo51_mx938790975_quflac_pa967177915_ct440400_s4192313489.flac","http://fs.youthandroid.kugou.com/202612282222/00000000000000000000000000000000/v3/00000000000000000000000000000000/yp/full/ap3116_us0000000000_df00000000000000000000000000_pi411_mo51_mx938790975_quflac_pa967177915_ct440400_s4192313489.flac"],"std_hash":"55ae1d34c2aaee22c3ad3a0fc79a034e","input_hash_token_query":"time...2874","fileSize":27436143,"tracker_through":{"identity_block":0,"cpy_grade":5,"musicpack_advance":0,"all_quality_free":0,"cpy_level":1},"trans_param":{"pay_block_tpl":1,"union_cover":"http://imge.kugou.com/stdmusic/{size}/20260727/20260727113758570110.jpg","provider":5,"cpy_attr0":41951232,"ogg_128_filesize":2692595,"display_rate":0,"cpy_map":"2","display":0,"qualitymap":{"bits":"801fe0db410007eb710e434","attr0":923853876,"attr1":1746927869},"is_original":2,"ogg_128_hash":"F43CD7DA705B3747C71CA958A8F5FDB0","flags":[],"ipmap":{"attr0":137480900608,"bits":"10002002801000"},"songname_suffix":"(R&B)","hash_multitrack":"772454AA746D610785E545F0E7BD0776","ogg_320_hash":"6AF51C2A737467EE93B6B5745E7BCC5C","language":"国语","classmap":{"attr0":234881032},"ogg_320_filesize":9107181},"fileH... (truncated, 2194 chars)
+[2026-12-28 22:22:29.995] [info]  [AudioPlayerNative] playback input=21 sequence=64 stage=input_open elapsed_ms=0
+[2026-12-28 22:22:30.034] [info]  [AudioPlayerNative] playback input=21 sequence=64 stage=response_headers elapsed_ms=38 network_wait_ms=38
+[2026-12-28 22:22:30.034] [info]  [AudioPlayerNative] playback input=21 sequence=64 stage=first_byte elapsed_ms=39 network_wait_ms=39
+[2026-12-28 22:22:30.118] [info]  [MediaControlsNative] Image is already JPEG, using directly
+[2026-12-28 22:22:30.206] [info]  [AudioPlayerNative] playback input=21 sequence=64 stage=decoder_ready elapsed_ms=211
+[2026-12-28 22:22:30.987] [info]  [AudioPlayerNative] audio source sample rate resolved: source_sample_rate=44100, device_sample_rate=48000, engine_mix_sample_rate=48000, exclusive=false
+[2026-12-28 22:22:30.987] [info]  [AudioPlayerNative] audio output backend selected: backend=wasapi, exclusive=false, engine_sample_rate=48000, engine_channels=2, negotiated_format=f32, sample_formats=s16,s32,f32,f64,u8
+[2026-12-28 22:22:30.987] [info]  [AudioPlayerNative] playback input=21 sequence=64 stage=first_pcm elapsed_ms=992
+[2026-12-28 22:22:30.987] [info]  [AudioPlayerNative] WASAPI shared output thread registered with MMCSS Pro Audio
+[2026-12-28 22:22:30.988] [info]  [PlayerController] playback restart { time: 227, reason: 'seek' }
+[2026-12-28 22:22:31.006] [info]  [AudioPlayerNative] WASAPI shared opening: requested='auto', sample_rate=48000, engine_sample_rate=48000, channels=2, preferred_output_format=S16, format=F32, buffer_frames=1056, buffer_100ns=0
+[2026-12-28 22:22:31.006] [info]  [AudioPlayerNative] WASAPI shared output started: requested='auto', sample_rate=48000, engine_sample_rate=48000
+[2026-12-28 22:22:31.006] [info]  [PlayerController] core state changed { state: 'paused', reason: 'source-applied' }
+[2026-12-28 22:22:31.009] [info]  [PlayerController] core state changed { state: 'playing', reason: 'play' }
+[2026-12-28 22:22:31.009] [info]  [PlayerMetadata] Current reader metadata {"seq":64,"title":"爱在西元前(R&B)","artist":"COMMUNITY康米爱","hasAlbum":true,"hasCover":false,"lyricCharacters":0,"duration":232.04}
+[2026-12-28 22:22:31.012] [info]  [PlayerPlayback] Track playback committed {"trackId":"938790975","requestSeq":21,"nativeTrackSeq":64,"autoPlay":true}
+[2026-12-28 22:22:31.032] [verbose] [API] ✓ [GET] /song/climax?hash=55AE1D34C2AAEE22C3AD3A0FC79A034E
+  ├─ Auth: yes
+  ├─ Status: 200 | Time: 20.7ms
+  └─ Response: {"status":1,"error_code":0,"errcode":0,"errmsg":"","data":[{"start_time":"76200","end_time":"107800","timelength":"31600","author_name":"COMMUNITY康米爱","hash":"55AE1D34C2AAEE22C3AD3A0FC79A034E","audio_id":"630008641","audio_name":"爱在西元前"}]}
+[2026-12-28 22:22:31.034] [verbose] [API] ✓ [POST] /youth/playhistory/upload
+  ├─ Auth: yes
+  ├─ Body: {"songs":[{"mxid":938790975,"ot":1798467751,"pc":1,"op":1}]}
+  ├─ Status: 200 | Time: 22.9ms
+  └─ Response: {"status":1,"error_code":0,"data":{"userid":0000000000,"pre_bp":"1798467768:1798467744:938790975","bp":"1798467774:1798467751:938790975"}}
+[2026-12-28 22:22:31.035] [info]  [PlayerHistory] Cloud play history uploaded {"track":{"id":"938790975","title":"爱在西元前 (R&B)","artist":"COMMUNITY康米爱","album":"爱在西元前(R&B)","duration":232,"hash":"55AE1D34C2AAEE22C3AD3A0FC79A034E","privilege":8,"payType":0,"source":""},"mxid":938790975,"playedAt":1798467751}
+[2026-12-28 22:22:31.133] [info]  [MediaControlsNative] Image is already JPEG, using directly
+[2026-12-28 22:22:32.930] [verbose] [API] ✓ [POST] /user/listen/report
+  ├─ Auth: yes
+  ├─ Body: {"event":"start","mixsongid":938790975}
+  ├─ Status: 200 | Time: 46.6ms
+  └─ Response: {"status":1,"errcode":0}
+[2026-12-28 22:22:32.930] [info]  [ListenTime] Playback start accepted {"mixsongid":938790975}
+[2026-12-28 22:22:35.544] [warn]  [AudioPlayerNative] treating trailing decode error as EOF: FFmpeg error -1094995529: Invalid data found when processing input
+[2026-12-28 22:22:36.044] [info]  [PlayerController] core state changed { state: 'draining', reason: 'playback-end' }
+[2026-12-28 22:22:36.053] [info]  [Thumbar] setThumbarButtons result: true
+[2026-12-28 22:22:36.062] [info]  [Thumbar] setThumbarButtons result: true
+[2026-12-28 22:22:36.087] [verbose] [API] ✓ [GET] /privilege/lite?hash=55AE1D34C2AAEE22C3AD3A0FC79A034E&album_id=201042646
+  ├─ Auth: yes
+  ├─ Status: 200 | Time: 26.8ms
+  └─ Response: {"status":1,"error_code":0,"message":"","appid_group":32873,"should_cache":0,"data":[{"type":"audio","id":630008641,"album_id":"201042646","recommend_album_id":"201042646","album_audio_id":938790975,"hash":"55AE1D34C2AAEE22C3AD3A0FC79A034E","name":"COMMUNITY康米爱 - 爱在西元前 (R&B)","singername":"COMMUNITY康米爱","albumname":"爱在西元前(R&B)","level":2,"quality":"128","expire":0,"publish":1,"is_publish":1,"old_hide":1,"privilege":8,"status":1,"fail_process":0,"pay_type":0,"price":0,"pkg_price":0,"topic_url":"","topic_remark":"","info":{"duration":232000,"filesize":3713807,"bitrate":128,"extname":"mp3","flag":100,"image":"http://imge.kugou.com/stdmusic/{size}/20260727/20260727113758570110.jpg","imgsize":"[Object]","intro":""},"discount":[],"start_time":"0000-00-00","end_time":"0000-00-00","cd_url":"","cid":647498566,"old_cpy":0,"rebuy_pay_type":0,"is_search_top":0,"pay_block_text":"0","is_separate":0,"buy_count":0,"buy_count_vip":0,"buy_count_kubi":0,"buy_count_audios":0,"trans_param":{"musicpack_advance":0,"pay_block_tpl":1,"display":0,"display_rate":0,"cpy_grade":5,"cpy_level":1,"cid":647498566,"cpy_attr0":41951232,"cpy_map":"2","classmap":"[Object]","hash_multitrack":"772454AA746D610785E545F0E7BD0776","qualitymap":"[Object]","language":"国语","ipmap":"[Object]","songname_suffix":"(R&B)","ogg_128_hash":"F43CD7DA705B3747C71CA958A8F5FDB0","ogg_128_filesize":2692595,"ogg_320_hash":"6AF51C2A737467EE93B6B5745E7BCC5C","ogg_320_filesize":9107181,"union_cover":"http://imge.kugou.com/stdmusic/{size}/20260727/20260727113758570110.jpg","provider":5,"is_original":2,"flags":"[Object]"},"_msg":"Allow: the audio is free(copyright).","_errno":0,"relate_goods":["[Object]","[Object]","[Object]","[Object]","[Object]","[Object]","[Object]"]}],"quality_vip":[{"hash":"55ae1d34c2aaee22c3ad3a0fc79a034e","album_id":"201042646","album_audio_id":"938790975","name":"CO... (truncated, 2170 chars)
+[2026-12-28 22:22:36.110] [verbose] [API] ✓ [POST] /user/listen/report
+  ├─ Auth: yes
+  ├─ Body: {"event":"end","mixsongid":938790975,"duration":4648,"state":"完整播放"}
+  ├─ Status: 200 | Time: 50.1ms
+  └─ Response: {"status":1,"errcode":0}
+[2026-12-28 22:22:36.110] [info]  [ListenTime] Listening report completed {"mixsongid":938790975,"durationMs":4648,"state":"完整播放"}
+[2026-12-28 22:22:36.118] [verbose] [API] ✓ [GET] /user/verify
+  ├─ Auth: yes
+  ├─ Status: 200 | Time: 28.5ms
+  └─ Response: {"data":{"valid":1,"auth":"deae631eb308a1435c3270d39d9881a9:1798554179"},"status":1,"error_code":0}
+[2026-12-28 22:22:36.181] [info]  [MediaControlsNative] Image is already JPEG, using directly
+[2026-12-28 22:22:36.192] [verbose] [API] ✓ [GET] /song/url/auth/merge?hash=0365A5D3B8B4A55BF109C0BA3E337AB5&quality=flac&auth=deae631eb308a1435c3270d39d9881a9:1798554179&album_id=201042646&album_audio_id=938790975
+  ├─ Auth: yes
+  ├─ Status: 200 | Time: 73.6ms
+  └─ Response: {"hash_token_query":"time...a314","hash":"0365A5D3B8B4A55BF109C0BA3E337AB5","classmap":{"attr0":234881032},"status":1,"volume":-8.4,"std_hash_time":232000,"backupUrl":["http://fs.youthandroid.kugou.com/202612282222/00000000000000000000000000000000/v3/00000000000000000000000000000000/yp/full/ap3116_us0000000000_df00000000000000000000000000_pi411_mo51_mx938790975_quflac_pa967177915_ct440400_s4192313489.flac"],"url":["http://fs.youthandroid2.kugou.com/202612282222/00000000000000000000000000000000/v3/00000000000000000000000000000000/yp/full/ap3116_us0000000000_df00000000000000000000000000_pi411_mo51_mx938790975_quflac_pa967177915_ct440400_s4192313489.flac","http://fs.youthandroid.kugou.com/202612282222/00000000000000000000000000000000/v3/00000000000000000000000000000000/yp/full/ap3116_us0000000000_df00000000000000000000000000_pi411_mo51_mx938790975_quflac_pa967177915_ct440400_s4192313489.flac"],"std_hash":"55ae1d34c2aaee22c3ad3a0fc79a034e","input_hash_token_query":"time...2874","fileSize":27436143,"tracker_through":{"identity_block":0,"cpy_grade":5,"musicpack_advance":0,"all_quality_free":0,"cpy_level":1},"trans_param":{"pay_block_tpl":1,"union_cover":"http://imge.kugou.com/stdmusic/{size}/20260727/20260727113758570110.jpg","provider":5,"cpy_attr0":41951232,"ogg_128_filesize":2692595,"display_rate":0,"cpy_map":"2","display":0,"qualitymap":{"bits":"801fe0db410007eb710e434","attr0":923853876,"attr1":1746927869},"is_original":2,"ogg_128_hash":"F43CD7DA705B3747C71CA958A8F5FDB0","flags":[],"ipmap":{"attr0":137480900608,"bits":"10002002801000"},"songname_suffix":"(R&B)","hash_multitrack":"772454AA746D610785E545F0E7BD0776","ogg_320_hash":"6AF51C2A737467EE93B6B5745E7BCC5C","language":"国语","classmap":{"attr0":234881032},"ogg_320_filesize":9107181},"fileH... (truncated, 2194 chars)
+[2026-12-28 22:22:36.194] [info]  [AudioPlayerNative] playback input=22 sequence=67 stage=input_open elapsed_ms=0
+[2026-12-28 22:22:36.242] [info]  [AudioPlayerNative] playback input=22 sequence=67 stage=response_headers elapsed_ms=47 network_wait_ms=47
+[2026-12-28 22:22:36.242] [info]  [AudioPlayerNative] playback input=22 sequence=67 stage=first_byte elapsed_ms=47 network_wait_ms=47
+[2026-12-28 22:22:36.322] [info]  [MediaControlsNative] Image is already JPEG, using directly
+[2026-12-28 22:22:36.416] [info]  [AudioPlayerNative] playback input=22 sequence=67 stage=decoder_ready elapsed_ms=221
+[2026-12-28 22:22:37.228] [info]  [AudioPlayerNative] audio source sample rate resolved: source_sample_rate=44100, device_sample_rate=48000, engine_mix_sample_rate=48000, exclusive=false
+[2026-12-28 22:22:37.229] [info]  [AudioPlayerNative] audio output backend selected: backend=wasapi, exclusive=false, engine_sample_rate=48000, engine_channels=2, negotiated_format=f32, sample_formats=s16,s32,f32,f64,u8
+[2026-12-28 22:22:37.229] [info]  [AudioPlayerNative] playback input=22 sequence=67 stage=first_pcm elapsed_ms=1034
+[2026-12-28 22:22:37.229] [info]  [AudioPlayerNative] WASAPI shared output thread registered with MMCSS Pro Audio
+[2026-12-28 22:22:37.229] [info]  [PlayerController] playback restart { time: 227, reason: 'seek' }
+[2026-12-28 22:22:37.247] [info]  [AudioPlayerNative] WASAPI shared opening: requested='auto', sample_rate=48000, engine_sample_rate=48000, channels=2, preferred_output_format=S16, format=F32, buffer_frames=1056, buffer_100ns=0
+[2026-12-28 22:22:37.248] [info]  [AudioPlayerNative] WASAPI shared output started: requested='auto', sample_rate=48000, engine_sample_rate=48000
+[2026-12-28 22:22:37.248] [info]  [PlayerController] core state changed { state: 'paused', reason: 'source-applied' }
+[2026-12-28 22:22:37.250] [info]  [PlayerController] core state changed { state: 'playing', reason: 'play' }
+[2026-12-28 22:22:37.250] [info]  [PlayerMetadata] Current reader metadata {"seq":67,"title":"爱在西元前(R&B)","artist":"COMMUNITY康米爱","hasAlbum":true,"hasCover":false,"lyricCharacters":0,"duration":232.04}
+[2026-12-28 22:22:37.254] [info]  [PlayerPlayback] Track playback committed {"trackId":"938790975","requestSeq":22,"nativeTrackSeq":67,"autoPlay":true}
+[2026-12-28 22:22:37.279] [verbose] [API] ✓ [POST] /youth/playhistory/upload
+  ├─ Auth: yes
+  ├─ Body: {"songs":[{"mxid":938790975,"ot":1798467757,"pc":1,"op":1}]}
+  ├─ Status: 200 | Time: 25.0ms
+  └─ Response: {"status":1,"error_code":0,"data":{"userid":0000000000,"pre_bp":"1798467774:1798467751:938790975","bp":"1798467781:1798467757:938790975"}}
+[2026-12-28 22:22:37.279] [info]  [PlayerHistory] Cloud play history uploaded {"track":{"id":"938790975","title":"爱在西元前 (R&B)","artist":"COMMUNITY康米爱","album":"爱在西元前(R&B)","duration":232,"hash":"55AE1D34C2AAEE22C3AD3A0FC79A034E","privilege":8,"payType":0,"source":""},"mxid":938790975,"playedAt":1798467757}
+[2026-12-28 22:22:37.306] [verbose] [API] ✓ [GET] /song/climax?hash=55AE1D34C2AAEE22C3AD3A0FC79A034E
+  ├─ Auth: yes
+  ├─ Status: 200 | Time: 52.0ms
+  └─ Response: {"status":1,"error_code":0,"errcode":0,"errmsg":"","data":[{"start_time":"76200","end_time":"107800","timelength":"31600","author_name":"COMMUNITY康米爱","hash":"55AE1D34C2AAEE22C3AD3A0FC79A034E","audio_id":"630008641","audio_name":"爱在西元前"}]}
+[2026-12-28 22:22:37.372] [info]  [MediaControlsNative] Image is already JPEG, using directly
+[2026-12-28 22:22:37.828] [verbose] [API] ✓ [GET] /user/grade/info
+  ├─ Auth: yes
+  ├─ Status: 200 | Time: 63.7ms
+  └─ Response: {"data":{"p_grade_point":6000,"servertime":"2026-12-28 22:23:01","finish_percent":70,"p_current_point":9849,"p_speed":1,"star_status":0,"duration":9127,"auth_info":"","p_grade":4,"d_sec":547624,"p_speed_info":{"p2":"2","p1":"1.5","p0":"1","p3":"2.5"},"userid":0000000000,"p_next_grade_point":12000,"p_next_grade":5,"star_id":0},"status":1,"error_code":0}
+[2026-12-28 22:22:37.919] [verbose] [API] ✓ [POST] /user/grade/info
+  ├─ Auth: yes
+  ├─ Body: {"d_sec":547924,"diff_sec":60}
+  ├─ Status: 200 | Time: 90.4ms
+  └─ Response: {"data":{"p_grade_point":6000,"servertime":"2026-12-28 22:23:01","finish_percent":70,"p_current_point":9849,"p_speed":1,"star_status":0,"duration":9127,"auth_info":"","p_grade":4,"d_sec":547624,"p_speed_info":{"p2":"2","p1":"1.5","p0":"1","p3":"2.5"},"userid":0000000000,"p_next_grade_point":12000,"p_next_grade":5,"star_id":0},"status":1,"error_code":0}
+[2026-12-28 22:22:37.919] [info]  [ListenTime] Grade synced periodically {"baselineDSec":547924,"diffSec":60,"pendingMsLeft":7818.252999998513,"ledgerDSec":547984}
+[2026-12-28 22:22:39.107] [verbose] [API] ✓ [POST] /user/listen/report
+  ├─ Auth: yes
+  ├─ Body: {"event":"start","mixsongid":938790975}
+  ├─ Status: 200 | Time: 46.3ms
+  └─ Response: {"status":1,"errcode":0}
+[2026-12-28 22:22:39.107] [info]  [ListenTime] Playback start accepted {"mixsongid":938790975}
+[2026-12-28 22:22:41.784] [warn]  [AudioPlayerNative] treating trailing decode error as EOF: FFmpeg error -1094995529: Invalid data found when processing input
+[2026-12-28 22:22:42.284] [info]  [PlayerController] core state changed { state: 'draining', reason: 'playback-end' }
+[2026-12-28 22:22:42.294] [info]  [Thumbar] setThumbarButtons result: true
+[2026-12-28 22:22:42.303] [info]  [Thumbar] setThumbarButtons result: true
+[2026-12-28 22:22:42.336] [verbose] [API] ✓ [GET] /privilege/lite?hash=55AE1D34C2AAEE22C3AD3A0FC79A034E&album_id=201042646
+  ├─ Auth: yes
+  ├─ Status: 200 | Time: 33.8ms
+  └─ Response: {"status":1,"error_code":0,"message":"","appid_group":32873,"should_cache":0,"data":[{"type":"audio","id":630008641,"album_id":"201042646","recommend_album_id":"201042646","album_audio_id":938790975,"hash":"55AE1D34C2AAEE22C3AD3A0FC79A034E","name":"COMMUNITY康米爱 - 爱在西元前 (R&B)","singername":"COMMUNITY康米爱","albumname":"爱在西元前(R&B)","level":2,"quality":"128","expire":0,"publish":1,"is_publish":1,"old_hide":1,"privilege":8,"status":1,"fail_process":0,"pay_type":0,"price":0,"pkg_price":0,"topic_url":"","topic_remark":"","info":{"duration":232000,"filesize":3713807,"bitrate":128,"extname":"mp3","flag":100,"image":"http://imge.kugou.com/stdmusic/{size}/20260727/20260727113758570110.jpg","imgsize":"[Object]","intro":""},"discount":[],"start_time":"0000-00-00","end_time":"0000-00-00","cd_url":"","cid":647498566,"old_cpy":0,"rebuy_pay_type":0,"is_search_top":0,"pay_block_text":"0","is_separate":0,"buy_count":0,"buy_count_vip":0,"buy_count_kubi":0,"buy_count_audios":0,"trans_param":{"musicpack_advance":0,"pay_block_tpl":1,"display":0,"display_rate":0,"cpy_grade":5,"cpy_level":1,"cid":647498566,"cpy_attr0":41951232,"cpy_map":"2","classmap":"[Object]","hash_multitrack":"772454AA746D610785E545F0E7BD0776","qualitymap":"[Object]","language":"国语","ipmap":"[Object]","songname_suffix":"(R&B)","ogg_128_hash":"F43CD7DA705B3747C71CA958A8F5FDB0","ogg_128_filesize":2692595,"ogg_320_hash":"6AF51C2A737467EE93B6B5745E7BCC5C","ogg_320_filesize":9107181,"union_cover":"http://imge.kugou.com/stdmusic/{size}/20260727/20260727113758570110.jpg","provider":5,"is_original":2,"flags":"[Object]"},"_msg":"Allow: the audio is free(copyright).","_errno":0,"relate_goods":["[Object]","[Object]","[Object]","[Object]","[Object]","[Object]","[Object]"]}],"quality_vip":[{"hash":"55ae1d34c2aaee22c3ad3a0fc79a034e","album_id":"201042646","album_audio_id":"938790975","name":"CO... (truncated, 2170 chars)
+[2026-12-28 22:22:42.354] [verbose] [API] ✓ [POST] /user/listen/report
+  ├─ Auth: yes
+  ├─ Body: {"event":"end","mixsongid":938790975,"duration":4582,"state":"完整播放"}
+  ├─ Status: 200 | Time: 52.2ms
+  └─ Response: {"status":1,"errcode":0}
+[2026-12-28 22:22:42.354] [info]  [ListenTime] Listening report completed {"mixsongid":938790975,"durationMs":4582,"state":"完整播放"}
+[2026-12-28 22:22:42.368] [verbose] [API] ✓ [GET] /user/verify
+  ├─ Auth: yes
+  ├─ Status: 200 | Time: 30.4ms
+  └─ Response: {"data":{"valid":1,"auth":"42b2a252c579d1cc421dd8816a4313c0:1798554186"},"status":1,"error_code":0}
+[2026-12-28 22:22:42.428] [info]  [MediaControlsNative] Image is already JPEG, using directly
+[2026-12-28 22:22:42.431] [verbose] [API] ✓ [GET] /song/url/auth/merge?hash=0365A5D3B8B4A55BF109C0BA3E337AB5&quality=flac&auth=42b2a252c579d1cc421dd8816a4313c0:1798554186&album_id=201042646&album_audio_id=938790975
+  ├─ Auth: yes
+  ├─ Status: 200 | Time: 63.3ms
+  └─ Response: {"hash_token_query":"time...345b","hash":"0365A5D3B8B4A55BF109C0BA3E337AB5","classmap":{"attr0":234881032},"status":1,"volume":-8.4,"std_hash_time":232000,"backupUrl":["http://fs.youthandroid.kugou.com/202612282223/00000000000000000000000000000000/v3/00000000000000000000000000000000/yp/full/ap3116_us0000000000_df00000000000000000000000000_pi411_mo51_mx938790975_quflac_pa967177915_ct440400_s4192313489.flac"],"url":["http://fs.youthandroid2.kugou.com/202612282223/00000000000000000000000000000000/v3/00000000000000000000000000000000/yp/full/ap3116_us0000000000_df00000000000000000000000000_pi411_mo51_mx938790975_quflac_pa967177915_ct440400_s4192313489.flac","http://fs.youthandroid.kugou.com/202612282223/00000000000000000000000000000000/v3/00000000000000000000000000000000/yp/full/ap3116_us0000000000_df00000000000000000000000000_pi411_mo51_mx938790975_quflac_pa967177915_ct440400_s4192313489.flac"],"std_hash":"55ae1d34c2aaee22c3ad3a0fc79a034e","input_hash_token_query":"time...18a1","fileSize":27436143,"tracker_through":{"identity_block":0,"cpy_grade":5,"musicpack_advance":0,"all_quality_free":0,"cpy_level":1},"trans_param":{"pay_block_tpl":1,"union_cover":"http://imge.kugou.com/stdmusic/{size}/20260727/20260727113758570110.jpg","provider":5,"cpy_attr0":41951232,"ogg_128_filesize":2692595,"display_rate":0,"cpy_map":"2","display":0,"qualitymap":{"bits":"801fe0db410007eb710e434","attr0":923853876,"attr1":1746927869},"is_original":2,"ogg_128_hash":"F43CD7DA705B3747C71CA958A8F5FDB0","flags":[],"ipmap":{"attr0":137480900608,"bits":"10002002801000"},"songname_suffix":"(R&B)","hash_multitrack":"772454AA746D610785E545F0E7BD0776","ogg_320_hash":"6AF51C2A737467EE93B6B5745E7BCC5C","language":"国语","classmap":{"attr0":234881032},"ogg_320_filesize":9107181},"fileH... (truncated, 2194 chars)
+[2026-12-28 22:22:42.434] [info]  [AudioPlayerNative] playback input=23 sequence=70 stage=input_open elapsed_ms=0
+[2026-12-28 22:22:42.472] [info]  [AudioPlayerNative] playback input=23 sequence=70 stage=response_headers elapsed_ms=38 network_wait_ms=38
+[2026-12-28 22:22:42.472] [info]  [AudioPlayerNative] playback input=23 sequence=70 stage=first_byte elapsed_ms=38 network_wait_ms=38
+[2026-12-28 22:22:42.552] [info]  [MediaControlsNative] Image is already JPEG, using directly
+[2026-12-28 22:22:42.658] [info]  [AudioPlayerNative] playback input=23 sequence=70 stage=decoder_ready elapsed_ms=224
+[2026-12-28 22:22:43.403] [info]  [AudioPlayerNative] audio source sample rate resolved: source_sample_rate=44100, device_sample_rate=48000, engine_mix_sample_rate=48000, exclusive=false
+[2026-12-28 22:22:43.404] [info]  [AudioPlayerNative] audio output backend selected: backend=wasapi, exclusive=false, engine_sample_rate=48000, engine_channels=2, negotiated_format=f32, sample_formats=s16,s32,f32,f64,u8
+[2026-12-28 22:22:43.404] [info]  [AudioPlayerNative] playback input=23 sequence=70 stage=first_pcm elapsed_ms=970
+[2026-12-28 22:22:43.404] [info]  [AudioPlayerNative] WASAPI shared output thread registered with MMCSS Pro Audio
+[2026-12-28 22:22:43.404] [info]  [PlayerController] playback restart { time: 227, reason: 'seek' }
+[2026-12-28 22:22:43.422] [info]  [AudioPlayerNative] WASAPI shared opening: requested='auto', sample_rate=48000, engine_sample_rate=48000, channels=2, preferred_output_format=S16, format=F32, buffer_frames=1056, buffer_100ns=0
+[2026-12-28 22:22:43.422] [info]  [AudioPlayerNative] WASAPI shared output started: requested='auto', sample_rate=48000, engine_sample_rate=48000
+[2026-12-28 22:22:43.422] [info]  [PlayerController] core state changed { state: 'paused', reason: 'source-applied' }
+[2026-12-28 22:22:43.425] [info]  [PlayerController] core state changed { state: 'playing', reason: 'play' }
+[2026-12-28 22:22:43.425] [info]  [PlayerMetadata] Current reader metadata {"seq":70,"title":"爱在西元前(R&B)","artist":"COMMUNITY康米爱","hasAlbum":true,"hasCover":false,"lyricCharacters":0,"duration":232.04}
+[2026-12-28 22:22:43.428] [info]  [PlayerPlayback] Track playback committed {"trackId":"938790975","requestSeq":23,"nativeTrackSeq":70,"autoPlay":true}
+[2026-12-28 22:22:43.449] [verbose] [API] ✓ [POST] /youth/playhistory/upload
+  ├─ Auth: yes
+  ├─ Body: {"songs":[{"mxid":938790975,"ot":1798467763,"pc":1,"op":1}]}
+  ├─ Status: 200 | Time: 21.4ms
+  └─ Response: {"status":1,"error_code":0,"data":{"userid":0000000000,"pre_bp":"1798467781:1798467757:938790975","bp":"1798467787:1798467763:938790975"}}
+[2026-12-28 22:22:43.449] [info]  [PlayerHistory] Cloud play history uploaded {"track":{"id":"938790975","title":"爱在西元前 (R&B)","artist":"COMMUNITY康米爱","album":"爱在西元前(R&B)","duration":232,"hash":"55AE1D34C2AAEE22C3AD3A0FC79A034E","privilege":8,"payType":0,"source":""},"mxid":938790975,"playedAt":1798467763}
+[2026-12-28 22:22:43.481] [verbose] [API] ✓ [GET] /song/climax?hash=55AE1D34C2AAEE22C3AD3A0FC79A034E
+  ├─ Auth: yes
+  ├─ Status: 200 | Time: 52.9ms
+  └─ Response: {"status":1,"error_code":0,"errcode":0,"errmsg":"","data":[{"start_time":"76200","end_time":"107800","timelength":"31600","author_name":"COMMUNITY康米爱","hash":"55AE1D34C2AAEE22C3AD3A0FC79A034E","audio_id":"630008641","audio_name":"爱在西元前"}]}
+[2026-12-28 22:22:43.553] [info]  [MediaControlsNative] Image is already JPEG, using directly
+[2026-12-28 22:22:43.905] [info]  [TitlebarPointer] {
+  windowId: 1,
+  source: 'WM_SYSCOMMAND',
+  decision: 'notify-renderer',
+  eventId: 6
+}
+[2026-12-28 22:22:45.261] [info]  [Thumbar] setThumbarButtons result: true
+[2026-12-28 22:22:45.261] [info]  [PlayerController] core state changed { state: 'paused', reason: 'pause' }
+[2026-12-28 22:22:45.352] [verbose] [API] ✓ [POST] /user/listen/report
+  ├─ Auth: yes
+  ├─ Body: {"event":"start","mixsongid":938790975}
+  ├─ Status: 200 | Time: 46.1ms
+  └─ Response: {"status":1,"errcode":0}
+[2026-12-28 22:22:45.352] [info]  [ListenTime] Playback start accepted {"mixsongid":938790975}
+[2026-12-28 22:22:46.460] [info]  [TitlebarPointer] {
+  windowId: 1,
+  source: 'WM_LBUTTONDOWN',
+  decision: 'notify-renderer',
+  eventId: 7
+}
+[2026-12-28 22:23:15.266] [info]  [AudioPlayerNative] audio output released after 30s pause
+[2026-12-28 22:24:07.250] [info]  [TitlebarPointer] {
+  windowId: 1,
+  source: 'WM_SYSCOMMAND',
+  decision: 'notify-renderer',
+  eventId: 8
+}
+[2026-12-28 22:24:08.346] [verbose] [API] ✓ [GET] /youth/union/vip
+  ├─ Auth: yes
+  ├─ Status: 200 | Time: 100.7ms
+  └─ Response: {"data":{"is_vip":0,"roam_type":0,"m_reset_time":"","m_y_endtime":"","vip_clearday":"","vip_type":0,"vip_begin_time":"2021-06-10 11:43:03","roam_begin_time":"","vip_end_time":"2021-09-11 11:43:03","userid":0000000000,"vip_y_endtime":"","m_clearday":"","svip_level":0,"svip_score":0,"su_vip_clearday":"","su_vip_end_time":"","su_vip_y_endtime":"","su_vip_begin_time":"","busi_vip":[{"is_vip":1,"purchased_ios_type":0,"purchased_type":0,"is_paid_vip":0,"vip_clearday":"2026-12-22 12:38:56","latest_product_id":"","product_type":"svip","vip_begin_time":"2026-09-20 12:38:56","y_type":0,"vip_end_time":"2027-06-08 00:38:56","userid":0000000000,"vip_limit_quota":"[Object]","paid_vip_expire_time":"","busi_type":"concept"},{"is_vip":1,"purchased_ios_type":0,"purchased_type":0,"is_paid_vip":0,"vip_clearday":"2026-12-22 12:38:56","latest_product_id":"","product_type":"tvip","vip_begin_time":"2026-09-20 12:38:56","y_type":0,"vip_end_time":"2027-10-04 00:38:56","userid":0000000000,"vip_limit_quota":"[Object]","paid_vip_expire_time":"","busi_type":"concept"}],"m_begin_time":"2021-06-10 11:43:03","user_y_type":0,"user_type":0,"y_type":0,"m_end_time":"2021-09-11 11:43:03","roam_end_time":"","m_is_old":0,"m_type":0},"status":1,"error_code":0}
+[2026-12-28 22:24:08.350] [verbose] [API] ✓ [GET] /privilege/lite?hash=55AE1D34C2AAEE22C3AD3A0FC79A034E&album_id=201042646
+  ├─ Auth: yes
+  ├─ Status: 200 | Time: 105.1ms
+  └─ Response: {"status":1,"error_code":0,"message":"","appid_group":32873,"should_cache":0,"data":[{"type":"audio","id":630008641,"album_id":"201042646","recommend_album_id":"201042646","album_audio_id":938790975,"hash":"55AE1D34C2AAEE22C3AD3A0FC79A034E","name":"COMMUNITY康米爱 - 爱在西元前 (R&B)","singername":"COMMUNITY康米爱","albumname":"爱在西元前(R&B)","level":2,"quality":"128","expire":0,"publish":1,"is_publish":1,"old_hide":1,"privilege":8,"status":1,"fail_process":0,"pay_type":0,"price":0,"pkg_price":0,"topic_url":"","topic_remark":"","info":{"duration":232000,"filesize":3713807,"bitrate":128,"extname":"mp3","flag":100,"image":"http://imge.kugou.com/stdmusic/{size}/20260727/20260727113758570110.jpg","imgsize":"[Object]","intro":""},"discount":[],"start_time":"0000-00-00","end_time":"0000-00-00","cd_url":"","cid":647498566,"old_cpy":0,"rebuy_pay_type":0,"is_search_top":0,"pay_block_text":"0","is_separate":0,"buy_count":0,"buy_count_vip":0,"buy_count_kubi":0,"buy_count_audios":0,"trans_param":{"musicpack_advance":0,"pay_block_tpl":1,"display":0,"display_rate":0,"cpy_grade":5,"cpy_level":1,"cid":647498566,"cpy_attr0":41951232,"cpy_map":"2","classmap":"[Object]","hash_multitrack":"772454AA746D610785E545F0E7BD0776","qualitymap":"[Object]","language":"国语","ipmap":"[Object]","songname_suffix":"(R&B)","ogg_128_hash":"F43CD7DA705B3747C71CA958A8F5FDB0","ogg_128_filesize":2692595,"ogg_320_hash":"6AF51C2A737467EE93B6B5745E7BCC5C","ogg_320_filesize":9107181,"union_cover":"http://imge.kugou.com/stdmusic/{size}/20260727/20260727113758570110.jpg","provider":5,"is_original":2,"flags":"[Object]"},"_msg":"Allow: the audio is free(copyright).","_errno":0,"relate_goods":["[Object]","[Object]","[Object]","[Object]","[Object]","[Object]","[Object]"]}],"quality_vip":[{"hash":"55ae1d34c2aaee22c3ad3a0fc79a034e","album_id":"201042646","album_audio_id":"938790975","name":"C... (truncated, 2171 chars)
+[2026-12-28 22:24:19.529] [info]  [TitlebarPointer] {
+  windowId: 1,
+  source: 'WM_LBUTTONDOWN',
+  decision: 'notify-renderer',
+  eventId: 9
+}
+[2026-12-28 22:25:04.776] [info]  [TitlebarPointer] {
+  windowId: 1,
+  source: 'WM_SYSCOMMAND',
+  decision: 'notify-renderer',
+  eventId: 10
+}
+[2026-12-28 22:25:20.807] [info]  [Thumbar] setThumbarButtons result: true
+[2026-12-28 22:25:20.808] [info]  [PlayerController] core state changed { state: 'output-reconfig', reason: 'output-restart' }
+[2026-12-28 22:25:20.821] [info]  [AudioPlayerNative] audio output backend selected: backend=wasapi, exclusive=false, engine_sample_rate=48000, engine_channels=2, negotiated_format=f32, sample_formats=s16,s32,f32,f64,u8
+[2026-12-28 22:25:20.821] [info]  [AudioPlayerNative] WASAPI shared output thread registered with MMCSS Pro Audio
+[2026-12-28 22:25:20.840] [info]  [AudioPlayerNative] WASAPI shared opening: requested='auto', sample_rate=48000, engine_sample_rate=48000, channels=2, preferred_output_format=S16, format=F32, buffer_frames=1056, buffer_100ns=0
+[2026-12-28 22:25:20.841] [info]  [AudioPlayerNative] WASAPI shared output started: requested='auto', sample_rate=48000, engine_sample_rate=48000
+[2026-12-28 22:25:20.841] [info]  [PlayerController] core state changed { state: 'paused', reason: 'output-restart-restored' }
+[2026-12-28 22:25:20.841] [info]  [PlayerController] core state changed { state: 'playing', reason: 'play' }
+[2026-12-28 22:25:20.849] [info]  [Thumbar] setThumbarButtons result: true
+[2026-12-28 22:25:20.856] [info]  [Thumbar] setThumbarButtons result: true
+[2026-12-28 22:25:22.685] [info]  [PlayerController] core state changed { state: 'seeking', reason: 'seek' }
+[2026-12-28 22:25:23.034] [warn]  [AudioPlayerNative] decoder seek completed slowly: target=0.000s elapsed=349ms
+[2026-12-28 22:25:23.034] [info]  [PlayerController] playback restart { time: 0, reason: 'seek' }
+[2026-12-28 22:25:23.035] [info]  [PlayerController] core state changed { state: 'playing', reason: 'seek-command' }
+[2026-12-28 22:25:23.635] [info]  [TitlebarPointer] {
+  windowId: 1,
+  source: 'WM_LBUTTONDOWN',
+  decision: 'notify-renderer',
+  eventId: 11
+}
+[2026-12-28 22:26:21.339] [info]  [ListenTime] Grade synced periodically {"baselineDSec":547984,"diffSec":60,"pendingMsLeft":12460.901999998503,"ledgerDSec":548044}
+[2026-12-28 22:27:21.308] [info]  [ListenTime] Grade synced periodically {"baselineDSec":548044,"diffSec":60,"pendingMsLeft":12128.838999998581,"ledgerDSec":548104}
+[2026-12-28 22:28:21.775] [info]  [ListenTime] Grade synced periodically {"baselineDSec":548122,"diffSec":60,"pendingMsLeft":12238.175999997053,"ledgerDSec":548182}
+[2026-12-28 22:29:00.079] [info]  [TitlebarPointer] {
+  windowId: 1,
+  source: 'WM_SYSCOMMAND',
+  decision: 'notify-renderer',
+  eventId: 12
+}
+[2026-12-28 22:29:14.594] [warn]  [AudioPlayerNative] treating trailing decode error as EOF: FFmpeg error -1094995529: Invalid data found when processing input
+[2026-12-28 22:29:15.094] [info]  [PlayerController] core state changed { state: 'draining', reason: 'playback-end' }
+[2026-12-28 22:29:15.103] [info]  [Thumbar] setThumbarButtons result: true
+[2026-12-28 22:29:15.112] [info]  [Thumbar] setThumbarButtons result: true
+[2026-12-28 22:29:15.228] [info]  [MediaControlsNative] Image is already JPEG, using directly
+[2026-12-28 22:29:15.284] [info]  [ListenTime] Listening report completed {"mixsongid":938790975,"durationMs":232991,"state":"完整播放"}
+[2026-12-28 22:29:15.294] [info]  [AudioPlayerNative] playback input=24 sequence=73 stage=input_open elapsed_ms=0
+[2026-12-28 22:29:15.422] [info]  [MediaControlsNative] Image is already JPEG, using directly
+[2026-12-28 22:29:15.534] [info]  [AudioPlayerNative] playback input=24 sequence=73 stage=response_headers elapsed_ms=240 network_wait_ms=240
+[2026-12-28 22:29:15.535] [info]  [AudioPlayerNative] playback input=24 sequence=73 stage=first_byte elapsed_ms=240 network_wait_ms=240
+[2026-12-28 22:29:15.638] [info]  [AudioPlayerNative] playback input=24 sequence=73 stage=decoder_ready elapsed_ms=344
+[2026-12-28 22:29:15.645] [info]  [AudioPlayerNative] audio source sample rate resolved: source_sample_rate=44100, device_sample_rate=48000, engine_mix_sample_rate=48000, exclusive=false
+[2026-12-28 22:29:15.646] [info]  [AudioPlayerNative] audio output backend selected: backend=wasapi, exclusive=false, engine_sample_rate=48000, engine_channels=2, negotiated_format=f32, sample_formats=s16,s32,f32,f64,u8
+[2026-12-28 22:29:15.646] [info]  [AudioPlayerNative] WASAPI shared output thread registered with MMCSS Pro Audio
+[2026-12-28 22:29:15.646] [info]  [AudioPlayerNative] playback input=24 sequence=73 stage=first_pcm elapsed_ms=352
+[2026-12-28 22:29:15.670] [info]  [AudioPlayerNative] WASAPI shared opening: requested='auto', sample_rate=48000, engine_sample_rate=48000, channels=2, preferred_output_format=S16, format=F32, buffer_frames=1056, buffer_100ns=0
+[2026-12-28 22:29:15.671] [info]  [AudioPlayerNative] WASAPI shared output started: requested='auto', sample_rate=48000, engine_sample_rate=48000
+[2026-12-28 22:29:15.671] [info]  [PlayerController] core state changed { state: 'paused', reason: 'source-applied' }
+[2026-12-28 22:29:15.675] [info]  [PlayerController] core state changed { state: 'playing', reason: 'play' }
+[2026-12-28 22:29:15.675] [info]  [PlayerMetadata] Current reader metadata {"seq":73,"title":"爱在西元前(R&B)","artist":"COMMUNITY康米爱","hasAlbum":true,"hasCover":false,"lyricCharacters":0,"duration":232.04}
+[2026-12-28 22:29:15.677] [info]  [PlayerPlayback] Track playback committed {"trackId":"938790975","requestSeq":24,"nativeTrackSeq":73,"autoPlay":true}
+[2026-12-28 22:29:15.742] [info]  [PlayerHistory] Cloud play history uploaded {"track":{"id":"938790975","title":"爱在西元前 (R&B)","artist":"COMMUNITY康米爱","album":"爱在西元前(R&B)","duration":232,"hash":"55AE1D34C2AAEE22C3AD3A0FC79A034E","privilege":8,"payType":0,"source":""},"mxid":938790975,"playedAt":1798468155}
+[2026-12-28 22:29:15.795] [info]  [MediaControlsNative] Image is already JPEG, using directly
+[2026-12-28 22:29:17.241] [info]  [TitlebarPointer] {
+  windowId: 1,
+  source: 'WM_LBUTTONDOWN',
+  decision: 'notify-renderer',
+  eventId: 13
+}
+[2026-12-28 22:29:18.163] [info]  [ListenTime] Playback start accepted {"mixsongid":938790975}
+[2026-12-28 22:29:21.682] [info]  [ListenTime] Grade synced periodically {"baselineDSec":548182,"diffSec":60,"pendingMsLeft":10751.170999996248,"ledgerDSec":548242}
+[2026-12-28 22:30:21.711] [info]  [ListenTime] Grade synced periodically {"baselineDSec":548242,"diffSec":60,"pendingMsLeft":10376.633999996207,"ledgerDSec":548302}
+[2026-12-28 22:31:21.906] [info]  [ListenTime] Grade synced periodically {"baselineDSec":548302,"diffSec":60,"pendingMsLeft":10089.575999996174,"ledgerDSec":548362}
+[2026-12-28 22:32:22.050] [info]  [ListenTime] Grade synced periodically {"baselineDSec":548362,"diffSec":60,"pendingMsLeft":9941.638999995877,"ledgerDSec":548422}
+[2026-12-28 22:33:07.214] [warn]  [AudioPlayerNative] treating trailing decode error as EOF: FFmpeg error -1094995529: Invalid data found when processing input
+[2026-12-28 22:33:07.714] [info]  [PlayerController] core state changed { state: 'draining', reason: 'playback-end' }
+[2026-12-28 22:33:07.723] [info]  [Thumbar] setThumbarButtons result: true
+[2026-12-28 22:33:07.731] [info]  [Thumbar] setThumbarButtons result: true
+[2026-12-28 22:33:07.815] [info]  [ListenTime] Listening report completed {"mixsongid":938790975,"durationMs":230250,"state":"完整播放"}
+[2026-12-28 22:33:07.853] [info]  [MediaControlsNative] Image is already JPEG, using directly
+[2026-12-28 22:33:07.989] [info]  [AudioPlayerNative] playback input=25 sequence=76 stage=input_open elapsed_ms=0
+[2026-12-28 22:33:08.119] [info]  [MediaControlsNative] Image is already JPEG, using directly
+[2026-12-28 22:33:08.252] [info]  [AudioPlayerNative] playback input=25 sequence=76 stage=response_headers elapsed_ms=263 network_wait_ms=262
+[2026-12-28 22:33:08.253] [info]  [AudioPlayerNative] playback input=25 sequence=76 stage=first_byte elapsed_ms=263 network_wait_ms=263
+[2026-12-28 22:33:08.540] [info]  [AudioPlayerNative] playback input=25 sequence=76 stage=decoder_ready elapsed_ms=551
+[2026-12-28 22:33:08.547] [info]  [AudioPlayerNative] audio source sample rate resolved: source_sample_rate=44100, device_sample_rate=48000, engine_mix_sample_rate=48000, exclusive=false
+[2026-12-28 22:33:08.547] [info]  [AudioPlayerNative] audio output backend selected: backend=wasapi, exclusive=false, engine_sample_rate=48000, engine_channels=2, negotiated_format=f32, sample_formats=s16,s32,f32,f64,u8
+[2026-12-28 22:33:08.547] [info]  [AudioPlayerNative] WASAPI shared output thread registered with MMCSS Pro Audio
+[2026-12-28 22:33:08.547] [info]  [AudioPlayerNative] playback input=25 sequence=76 stage=first_pcm elapsed_ms=558
+[2026-12-28 22:33:08.565] [info]  [AudioPlayerNative] WASAPI shared opening: requested='auto', sample_rate=48000, engine_sample_rate=48000, channels=2, preferred_output_format=S16, format=F32, buffer_frames=1056, buffer_100ns=0
+[2026-12-28 22:33:08.566] [info]  [AudioPlayerNative] WASAPI shared output started: requested='auto', sample_rate=48000, engine_sample_rate=48000
+[2026-12-28 22:33:08.566] [info]  [PlayerController] core state changed { state: 'paused', reason: 'source-applied' }
+[2026-12-28 22:33:08.568] [info]  [PlayerController] core state changed { state: 'playing', reason: 'play' }
+[2026-12-28 22:33:08.569] [info]  [PlayerMetadata] Current reader metadata {"seq":76,"title":"爱在西元前(R&B)","artist":"COMMUNITY康米爱","hasAlbum":true,"hasCover":false,"lyricCharacters":0,"duration":232.04}
+[2026-12-28 22:33:08.571] [info]  [PlayerPlayback] Track playback committed {"trackId":"938790975","requestSeq":25,"nativeTrackSeq":76,"autoPlay":true}
+[2026-12-28 22:33:08.594] [info]  [PlayerHistory] Cloud play history uploaded {"track":{"id":"938790975","title":"爱在西元前 (R&B)","artist":"COMMUNITY康米爱","album":"爱在西元前(R&B)","duration":232,"hash":"55AE1D34C2AAEE22C3AD3A0FC79A034E","privilege":8,"payType":0,"source":""},"mxid":938790975,"playedAt":1798468388}
+[2026-12-28 22:33:08.698] [info]  [MediaControlsNative] Image is already JPEG, using directly
+[2026-12-28 22:33:10.783] [info]  [ListenTime] Playback start accepted {"mixsongid":938790975}
+[2026-12-28 22:33:22.049] [info]  [ListenTime] Grade synced periodically {"baselineDSec":548422,"diffSec":60,"pendingMsLeft":8407.392999995325,"ledgerDSec":548482}
+[2026-12-28 22:34:22.272] [info]  [ListenTime] Grade synced periodically {"baselineDSec":548482,"diffSec":60,"pendingMsLeft":8180.2089999952295,"ledgerDSec":548542}
+[2026-12-28 22:35:22.341] [info]  [ListenTime] Grade synced periodically {"baselineDSec":548542,"diffSec":60,"pendingMsLeft":7866.134999997317,"ledgerDSec":548602}
+[2026-12-28 22:36:22.379] [info]  [ListenTime] Grade synced periodically {"baselineDSec":548602,"diffSec":60,"pendingMsLeft":7582.918999998306,"ledgerDSec":548662}
+[2026-12-28 22:37:00.104] [warn]  [AudioPlayerNative] treating trailing decode error as EOF: FFmpeg error -1094995529: Invalid data found when processing input
+[2026-12-28 22:37:00.604] [info]  [PlayerController] core state changed { state: 'draining', reason: 'playback-end' }
+[2026-12-28 22:37:00.613] [info]  [Thumbar] setThumbarButtons result: true
+[2026-12-28 22:37:00.623] [info]  [Thumbar] setThumbarButtons result: true
+[2026-12-28 22:37:00.739] [info]  [MediaControlsNative] Image is already JPEG, using directly
+[2026-12-28 22:37:00.807] [info]  [ListenTime] Listening report completed {"mixsongid":938790975,"durationMs":230025,"state":"完整播放"}
+[2026-12-28 22:37:00.949] [info]  [AudioPlayerNative] playback input=26 sequence=79 stage=input_open elapsed_ms=0
+[2026-12-28 22:37:01.069] [info]  [MediaControlsNative] Image is already JPEG, using directly
+[2026-12-28 22:37:01.213] [info]  [AudioPlayerNative] playback input=26 sequence=79 stage=response_headers elapsed_ms=264 network_wait_ms=264
+[2026-12-28 22:37:01.214] [info]  [AudioPlayerNative] playback input=26 sequence=79 stage=first_byte elapsed_ms=264 network_wait_ms=264
+[2026-12-28 22:37:01.396] [info]  [AudioPlayerNative] playback input=26 sequence=79 stage=decoder_ready elapsed_ms=447
+[2026-12-28 22:37:01.403] [info]  [AudioPlayerNative] audio source sample rate resolved: source_sample_rate=44100, device_sample_rate=48000, engine_mix_sample_rate=48000, exclusive=false
+[2026-12-28 22:37:01.404] [info]  [AudioPlayerNative] audio output backend selected: backend=wasapi, exclusive=false, engine_sample_rate=48000, engine_channels=2, negotiated_format=f32, sample_formats=s16,s32,f32,f64,u8
+[2026-12-28 22:37:01.404] [info]  [AudioPlayerNative] WASAPI shared output thread registered with MMCSS Pro Audio
+[2026-12-28 22:37:01.404] [info]  [AudioPlayerNative] playback input=26 sequence=79 stage=first_pcm elapsed_ms=455
+[2026-12-28 22:37:01.424] [info]  [AudioPlayerNative] WASAPI shared opening: requested='auto', sample_rate=48000, engine_sample_rate=48000, channels=2, preferred_output_format=S16, format=F32, buffer_frames=1056, buffer_100ns=0
+[2026-12-28 22:37:01.425] [info]  [AudioPlayerNative] WASAPI shared output started: requested='auto', sample_rate=48000, engine_sample_rate=48000
+[2026-12-28 22:37:01.425] [info]  [PlayerController] core state changed { state: 'paused', reason: 'source-applied' }
+[2026-12-28 22:37:01.427] [info]  [PlayerController] core state changed { state: 'playing', reason: 'play' }
+[2026-12-28 22:37:01.428] [info]  [PlayerMetadata] Current reader metadata {"seq":79,"title":"爱在西元前(R&B)","artist":"COMMUNITY康米爱","hasAlbum":true,"hasCover":false,"lyricCharacters":0,"duration":232.04}
+[2026-12-28 22:37:01.430] [info]  [PlayerPlayback] Track playback committed {"trackId":"938790975","requestSeq":26,"nativeTrackSeq":79,"autoPlay":true}
+[2026-12-28 22:37:01.453] [info]  [PlayerHistory] Cloud play history uploaded {"track":{"id":"938790975","title":"爱在西元前 (R&B)","artist":"COMMUNITY康米爱","album":"爱在西元前(R&B)","duration":232,"hash":"55AE1D34C2AAEE22C3AD3A0FC79A034E","privilege":8,"payType":0,"source":""},"mxid":938790975,"playedAt":1798468621}
+[2026-12-28 22:37:01.551] [info]  [MediaControlsNative] Image is already JPEG, using directly
+[2026-12-28 22:37:03.681] [info]  [ListenTime] Playback start accepted {"mixsongid":938790975}
+[2026-12-28 22:37:22.674] [info]  [ListenTime] Grade synced periodically {"baselineDSec":548662,"diffSec":60,"pendingMsLeft":6112.98199999737,"ledgerDSec":548722}
+[2026-12-28 22:38:22.871] [info]  [ListenTime] Grade synced periodically {"baselineDSec":548722,"diffSec":60,"pendingMsLeft":5956.63999999674,"ledgerDSec":548782}
+[2026-12-28 22:39:23.042] [info]  [ListenTime] Grade synced periodically {"baselineDSec":548782,"diffSec":60,"pendingMsLeft":5760.434999995778,"ledgerDSec":548842}
+[2026-12-28 22:57:24.971] [info]  [ListenTime] Grade synced periodically {"baselineDSec":549682,"diffSec":60,"pendingMsLeft":30190.75899999203,"ledgerDSec":549742}
